@@ -4800,9 +4800,9 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Edad | 29 años |
 | Distrito | San Miguel |
 | Ocupación | Ingeniero de Proyectos, Desarrollo e Investigación |
-| Duración | 5 minutos |
+| Duración | 5 minutos (Google Meet, 13/11/2026) |
 | URL | Pendiente de agregar |
-| Screenshot | Pendiente de agregar |
+| Screenshot | <img src="assets/img/5.chapter-v/5.3.2-validation-cristian-rimac.png" width="640" alt="Entrevista de validación con Cristian Rimac"> |
 | **Resumen** | **Lo más valorado:** Pendiente de completar con las respuestas de la entrevista. **Lo menos valorado:** Pendiente de completar. **Comentarios sobre la experiencia:** Pendiente de completar. |
 
 #### Entrevista 2
