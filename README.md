@@ -4891,6 +4891,73 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Screenshot | Pendiente de agregar |
 | **Resumen** | **Lo más valorado:** Pendiente de confirmar. **Lo menos valorado:** Pendiente de confirmar. **Comentarios sobre la experiencia:** Pendiente de completar con las observaciones de la entrevista. |
 
+### Análisis de entrevistas de validación
+
+El análisis se realizó agrupando los resultados de las cinco entrevistas de validación de los dos segmentos objetivo de InnovaCorp, considerando las actividades realizadas por los participantes durante su interacción con la plataforma Reliant. Para el segmento Recuperation Supplier se analizaron la navegación por la plataforma, el registro de clientes y componentes, la gestión de órdenes de recuperación, la configuración de recetas HVOF, el seguimiento de sesiones de rociado, la consulta de historiales y la administración de usuarios. Para el segmento Asset Owner se consideraron el registro de organizaciones, el inicio de sesión y la consulta del historial de sesiones y lecturas de los componentes recuperados.
+
+Los hallazgos se organizaron por segmento para identificar las funcionalidades mejor valoradas, las dificultades encontradas durante la interacción y las oportunidades de mejora propuestas por los participantes. Asimismo, se analizaron las valoraciones de facilidad y utilidad de las tareas, relacionando los resultados con los assumptions establecidos en el Lean UX Process (sección 1.2.2.2), con el propósito de distinguir aquellos aspectos respaldados por las entrevistas de los que requieren una validación adicional.
+
+**Segmento 1: Recuperation Supplier**
+
+| **Aspecto evaluado** | **Hallazgos** | **Entrevistas que lo mencionan** |
+|---|---|---|
+| Navegación y organización | El menú permite identificar las principales funcionalidades de la plataforma y realizar la navegación sin mayores dificultades. Sin embargo, se considera conveniente incorporar descripciones adicionales en algunas opciones para facilitar la comprensión de los nombres y términos técnicos. | Marco Lazo, Sergio |
+| Registro de clientes, componentes y órdenes | El registro permite relacionar la información del cliente con los componentes y sus respectivas órdenes de recuperación mediante OF y WO. Los participantes consideraron adecuado el orden de los pasos, pero identificaron la necesidad de incorporar campos para registrar las condiciones iniciales, el estado y las observaciones de los componentes. | Marco Lazo, Sergio |
+| Configuración de recetas HVOF | La consulta de los sistemas, subsistemas, partes y recetas permite reconocer los parámetros y visualizar las bandas de umbral. Se valoró la posibilidad de modificar las recetas, aunque se propuso incorporar observaciones sobre los cambios realizados y descripciones que expliquen la función de los parámetros. | Marco Lazo, Sergio |
+| Seguimiento de sesiones de rociado | La visualización de las lecturas por banda permite supervisar los parámetros durante el proceso e identificar posibles desviaciones respecto de los límites establecidos. Los participantes consideraron que esta funcionalidad facilita la toma de decisiones oportunas durante el rociado. | Marco Lazo, Sergio |
+| Consulta del historial de sesiones | La búsqueda de sesiones anteriores facilita la consulta de trabajos realizados y evita depender de diferentes documentos para revisar los antecedentes. Se identificó la necesidad de incorporar filtros adicionales por código y tipo de componente para localizar información más específica. | Marco Lazo, Sergio |
+| Administración de usuarios y suscripciones | La gestión de usuarios y la asignación de roles permiten distribuir los permisos según las responsabilidades de cada integrante de la organización. Asimismo, se identificó la conveniencia de ofrecer planes flexibles que se adapten a la cantidad de usuarios y equipos de cada empresa. | Marco Lazo, Sergio |
+
+**Segmento 2: Asset Owner**
+
+| **Aspecto evaluado** | **Hallazgos** | **Entrevistas que lo mencionan** |
+|---|---|---|
+| Registro de la organización | El registro y el inicio de sesión fueron considerados sencillos y fáciles de completar. Sin embargo, se identificó la necesidad de incorporar ejemplos e indicaciones en determinados campos para orientar a los usuarios durante el ingreso de información, especialmente cuando utilizan la plataforma por primera vez. | Rivaldo Muñoz, Christopher, Noelia Paquiyauri |
+| Consulta del historial de componentes | La consulta del historial de sesiones y las lecturas permite conocer los antecedentes de los componentes y revisar cómo se desarrollaron los procesos de recuperación. Los participantes destacaron que esta información facilita el seguimiento y evita depender de diferentes archivos o documentos. | Rivaldo Muñoz, Christopher, Noelia Paquiyauri |
+| Información técnica y evidencia digital | Para evaluar a los proveedores se considera importante disponer de información completa sobre las condiciones del proceso, los parámetros registrados, las fechas de las sesiones y los resultados de las mediciones. La evidencia digital genera confianza cuando su información es verificable, completa y actualizada. | Rivaldo Muñoz, Christopher, Noelia Paquiyauri |
+| Evaluación y seguimiento de proveedores | El historial de los componentes y los resultados de las sesiones permiten revisar los antecedentes de los trabajos realizados y contar con información para evaluar a los proveedores antes de tomar decisiones. | Rivaldo Muñoz, Christopher, Noelia Paquiyauri |
+| Interpretación de datos técnicos | Se identificó que algunos indicadores y datos técnicos pueden resultar difíciles de comprender si no se cuenta con explicaciones adicionales. Por ello, se propuso incorporar descripciones que faciliten su interpretación. | Rivaldo Muñoz, Christopher, Noelia Paquiyauri |
+| Búsqueda y generación de reportes | Los participantes propusieron incorporar filtros por fechas, órdenes de trabajo y estados de recuperación, así como opciones para descargar reportes con el historial y las lecturas de los componentes. | Rivaldo Muñoz, Christopher, Noelia Paquiyauri |
+
+**Resultados de las valoraciones de las tareas**
+
+Además de los comentarios obtenidos durante las entrevistas, se analizaron las puntuaciones asignadas por los participantes respecto a la facilidad de ejecución y la utilidad de las funcionalidades evaluadas.
+
+| **Segmento** | **Participantes** | **Facilidad promedio** | **Utilidad promedio** |
+|---|---:|---:|---:|
+| Recuperation Supplier | 2 | 4.33/5 | 4.75/5 |
+| Asset Owner | 3 | 4.50/5 | 4.50/5 |
+
+En el segmento Recuperation Supplier, la facilidad promedio fue de 4.33/5 y la utilidad de 4.75/5. Esto refleja una valoración favorable de las funcionalidades relacionadas con el registro de componentes, la configuración de recetas HVOF y el seguimiento de las sesiones de rociado. Las principales oportunidades de mejora se relacionan con la incorporación de observaciones, las explicaciones de parámetros técnicos y los filtros adicionales para consultar componentes y sesiones anteriores.
+
+En el segmento Asset Owner, ambas dimensiones obtuvieron un promedio de 4.50/5. Los resultados reflejan una percepción favorable del registro de organizaciones y de la consulta del historial de los componentes recuperados. No obstante, los participantes identificaron oportunidades de mejora relacionadas con las indicaciones de los campos, la interpretación de información técnica y la búsqueda y descarga de reportes.
+
+**Contraste con los assumptions**
+
+| **Assumption (sección 1.2.2.2)** | **Resultado del análisis de validación** |
+|---|---|
+| Los parámetros de proceso se pierden o no son consultables (Feature Assumption 1). | Respaldado parcialmente: durante las entrevistas se valoró la posibilidad de consultar las lecturas por banda, las recetas y el historial de sesiones. Asimismo, los participantes destacaron la importancia de centralizar la información y consultar los antecedentes de los procesos. Sin embargo, las entrevistas no demuestran que los parámetros se pierdan actualmente ni permiten determinar la frecuencia de este problema. |
+| Vincular cada sesión con su OF, WO y componente permite reconstruir la historia de la pieza (Feature Assumption 2). | Respaldado parcialmente: los participantes de Recuperation Supplier valoraron el registro relacionado de clientes, componentes y órdenes de recuperación, así como la consulta de sesiones anteriores. Además, identificaron la necesidad de contar con filtros adicionales para localizar componentes. Los resultados respaldan la utilidad de relacionar esta información, aunque no comprueban completamente la reconstrucción de toda la historia de la pieza. |
+| La presión por trazabilidad proviene del cliente minero (Business Assumption 2). | Pendiente de validación completa: los participantes de ambos segmentos destacaron la importancia de consultar antecedentes, registros y evidencia digital para supervisar los procesos y evaluar proveedores. Sin embargo, las entrevistas no profundizaron específicamente en las exigencias de trazabilidad de los clientes mineros. |
+| Las fallas recurrentes no se detectan ni se atribuyen a una parte (Feature Assumption 6). | Pendiente de validación: durante las entrevistas se valoró la identificación de desviaciones en las lecturas de las sesiones de rociado y la consulta de antecedentes. No obstante, las actividades realizadas no evaluaron específicamente el registro de fallas recurrentes, su frecuencia ni la identificación de las partes responsables. |
+| El registro de vida útil contra el PCR permite evaluar el desempeño real (Feature Assumption 8). | Pendiente de validación: los participantes del segmento Asset Owner destacaron la utilidad del historial de sesiones, las fechas de recuperación y los resultados de las mediciones para realizar el seguimiento de los componentes. Sin embargo, no se evaluó directamente la relación entre la vida útil y el PCR, por lo que el supuesto requiere una validación específica. |
+| La minera necesita una vista consolidada de sus componentes, sin importar el proveedor (Feature Assumption 10). | Respaldado parcialmente: los participantes de Asset Owner valoraron la consulta del historial y las lecturas de los componentes desde una misma plataforma, destacando la importancia de contar con información organizada para evaluar proveedores y gestionar activos. Sin embargo, no se probó directamente una vista consolidada que integre componentes de diferentes proveedores. |
+
+**Conclusiones del análisis**
+
+1. Las entrevistas de validación evidenciaron que la centralización de la información constituye uno de los aspectos más valorados de Reliant. Los participantes de ambos segmentos destacaron la utilidad de consultar registros, antecedentes y datos técnicos desde una misma plataforma, lo que respalda la importancia de las funcionalidades relacionadas con la gestión de componentes, órdenes y sesiones de recuperación (Epics E03, E04 y E05).
+
+2. En el segmento Recuperation Supplier, las funcionalidades de registro de clientes, componentes y órdenes, configuración de recetas HVOF y seguimiento de sesiones de rociado fueron consideradas útiles para organizar y supervisar los procesos de recuperación. Sin embargo, se identificó la necesidad de incorporar campos de observaciones, explicaciones de los parámetros técnicos y filtros adicionales para facilitar la consulta de información.
+
+3. En el segmento Asset Owner, la consulta del historial de sesiones y las lecturas de los componentes fue especialmente valorada porque permite revisar los antecedentes de recuperación y disponer de información para evaluar a los proveedores. Esto respalda la importancia de las funcionalidades relacionadas con los reportes y la consulta de información histórica (Epic E08).
+
+4. Ambos segmentos identificaron oportunidades de mejora relacionadas con la búsqueda y organización de información. En particular, se propuso incorporar filtros por fechas, órdenes y componentes, así como opciones para descargar reportes y facilitar la interpretación de los datos técnicos. Estas necesidades deben considerarse en las siguientes iteraciones de la plataforma.
+
+5. Finalmente, el seguimiento de los componentes y la consulta de sus antecedentes fueron aspectos relevantes para el segmento Asset Owner. No obstante, la relación entre las sesiones de recuperación, el PCR, la vida útil y las fallas prematuras requiere una validación más específica antes de considerar completamente respaldadas las funcionalidades relacionadas con el seguimiento del desempeño de los componentes (Epic E09).
+
+
+
+
 ### 5.3.3. Evaluaciones según heurísticas.
 
 La evaluación se realizó sobre el Landing Page 3.0.0 y la Web Application 2.0.0 (conectada a los Web Services 1.0.0) siguiendo el formato de evaluación de User Experience según heurísticas del curso (Anexo D del enunciado): heurísticas de usabilidad de Nielsen, principios de Inclusive Design (Microsoft) y los criterios de arquitectura de información del *honeycomb* de Morville (findable, usable, credible, accessible, navigable). Cada integrante evaluó de forma independiente las tareas que no implementó y los hallazgos se consolidaron en una sesión conjunta el 2026-11-12; los problemas corregidos antes del cierre del Sprint 3 se indican en la recomendación.
