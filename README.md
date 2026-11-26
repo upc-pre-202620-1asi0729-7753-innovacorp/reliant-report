@@ -4925,7 +4925,7 @@ Además de los comentarios obtenidos durante las entrevistas, se analizaron las 
 
 | **Segmento** | **Participantes** | **Facilidad promedio** | **Utilidad promedio** |
 |---|---:|---:|---:|
-| Recuperation Supplier | 2 | 4.33/5 | 4.75/5 |
+| Recuperation Supplier | 3 | 4.33/5 | 4.75/5 |
 | Asset Owner | 3 | 4.50/5 | 4.50/5 |
 
 En el segmento Recuperation Supplier, la facilidad promedio fue de 4.33/5 y la utilidad de 4.75/5. Esto refleja una valoración favorable de las funcionalidades relacionadas con el registro de componentes, la configuración de recetas HVOF y el seguimiento de las sesiones de rociado. Las principales oportunidades de mejora se relacionan con la incorporación de observaciones, las explicaciones de parámetros técnicos y los filtros adicionales para consultar componentes y sesiones anteriores.
