@@ -1,8 +1,13 @@
+<br><br><br>
+
 <div align="center">
- <img src="assets/img/logo-upc.png">
+
+  
+<img src="assets/img/logo-upc.png" width="40">
 
 Universidad Peruana de Ciencias Aplicadas  
 Carrera de Ingeniería de Software  
+<br>
 
 **1ASI0729**  
 
@@ -13,25 +18,48 @@ NRC
 ### **Informe del Trabajo Final**  
 Docente  
 **Bautista Ubillús, Efrain Ricardo**
+<br><br>
 
-
-  
 Equipo  
 **InnovaCorp**  
 Proyecto  
 **Reliant**
+<br><br>
 
 **Integrantes**
 
-| Código     | Apellidos y Nombres                  |
-|:----------:|:-------------------------------------| 
-| u20241b962 | Navarro Aldoradin, Carolina Celeste  |
-| u20241f577 | Rivera Aguilar, Scarlet Josefina     |
+<table align="center" style="display: inline-table; width: auto; border-collapse: collapse; border: none; margin: 0 auto;">    <tbody>
+        <tr style="border: none;">
+            <td align="center" style="border: none; padding: 4px 20px;">
+                <strong>Código</strong>
+            </td>
+            <td align="center" style="border: none; padding: 4px 20px;">
+                <strong>Apellidos y Nombres</strong>
+            </td>
+        </tr>
+        <tr style="border: none;">
+            <td align="center" style="border: none; padding: 4px 20px;">
+                u20241b962
+            </td>
+            <td align="center" style="border: none; padding: 4px 20px;">
+                Navarro Aldoradin, Carolina Celeste
+            </td>
+        </tr>
+        <tr style="border: none;">
+            <td align="center" style="border: none; padding: 4px 20px;">
+                u20241f577
+            </td>
+            <td align="center" style="border: none; padding: 4px 20px;">
+                Rivera Aguilar, Scarlet Josefina
+            </td>
+        </tr>
+    </tbody>
+</table>
 
+<br>
 
 **Periodo 202620**  
-
-
+<br>
 **Noviembre, 2026**
 
 </div>
