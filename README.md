@@ -27,7 +27,7 @@ Proyecto
 |:----------:|:-------------------------------------| 
 | u20241b962 | Navarro Aldoradin, Carolina Celeste  |
 | u20241f577 | Rivera Aguilar, Scarlet Josefina     |
-| u202317807 | Fernandez Seer, Mario Alonso         |
+
 
 **Periodo 202620**  
 
@@ -39,6 +39,7 @@ Proyecto
 <div style="page-break-after: always"></div>
 
 # Registro de Versiones del Informe
+
 | Versión | Fecha | Autor | Descripción de modificación |
 |---------|-------|-------|-----------------------------|
 | 1.0.1 | 2026-09-18 | Equipo InnovaCorp | Entrega AV1: capítulos I a IV (Startup Profile, Solution Profile, Requirements Elicitation & Analysis, Requirements Specification y Product Design) y sección 5.1 Software Configuration Management. |
@@ -50,21 +51,38 @@ Proyecto
 | 2.0.0 | 2026-10-05 | Navarro Aldoradin, Carolina Celeste | Sección 5.2.2 Sprint 2 completa: Sprint Planning, LACX, Sprint Backlog, Development, Execution, Services Documentation y Software Deployment Evidence, y Team Collaboration Insights. |
 | 2.0.0 | 2026-10-05 | Navarro Aldoradin, Carolina Celeste | Conclusiones y recomendaciones del Sprint 2, referencias bibliográficas de las tecnologías usadas y Anexo de Videos de Exposiciones. |
 | 2.0.0 | 2026-10-05 | Navarro Aldoradin, Carolina Celeste | Capítulo I: Lean UX Canvas. Capítulo II: registro de la entrevista a Jhuol, análisis de entrevistas, fichas faltantes de User Persona, Journey Maps y Empathy Map, y tablero OPEN del Big Picture en filas. Capítulo III: Impact Map consolidado y Story Points alineados con el Product Backlog en Trello. |
+| 2.0.0 | 2026-10-05 | Rivera Aguilar, Scarlet Josefina | Capítulo I: elaboración del Lean UX Canvas (1.2.2.4), incluyendo la identificación de usuarios, problemas, resultados esperados, beneficios y supuestos que orientan la propuesta de valor de la solución. |
+| 2.0.0 | 2026-10-05 | Rivera Aguilar, Scarlet Josefina | Capítulo II: desarrollo de las entrevistas (2.2), incluyendo el diseño de entrevistas (2.2.1), registro de entrevistas (2.2.2) y análisis de entrevistas (2.2.3), organizando la información recopilada para identificar necesidades, comportamientos y oportunidades de mejora de los usuarios. |
+| 2.0.0 | 2026-10-05 | Rivera Aguilar, Scarlet Josefina | Capítulo IV: desarrollo de Style Guidelines (4.1), incluyendo General Style Guidelines y Web Style Guidelines, estableciendo criterios de diseño visual, tipografía, colores y consistencia para las interfaces del producto. |
+| 2.0.0 | 2026-10-05 | Rivera Aguilar, Scarlet Josefina | Capítulo IV: elaboración de Information Architecture (4.2), incluyendo Organization Systems (4.2.1), Labeling Systems (4.2.2), SEO Tags and Meta Tags (4.2.3), Searching Systems (4.2.4) y Navigation Systems (4.2.5), definiendo la organización, clasificación, búsqueda y navegación de los contenidos de la plataforma. |
 | 2.0.0 | 2026-10-05 | Navarro Aldoradin, Carolina Celeste | Capítulo IV: Design-Level Event Storming (Candidate Context Discovery, Domain Message Flows y Bounded Context Canvases). |
 | 2.0.0 | 2026-10-05 | Navarro Aldoradin, Carolina Celeste | Capítulo V: Sprint 1 (Landing Page v0.1.0), evidencia de la internacionalización del Landing Page en el Sprint 2, diseño de las entrevistas de validación y secciones de videos. |
 | 2.0.0 | 2026-10-05 | Navarro Aldoradin, Carolina Celeste | Capítulo IV: User Flow Diagrams de la Web Application rehechos por objetivo de usuario, Single Page Application en el diagrama de contenedores y diagramas de componentes renderizados, incluido el de los bounded contexts de la Single Page Application. |
 | 2.0.0 | 2026-10-05 | Navarro Aldoradin, Carolina Celeste | Capítulos III y V: capturas del Product Backlog y del Sprint Backlog 2 en Trello, detalles de los Sprint Planning 1 y 2, URL del Landing Page desplegado en GitHub Pages y Anexo de links importantes. |
 | 2.0.0 | 2026-10-05 | Navarro Aldoradin, Carolina Celeste | Organización de `assets/`: códigos de diagramas en `assets/scripts` e imágenes en `assets/img`. |
 | 2.0.1 | 2026-10-26 | Rivera Aguilar, Scarlet Josefina | Capítulo IV: mock-ups actualizados del Landing Page y de la Web Application; Capítulo II: evidencias de las entrevistas de validación. |
+| 2.0.1 | 2026-10-26 | Rivera Aguilar, Scarlet Josefina | Capítulo IV: elaboración del Landing Page Wireframe (4.3.1), definiendo la estructura, distribución de contenidos y organización de los elementos visuales de la página de presentación del producto. |
+| 2.0.1 | 2026-10-26 | Rivera Aguilar, Scarlet Josefina | Capítulo IV: desarrollo de Web Applications Wireframes (4.4.1) y Web Applications Wireflow Diagrams (4.4.2), representando la estructura de las interfaces y las relaciones entre pantallas y acciones de los usuarios. |
+| 2.0.1 | 2026-10-26 | Rivera Aguilar, Scarlet Josefina | Capítulo IV: elaboración y actualización de Web Applications Mock-ups (4.4.3), incorporando las propuestas visuales de las interfaces de la aplicación web y manteniendo la consistencia con los lineamientos de diseño establecidos. |
+| 2.0.1 | 2026-10-26 | Rivera Aguilar, Scarlet Josefina | Capítulo IV: elaboración de Web Applications User Flow Diagrams (4.4.4), representando los recorridos de los usuarios y las secuencias de interacción necesarias para cumplir los diferentes objetivos dentro de la aplicación. |
 | 2.1.0 | 2026-11-13 | Navarro Aldoradin, Carolina Celeste | Carátula; Student Outcome reescrito para el ABET Student Outcome 3 del curso con las acciones de AV1, TB1 y AV2; Project Report Collaboration Insights del AV2. |
 | 2.1.0 | 2026-11-13 | Navarro Aldoradin, Carolina Celeste | Capítulo I: Problem Statement e Hypothesis Statements con formato uniforme en español. |
 | 2.1.0 | 2026-11-13 | Navarro Aldoradin, Carolina Celeste | Capítulo IV: Landing Page 2.1.0 en 4.3, enlaces de Figma y del prototipo en 4.4 y 4.5, diagramas de componentes renombrados (Backend / Frontend) y actualizados a MySQL, imágenes centradas, diagramas de clases del Frontend por bounded context en 4.7.1 y base de datos en MySQL en 4.8. |
 | 2.1.0 | 2026-11-13 | Navarro Aldoradin, Carolina Celeste | Sección 5.1: herramientas del Sprint 3 y 5.1.4 Software Deployment Configuration de los Web Services en Azure App Service con Azure Database for MySQL. |
 | 2.1.0 | 2026-11-13 | Navarro Aldoradin, Carolina Celeste | Sección 5.2.3 Sprint 3 completa: Sprint Planning, LACX, Sprint Backlog, Development, Execution, Services Documentation y Software Deployment Evidence, y Team Collaboration Insights. |
+| 2.1.0 | 2026-11-13 | Rivera Aguilar, Scarlet Josefina | Capítulo IV: desarrollo y actualización de Web Applications Prototyping (4.5), integrando las propuestas de diseño y los flujos de interacción en prototipos navegables para representar el comportamiento y la experiencia de uso de la aplicación web. |
+| 2.1.0 | 2026-11-13 | Rivera Aguilar, Scarlet Josefina | Capítulo V: desarrollo de Validation Interviews (5.3), incluyendo el diseño de entrevistas de validación (5.3.1) y el registro de entrevistas realizadas (5.3.2), documentando la retroalimentación recopilada y las observaciones obtenidas durante el proceso de validación de la solución. |
+| 2.1.0 | 2026-11-13 | Rivera Aguilar, Scarlet Josefina | Sección 5.3.3: participación en el desarrollo de la evaluación heurística de la Web Application 2.0.0, incluyendo la identificación y análisis de problemas de usabilidad, recopilación de evidencias, clasificación de severidad y elaboración de recomendaciones de mejora según las heurísticas de User Experience. |
 | 2.1.0 | 2026-11-13 | Navarro Aldoradin, Carolina Celeste | Sección 5.3.3 evaluación heurística de la Web Application 2.0.0; 5.4 y Video About-the-Team; conclusiones y recomendaciones del Sprint 3; bibliografía; anexos con los enlaces de la plataforma desplegada, Figma y videos. |
 | 2.1.1 | 2026-11-13 | Navarro Aldoradin, Carolina Celeste | Sección 5.3.3 reescrita con el formato de evaluación de User Experience según heurísticas (Anexo D): tareas incluidas y excluidas, escala de severidad, tabla resumen y descripción de 11 problemas con capturas y recomendaciones. |
+| 2.1.1 | 2026-11-13 | Rivera Aguilar, Scarlet Josefina | Sección 5.3.3: participación en la revisión, organización y documentación de la evaluación heurística según el formato de evaluación de User Experience (Anexo D), incluyendo la revisión de las tareas, clasificación de los problemas identificados y recomendaciones de mejora. |
 | 2.1.2 | 2026-11-13 | Navarro Aldoradin, Carolina Celeste | Enlaces finales de despliegue (Web Services en Azure), videos About the Product / About the Team, gráficos de contribuidores del Sprint 3, Landing Page 3.0.0, Anexo A con el Trabajo de Responsabilidad Social y Anexo B. |
-
+| 2.1.2 | 2026-11-13 | Rivera Aguilar, Scarlet Josefina | Elaboración de la presentación Keynote correspondiente al Avance 2, integrando los contenidos, resultados y evidencias del desarrollo del proyecto para su exposición. |
+| 2.1.2 | 2026-11-13 | Rivera Aguilar, Scarlet Josefina | Actualización de las conclusiones y recomendaciones del proyecto, incorporando los resultados obtenidos durante el desarrollo y validación de la solución, así como las oportunidades de mejora identificadas para los siguientes avances. |
+| 2.1.2 | 2026-11-13 | Rivera Aguilar, Scarlet Josefina | Anexo B: incorporación y organización del video de la exposición del Avance 2 como evidencia de la presentación y sustentación del proyecto. |
+| 2.1.3 | 2026-11-25 | Rivera Aguilar, Scarlet Josefina | Implementación de un interceptor HTTP en Angular para incorporar automáticamente el idioma seleccionado por el usuario en el encabezado `Accept-Language` de las solicitudes HTTP. Asimismo, ampliación del manejo de errores para procesar respuestas Problem Details conforme a RFC 9457, contemplando los campos `detail`, `invalidParams`, `errors`, `details` y `title`. |
+| 2.1.3 | 2026-11-25 | Rivera Aguilar, Scarlet Josefina | Implementación de la funcionalidad para restaurar las reglas de fallas predeterminadas en la Web Application, mediante la integración con el endpoint `POST /api/v1/fault-rules/defaults`, la incorporación del método `restoreDefaultFaultRules()` en `FaultDiagnosisApi`, su integración en el store y la implementación de la acción de restauración en la interfaz de usuario. |
+| 2.1.3 | 2026-11-25 | Rivera Aguilar, Scarlet Josefina | Verificación de los cambios implementados en la Web Application mediante la ejecución de `npm run build`, comprobando que el proyecto finalizara correctamente la compilación. |
 
 # Project Report Collaboration Insights
 
@@ -217,10 +235,11 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
 
 En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 3.
 
+
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| Comunica oralmente con efectividad a diferentes rangos de audiencia. | **Navarro Aldoradin, Carolina Celeste**<br>**AV1:** Condujo las entrevistas de necesidades con personal de operaciones, calidad y mantenimiento de una empresa de recubrimiento HVOF y con personal de confiabilidad del cliente minero, adaptando el lenguaje técnico del rociado térmico al rol de cada entrevistado; expuso en el video de la entrega el problema, los segmentos y la propuesta de valor.<br>**TB1:** Presentó en el video de exposición la arquitectura de software (C4, bounded contexts y diagramas de clases) para una audiencia técnica y el flujo de la Web Application para una audiencia de negocio; grabó el video de navegación del producto del Sprint 2.<br>**AV2:** Explicó en la exposición el diseño de los Web Services (DDD, seguridad JWT, eventos de dominio entre bounded contexts) y demostró el flujo de extremo a extremo desde el Quick Start hasta el certificado en PDF; grabó su participación en los videos About the Product y About the Team.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Expuso el Lean UX Process (problem statement, assumptions e hipótesis) y el análisis de competidores en el video de la entrega, con ejemplos del dominio minero para una audiencia no especializada.<br>**TB1:** Presentó en el video de exposición el diseño UX/UI (style guidelines, wireframes, mock-ups y prototipo interactivo) explicando las decisiones de diseño a una audiencia mixta.<br>**AV2:** Expuso la nueva identidad visual del Landing Page y de la Web Application (tema, navegación y tablero) y las razones de cada cambio frente a los hallazgos de las entrevistas de validación; participó en el video About the Team.<br><br>**Fernandez Seer, Mario Alonso**<br>**AV1:** Presentó en el video de la entrega los user personas, el user task matrix y el impact mapping, relacionando cada artefacto con los roles del taller HVOF.<br>**TB1:** Expuso el Sprint 1 y el Sprint 2 (planning, backlog y evidencias) y el despliegue en Azure, dirigido a una audiencia que evalúa el proceso de ingeniería.<br>**AV2:** Explicó en la exposición el reporte de sesión con exportación a CSV y la robustez del sondeo de lecturas en vivo; participó en el video About the Team. | Las exposiciones por entrega obligaron al equipo a preparar un guion por audiencia: los diagramas de arquitectura se explican con el vocabulario del dominio HVOF cuando el receptor es el usuario del taller y con el vocabulario de DDD cuando el receptor es el docente o un desarrollador. Grabar los videos de exposición y de producto permitió ensayar, cortar y volver a grabar hasta que cada mensaje fuera claro y entrara en el tiempo asignado. Las entrevistas mostraron que la comunicación oral efectiva empieza por escuchar: adaptar las preguntas al rol del entrevistado produjo hallazgos que no se habían previsto en la guía. Al cierre del AV2, el equipo es capaz de presentar el mismo producto a una audiencia técnica y a una de negocio sin perder precisión. |
-| Comunica por escrito con efectividad a diferentes rangos de audiencia. | **Navarro Aldoradin, Carolina Celeste**<br>**AV1:** Redactó la descripción de la startup, los antecedentes y la problemática con la técnica 5W2H, el EventStorming y el lenguaje ubicuo, además de las User Stories con criterios de aceptación en formato Gherkin.<br>**TB1:** Documentó los diagramas de arquitectura (contexto, contenedores, componentes), los diagramas de clases y de base de datos, la gestión de configuración de software (ramas, convenciones y despliegue) y las evidencias de los Sprints 1 y 2 en el informe.<br>**AV2:** Escribió la documentación de los Web Services (README, CHANGELOG, guía de despliegue en Azure paso a paso y documentación OpenAPI con descripciones por endpoint), la sección del Sprint 3 del informe y los mensajes de commit bajo Conventional Commits en inglés.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Redactó el Lean UX Process (problem statement, assumptions, hypothesis statements y canvas), el análisis competitivo y las estrategias frente a competidores.<br>**TB1:** Documentó las style guidelines, los wireframes, mock-ups y user flows del Landing Page y de la Web Application, y el registro de entrevistas.<br>**AV2:** Actualizó los mock-ups y el registro de evidencias de las entrevistas de validación en el informe, redactó la documentación de las recetas y los subsistemas en los Web Services y las traducciones EN/ES de la Web Application.<br><br>**Fernandez Seer, Mario Alonso**<br>**AV1:** Redactó los user personas, el user task matrix, los user journey maps y el impact mapping.<br>**TB1:** Documentó el Product Backlog, los Sprint Backlogs en Trello y las secciones de evidencia de desarrollo de los Sprints 1 y 2.<br>**AV2:** Redactó la documentación del reporte de sesión y la exportación a CSV y las conclusiones de las evaluaciones heurísticas. | El informe se escribe para dos lectores a la vez: el docente, que evalúa el proceso, y un futuro integrante o cliente, que necesita entender el producto. Por eso cada artefacto va precedido de un párrafo que explica qué es, cómo se construyó y cómo se lee. Separar los idiomas por audiencia (español en el informe y en las entrevistas; inglés en el código, los commits, la documentación OpenAPI y la interfaz por defecto) evitó ambigüedades y mantuvo la coherencia con la internacionalización del producto. La guía de despliegue y los README permitieron que un integrante repitiera el despliegue sin asistencia, lo que confirma que la comunicación escrita fue efectiva. Al cierre del AV2, el equipo mantiene un registro de versiones del informe y un CHANGELOG por producto que comunican los cambios a cualquier lector. |
+| Comunica oralmente con efectividad a diferentes rangos de audiencia. | **Navarro Aldoradin, Carolina Celeste**<br>**AV1:** Condujo las entrevistas de necesidades con personal de operaciones, calidad y mantenimiento de una empresa de recubrimiento HVOF y con personal de confiabilidad del cliente minero, adaptando el lenguaje técnico del rociado térmico al rol de cada entrevistado; expuso en el video de la entrega el problema, los segmentos y la propuesta de valor.<br>**TB1:** Presentó en el video de exposición la arquitectura de software (C4, bounded contexts y diagramas de clases) para una audiencia técnica y el flujo de la Web Application para una audiencia de negocio; grabó el video de navegación del producto del Sprint 2.<br>**AV2:** Explicó en la exposición el diseño de los Web Services (DDD, seguridad JWT, eventos de dominio entre bounded contexts) y demostró el flujo de extremo a extremo desde el Quick Start hasta el certificado en PDF; grabó su participación en los videos About the Product y About the Team.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Expuso el Lean UX Process, incluyendo el Problem Statement, Assumptions, Hypothesis Statements y Lean UX Canvas, así como el análisis de competidores y las estrategias de diferenciación de la solución, utilizando ejemplos relacionados con el dominio minero para explicar la problemática y la propuesta de valor a una audiencia no especializada.<br>**TB1:** Presentó en el video de exposición los resultados del diseño UX/UI, incluyendo Style Guidelines, Information Architecture, Landing Page Wireframes, Web Application Wireframes, Wireflow Diagrams, Mock-ups y User Flow Diagrams, explicando las decisiones de diseño, la organización de las interfaces y los recorridos de interacción de los usuarios ante una audiencia mixta.<br>**AV2:** Expuso la evolución de la identidad visual y de la experiencia de usuario del Landing Page y de la Web Application, incluyendo las actualizaciones de interfaces, navegación, organización de contenidos y prototipos interactivos. Explicó las decisiones de diseño y las mejoras incorporadas a partir de los resultados de las entrevistas de validación y de las evaluaciones de usabilidad; participó en la elaboración de la presentación Keynote del Avance 2 y en el video About the Team.<br><br>**Fernandez Seer, Mario Alonso**<br>**AV1:** Presentó en el video de la entrega los user personas, el user task matrix y el impact mapping, relacionando cada artefacto con los roles del taller HVOF.<br>**TB1:** Expuso el Sprint 1 y el Sprint 2 (planning, backlog y evidencias) y el despliegue en Azure, dirigido a una audiencia que evalúa el proceso de ingeniería.<br>**AV2:** Explicó en la exposición el reporte de sesión con exportación a CSV y la robustez del sondeo de lecturas en vivo; participó en el video About the Team. | Las exposiciones por entrega obligaron al equipo a preparar un guion por audiencia: los diagramas de arquitectura se explican con el vocabulario del dominio HVOF cuando el receptor es el usuario del taller y con el vocabulario de DDD cuando el receptor es el docente o un desarrollador. Grabar los videos de exposición y de producto permitió ensayar, cortar y volver a grabar hasta que cada mensaje fuera claro y entrara en el tiempo asignado. Las entrevistas mostraron que la comunicación oral efectiva empieza por escuchar: adaptar las preguntas al rol del entrevistado produjo hallazgos que no se habían previsto en la guía. Al cierre del AV2, el equipo es capaz de presentar el mismo producto a una audiencia técnica y a una de negocio sin perder precisión. |
+| Comunica por escrito con efectividad a diferentes rangos de audiencia. | **Navarro Aldoradin, Carolina Celeste**<br>**AV1:** Redactó la descripción de la startup, los antecedentes y la problemática con la técnica 5W2H, el EventStorming y el lenguaje ubicuo, además de las User Stories con criterios de aceptación en formato Gherkin.<br>**TB1:** Documentó los diagramas de arquitectura (contexto, contenedores, componentes), los diagramas de clases y de base de datos, la gestión de configuración de software (ramas, convenciones y despliegue) y las evidencias de los Sprints 1 y 2 en el informe.<br>**AV2:** Escribió la documentación de los Web Services (README, CHANGELOG, guía de despliegue en Azure paso a paso y documentación OpenAPI con descripciones por endpoint), la sección del Sprint 3 del informe y los mensajes de commit bajo Conventional Commits en inglés.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Redactó y desarrolló el Lean UX Process, incluyendo el Problem Statement, Assumptions, Hypothesis Statements y Lean UX Canvas; documentó el análisis competitivo y las estrategias de diferenciación de la solución. Desarrolló el contenido correspondiente a las entrevistas, incluyendo su diseño, registro y análisis, organizando los hallazgos para identificar las necesidades y expectativas de los usuarios.<br>**TB1:** Documentó los Style Guidelines y la Information Architecture, incluyendo los sistemas de organización, etiquetado, búsqueda y navegación. Elaboró y documentó los Landing Page Wireframes, Web Application Wireframes, Wireflow Diagrams, Mock-ups y User Flow Diagrams, explicando la estructura de las interfaces y los recorridos de interacción. Asimismo, desarrolló los prototipos interactivos y organizó las evidencias correspondientes a los diseños y entrevistas.<br>**AV2:** Actualizó los mock-ups del Landing Page y de la Web Application, y documentó las evidencias de las entrevistas de validación. Desarrolló la documentación correspondiente al diseño y registro de Validation Interviews, así como la evaluación heurística de la aplicación web en colaboración con el equipo. Participó en la elaboración de las conclusiones y recomendaciones del proyecto y en la preparación de la presentación Keynote del Avance 2, organizando los resultados, hallazgos y evidencias para comunicar la evolución de la solución.<br><br>**Fernandez Seer, Mario Alonso**<br>**AV1:** Redactó los user personas, el user task matrix, los user journey maps y el impact mapping.<br>**TB1:** Documentó el Product Backlog, los Sprint Backlogs en Trello y las secciones de evidencia de desarrollo de los Sprints 1 y 2.<br>**AV2:** Redactó la documentación del reporte de sesión y la exportación a CSV y las conclusiones de las evaluaciones heurísticas. | El informe se escribe para dos lectores a la vez: el docente, que evalúa el proceso, y un futuro integrante o cliente, que necesita entender el producto. Por eso cada artefacto va precedido de un párrafo que explica qué es, cómo se construyó y cómo se lee. Separar los idiomas por audiencia (español en el informe y en las entrevistas; inglés en el código, los commits, la documentación OpenAPI y la interfaz por defecto) evitó ambigüedades y mantuvo la coherencia con la internacionalización del producto. La guía de despliegue y los README permitieron que un integrante repitiera el despliegue sin asistencia, lo que confirma que la comunicación escrita fue efectiva. Al cierre del AV2, el equipo mantiene un registro de versiones del informe y un CHANGELOG por producto que comunican los cambios a cualquier lector. |
 
 
 # Capítulo I: Introducción
@@ -240,7 +259,6 @@ Ser la plataforma de referencia en Latinoamérica para el monitoreo y la trazabi
 |:------------------------------------------------------------------------|------------------------------------|-----------------------|-------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | <img src="assets/img/1.chapter-i/1.1.startup-profile/1.1.2.team-members-profiles/carolina-navarro.jpeg">  | Carolina Celeste Navarro Aldoradin | u20241b962            | Ingeniería de Software, Universidad Peruana de Ciencias Aplicadas | Cuento con conocimiento del lenguaje Java, C#, C++, Javascript, Python y Ladder. Asimismo, cuento con experiencia en proyectos de integración, monitoreo e IoT en entornos industriales.  |
 | <img src="assets/img/1.chapter-i/1.1.startup-profile/1.1.2.team-members-profiles/scarlet-rivera.png"> | Scarlet Josefina Rivera Aguilar    | u20241f577            | Ingeniería de Software, Universidad Peruana de Ciencias Aplicadas | Durante mi formación en Ingeniería de Software, actualmente en quinto ciclo, he desarrollado conocimientos en distintos lenguajes de programación, organización y planificación de proyectos. Asimismo, he participado en proyectos académicos relacionados con el desarrollo de aplicaciones web, diseño de interfaces y elaboración de prototipos. |
-| <img width="640" height="641" alt="image" src="https://github.com/user-attachments/assets/841e55fc-64c0-4acc-9e4f-a4f0530d995a" /> | Mario Alonso Fernández Seer | U202317807 | Ingeniería de Software, Universidad Peruana de Ciencias Aplicadas | Cuento con conocimientos en C++, Python, JavaScript, desarrollo web y diseño de bases de datos. Asimismo, poseo habilidades para el análisis de requisito, la documentación de proyectos y la investigación de usuarios. En Reliant participé en el levantamiento y análisis de información del segmento Asset Owner. |
 
 
 ## 1.2. Solution Profile
@@ -459,7 +477,7 @@ Se formula un hypothesis statement por cada feature assumption enunciado en la s
 
 
 ### 1.2.2.4. Lean UX Canvas.
-A continuación, se presenta el Lean UX Canvas (versión 2 de Jeff Gothelf) elaborado por el equipo. Este artefacto consolida el problema de negocio, los resultados esperados, los usuarios, los beneficios, las soluciones propuestas y las hipótesis del proyecto Reliant. Asimismo, los apartados 7 y 8 establecen las prioridades de aprendizaje y el trabajo mínimo necesario para validar los supuestos durante el primer ciclo de experimentación.
+A continuación, se presenta el Lean UX Canvas (versión 2 de Jeff Gothelf) elaborado por el equipo. Este artefacto consolida el problema de negocio, los resultados esperados, los usuarios, los beneficios, las soluciones propuestas y las hipótesis del proyecto Reliant. Asimismo, las secciones 7 y 8 establecen las prioridades de aprendizaje y el trabajo mínimo necesario para validar los supuestos durante el primer ciclo de experimentación.
 
 **1. Business Problem**
 Las organizaciones que operan procesos de recubrimiento térmico HVOF generan información relevante durante cada sesión de rociado mediante el PLC del equipo. Sin embargo, estos datos permanecen frecuentemente en registros locales, archivos aislados o formatos manuales que no se encuentran vinculados con la orden de fabricación (OF), la orden de trabajo (WO), el componente, la receta utilizada ni su desempeño posterior en campo.
@@ -4790,6 +4808,7 @@ Las entrevistas de validación verifican, con usuarios de los dos segmentos obje
 
 Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conectada a los Web Services, con participantes de los segmentos Recuperation Supplier y Asset Owner. Se registra cada entrevista con los datos del participante, la duración, el enlace al video, la captura y el resumen de los aspectos más y menos valorados; los campos pendientes se completarán con el video consolidado `upc-pre-202620-1asi0729-7753-innovacorp-validation-sprint-3`.
 
+
 ### Segmento 1: Recuperation Supplier
 
 #### Entrevista 1: Cristian Rimac
@@ -4800,40 +4819,71 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Edad | 29 años |
 | Distrito | San Miguel |
 | Ocupación | Ingeniero de Proyectos, Desarrollo e Investigación |
-| Duración | 5 minutos (Google Meet, 13/11/2026) |
-| URL | Pendiente de agregar |
-| Screenshot | <img src="assets/img/5.chapter-v/5.3.2-validation-cristian-rimac.png" width="640" alt="Entrevista de validación con Cristian Rimac"> |
-| **Resumen** | **Lo más valorado:** Pendiente de completar con las respuestas de la entrevista. **Lo menos valorado:** Pendiente de completar. **Comentarios sobre la experiencia:** Pendiente de completar. |
+| Timing de inicio | 00:00 |
+| Duración | 8 minutos 28 segundos |
+| URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
+| Screenshot | <img src="assets/img/chapter-ii/needfinding/Cristian_segmento1.png"> |
+| **Resumen** | **Lo más valorado:** La posibilidad de centralizar la información de clientes, componentes, órdenes de recuperación y sesiones de rociado en una sola plataforma. **Lo menos valorado:** Algunas opciones técnicas podrían necesitar explicaciones adicionales para facilitar su comprensión. **Comentarios sobre la experiencia:** La plataforma permitiría organizar mejor los procesos de recuperación, consultar los registros de los componentes y realizar el seguimiento de las sesiones de rociado. Como oportunidades de mejora, se consideran útiles los filtros adicionales, los espacios para registrar observaciones y las explicaciones de los parámetros técnicos. |
 
-#### Entrevista 2
-
-| Campo | Detalle |
-|---|---|
-| Nombres y apellidos | Pendiente |
-| Edad | Pendiente |
-| Distrito | Pendiente |
-| Ocupación | Pendiente |
-| Duración | Pendiente |
-| URL | Pendiente de agregar |
-| Screenshot | Pendiente de agregar |
-| **Resumen** | **Lo más valorado:** Pendiente. **Lo menos valorado:** Pendiente. **Comentarios sobre la experiencia:** Pendiente. |
-
-#### Entrevista 3
+#### Entrevista 2: Sergio Collacunto
 
 | Campo | Detalle |
 |---|---|
-| Nombres y apellidos | Pendiente |
-| Edad | Pendiente |
-| Distrito | Pendiente |
-| Ocupación | Pendiente |
-| Duración | Pendiente |
-| URL | Pendiente de agregar |
-| Screenshot | Pendiente de agregar |
-| **Resumen** | **Lo más valorado:** Pendiente. **Lo menos valorado:** Pendiente. **Comentarios sobre la experiencia:** Pendiente. |
+| Nombres y apellidos | Sergio Collacunto |
+| Edad | 27 años |
+| Distrito | Surquillo |
+| Ocupación | Supervisor de procesos de recuperación de componentes industriales |
+| Timing de inicio | 08:28 |
+| Duración | 12 minutos 20 segundos |
+| URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
+| Screenshot | <img src="assets/img/chapter-ii/needfinding/Sergio_segmento1.png"> |
+| **Resumen** | **Lo más valorado:** Poder consultar los componentes, las recetas y las sesiones de rociado desde una misma plataforma. **Lo menos valorado:** Algunas opciones técnicas necesitan explicaciones adicionales, especialmente las relacionadas con los parámetros y las bandas de umbral. **Comentarios sobre la experiencia:** Consideró que las secciones están organizadas y que el registro de clientes, componentes y órdenes facilita identificar cada trabajo. Valoró la posibilidad de configurar recetas HVOF y supervisar las lecturas durante las sesiones de rociado. Propuso incorporar descripciones de parámetros, más filtros de búsqueda y un espacio para registrar observaciones de los componentes. También consideró conveniente contar con planes flexibles según las necesidades de cada organización. |
+
+#### Entrevista 3: Marco Lazo
+
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Marco Lazo |
+| Edad | 24 años |
+| Distrito | Lima |
+| Ocupación | Supervisor de equipos y componentes |
+| Timing de inicio | 20:48 |
+| Duración | 6 minutos |
+| URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
+| Screenshot | <img src="assets/img/chapter-ii/needfinding/Marco_segmento1.png"> |
+| **Resumen** | **Lo más valorado:** La centralización de información, el registro de órdenes y el seguimiento de las sesiones de rociado. **Lo menos valorado:** Algunas opciones técnicas podrían tener explicaciones adicionales para facilitar su comprensión. **Comentarios sobre la experiencia:** Consideró que la plataforma facilita la supervisión de los procesos y la consulta de trabajos anteriores. Valoró la posibilidad de relacionar clientes, componentes y órdenes de recuperación, así como revisar los parámetros de las recetas HVOF. Propuso incorporar más filtros de búsqueda, observaciones sobre las condiciones de los componentes y explicaciones adicionales en algunas opciones técnicas. |
 
 ### Segmento 2: Asset Owner
 
-#### Entrevista 1: Rivaldo Muñoz
+#### Entrevista 1: Noelia Paquiyauri
+
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Noelia Paquiyauri |
+| Edad | 26 años |
+| Distrito | Centro de Lima |
+| Ocupación | Área de gestión de activos y mantenimiento |
+| Timing de inicio | 26:48 |
+| Duración | 7 minutos 31 segundos |
+| URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
+| Screenshot | <img src="assets/img/chapter-ii/needfinding/Noelia_segmento2.png"> |
+| **Resumen** | **Lo más valorado:** Poder encontrar en una sola plataforma la información de los componentes y consultar sus antecedentes. **Lo menos valorado:** Algunos datos técnicos pueden resultar complicados de entender si no se tiene mucha experiencia con ellos. **Comentarios sobre la experiencia:** Consideró que el registro y el inicio de sesión eran sencillos e intuitivos. Valoró la posibilidad de consultar el historial y las lecturas de los componentes, lo que facilitaría su seguimiento y control. Señaló que confiaría en la evidencia digital siempre que estuviera completa, fuera verificable y se encontrara actualizada. Propuso incluir indicaciones en los campos de registro, explicaciones para los datos técnicos, filtros de búsqueda y opciones para descargar reportes. |
+
+#### Entrevista 2: Christopher
+
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Christopher Azabache |
+| Edad | 27 años |
+| Distrito | Surquillo |
+| Ocupación | Analista de gestión de activos y mantenimiento |
+| Timing de inicio | 34:19 |
+| Duración | 6 minutos 49 segundos |
+| URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
+| Screenshot | <img src="assets/img/chapter-ii/needfinding/Christoper_segmento2.png"> |
+| **Resumen** | **Lo más valorado:** La posibilidad de consultar el historial de los componentes y tener la información organizada en un solo lugar. **Lo menos valorado:** Algunos datos técnicos podrían ser difíciles de interpretar si no se cuenta con una explicación adicional. **Comentarios sobre la experiencia:** Consideró directo el registro y el inicio de sesión. Valoró la posibilidad de revisar los antecedentes de los componentes y consultar los resultados de su recuperación antes de tomar decisiones. Señaló que confiaría en la evidencia digital si permite verificar su origen y consultar información completa del proceso. Sugirió incorporar ejemplos en algunos campos, filtros más específicos y opciones para descargar reportes con el historial y las lecturas de cada componente. |
+
+#### Entrevista 3: Rivaldo Muñoz
 
 | Campo | Detalle |
 |---|---|
@@ -4841,36 +4891,78 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Edad | 25 años |
 | Distrito | Lima |
 | Ocupación | Supervisor de equipos y componentes |
-| Duración | 7 minutos |
-| URL | Pendiente de agregar |
-| Screenshot | Pendiente de agregar |
-| **Resumen** | **Lo más valorado:** Consultar el historial y las lecturas de los componentes desde una misma plataforma. **Lo menos valorado:** Algunos datos técnicos podrían presentarse de manera más sencilla. **Comentarios sobre la experiencia:** Consideró sencillo el registro y el inicio de sesión. Sugirió reportes detallados y filtros por fechas, órdenes y estados de recuperación. |
+| Timing de inicio | 41:08 |
+| Duración | 7 minutos 3 segundos |
+| URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
+| Screenshot | <img src="assets/img/chapter-ii/needfinding/Rivaldo_segmento2.png"> |
+| **Resumen** | **Lo más valorado:** Consultar el historial y las lecturas de los componentes desde una misma plataforma. **Lo menos valorado:** Algunos datos técnicos podrían presentarse de manera más sencilla para facilitar su interpretación. **Comentarios sobre la experiencia:** Consideró que el registro de la organización y el inicio de sesión fueron sencillos. Valoró que los registros permitan revisar los antecedentes del componente y conocer cómo se desarrolló el proceso de recuperación. Señaló que confiaría en la evidencia digital si los registros son completos y verificables. Sugirió incorporar reportes más detallados y filtros por fechas, órdenes y estados de recuperación. |
 
-#### Entrevista 2: Christopher
+### Análisis de entrevistas de validación
 
-| Campo | Detalle |
+El análisis se realizó agrupando los resultados de las cinco entrevistas de validación de los dos segmentos objetivo de InnovaCorp, considerando las actividades realizadas por los participantes durante su interacción con la plataforma Reliant. Para el segmento Recuperation Supplier se analizaron la navegación por la plataforma, el registro de clientes y componentes, la gestión de órdenes de recuperación, la configuración de recetas HVOF, el seguimiento de sesiones de rociado, la consulta de historiales y la administración de usuarios. Para el segmento Asset Owner se consideraron el registro de organizaciones, el inicio de sesión y la consulta del historial de sesiones y lecturas de los componentes recuperados.
+
+Los hallazgos se organizaron por segmento para identificar las funcionalidades mejor valoradas, las dificultades encontradas durante la interacción y las oportunidades de mejora propuestas por los participantes. Asimismo, se analizaron las valoraciones de facilidad y utilidad de las tareas, relacionando los resultados con los assumptions establecidos en el Lean UX Process (sección 1.2.2.2), con el propósito de distinguir aquellos aspectos respaldados por las entrevistas de los que requieren una validación adicional.
+
+**Segmento 1: Recuperation Supplier**
+
+| **Aspecto evaluado** | **Hallazgos** | **Entrevistas que lo mencionan** |
+|---|---|---|
+| Navegación y organización | El menú permite identificar las principales funcionalidades de la plataforma y realizar la navegación sin mayores dificultades. Sin embargo, se considera conveniente incorporar descripciones adicionales en algunas opciones para facilitar la comprensión de los nombres y términos técnicos. | Marco Lazo, Sergio Collacunto y Cristian Rimac|
+| Registro de clientes, componentes y órdenes | El registro permite relacionar la información del cliente con los componentes y sus respectivas órdenes de recuperación mediante OF y WO. Los participantes consideraron adecuado el orden de los pasos, pero identificaron la necesidad de incorporar campos para registrar las condiciones iniciales, el estado y las observaciones de los componentes. | Marco Lazo, Sergio Collacunto y Cristian Rimac |
+| Configuración de recetas HVOF | La consulta de los sistemas, subsistemas, partes y recetas permite reconocer los parámetros y visualizar las bandas de umbral. Se valoró la posibilidad de modificar las recetas, aunque se propuso incorporar observaciones sobre los cambios realizados y descripciones que expliquen la función de los parámetros. | Marco Lazo, Sergio Collacunto y Cristian Rimac |
+| Seguimiento de sesiones de rociado | La visualización de las lecturas por banda permite supervisar los parámetros durante el proceso e identificar posibles desviaciones respecto de los límites establecidos. Los participantes consideraron que esta funcionalidad facilita la toma de decisiones oportunas durante el rociado. | Marco Lazo, Sergio Collacunto y Cristian Rimac |
+| Consulta del historial de sesiones | La búsqueda de sesiones anteriores facilita la consulta de trabajos realizados y evita depender de diferentes documentos para revisar los antecedentes. Se identificó la necesidad de incorporar filtros adicionales por código y tipo de componente para localizar información más específica. | Marco Lazo, Sergio Collacunto y Cristian Rimac |
+| Administración de usuarios y suscripciones | La gestión de usuarios y la asignación de roles permiten distribuir los permisos según las responsabilidades de cada integrante de la organización. Asimismo, se identificó la conveniencia de ofrecer planes flexibles que se adapten a la cantidad de usuarios y equipos de cada empresa. | Marco Lazo, Sergio Collacunto y Cristian Rimac |
+
+**Segmento 2: Asset Owner**
+
+| **Aspecto evaluado** | **Hallazgos** | **Entrevistas que lo mencionan** |
+|---|---|---|
+| Registro de la organización | El registro y el inicio de sesión fueron considerados sencillos y fáciles de completar. Sin embargo, se identificó la necesidad de incorporar ejemplos e indicaciones en determinados campos para orientar a los usuarios durante el ingreso de información, especialmente cuando utilizan la plataforma por primera vez. | Rivaldo Muñoz, Christopher Azabache, Noelia Paquiyauri |
+| Consulta del historial de componentes | La consulta del historial de sesiones y las lecturas permite conocer los antecedentes de los componentes y revisar cómo se desarrollaron los procesos de recuperación. Los participantes destacaron que esta información facilita el seguimiento y evita depender de diferentes archivos o documentos. | Rivaldo Muñoz, Christopher Azabache, Noelia Paquiyauri |
+| Información técnica y evidencia digital | Para evaluar a los proveedores se considera importante disponer de información completa sobre las condiciones del proceso, los parámetros registrados, las fechas de las sesiones y los resultados de las mediciones. La evidencia digital genera confianza cuando su información es verificable, completa y actualizada. | Rivaldo Muñoz, Christopher Azabache, Noelia Paquiyauri |
+| Evaluación y seguimiento de proveedores | El historial de los componentes y los resultados de las sesiones permiten revisar los antecedentes de los trabajos realizados y contar con información para evaluar a los proveedores antes de tomar decisiones. | Rivaldo Muñoz, Christopher Azabache, Noelia Paquiyauri |
+| Interpretación de datos técnicos | Se identificó que algunos indicadores y datos técnicos pueden resultar difíciles de comprender si no se cuenta con explicaciones adicionales. Por ello, se propuso incorporar descripciones que faciliten su interpretación. | Rivaldo Muñoz, Christopher Azabache, Noelia Paquiyauri |
+| Búsqueda y generación de reportes | Los participantes propusieron incorporar filtros por fechas, órdenes de trabajo y estados de recuperación, así como opciones para descargar reportes con el historial y las lecturas de los componentes. | Rivaldo Muñoz, Christopher Azabache, Noelia Paquiyauri |
+
+**Resultados de las valoraciones de las tareas**
+
+Además de los comentarios obtenidos durante las entrevistas, se analizaron las puntuaciones asignadas por los participantes respecto a la facilidad de ejecución y la utilidad de las funcionalidades evaluadas.
+
+| **Segmento** | **Participantes** | **Facilidad promedio** | **Utilidad promedio** |
+|---|---:|---:|---:|
+| Recuperation Supplier | 3 | 4.33/5 | 4.75/5 |
+| Asset Owner | 3 | 4.50/5 | 4.50/5 |
+
+En el segmento Recuperation Supplier, la facilidad promedio fue de 4.33/5 y la utilidad de 4.75/5. Esto refleja una valoración favorable de las funcionalidades relacionadas con el registro de componentes, la configuración de recetas HVOF y el seguimiento de las sesiones de rociado. Las principales oportunidades de mejora se relacionan con la incorporación de observaciones, las explicaciones de parámetros técnicos y los filtros adicionales para consultar componentes y sesiones anteriores.
+
+En el segmento Asset Owner, ambas dimensiones obtuvieron un promedio de 4.50/5. Los resultados reflejan una percepción favorable del registro de organizaciones y de la consulta del historial de los componentes recuperados. No obstante, los participantes identificaron oportunidades de mejora relacionadas con las indicaciones de los campos, la interpretación de información técnica y la búsqueda y descarga de reportes.
+
+**Contraste con los assumptions**
+
+| **Assumption (sección 1.2.2.2)** | **Resultado del análisis de validación** |
 |---|---|
-| Nombres y apellidos | Christopher |
-| Edad | 27 años |
-| Distrito | Surquillo |
-| Ocupación | Analista de gestión de activos y mantenimiento |
-| Duración | 6 minutos |
-| URL | Pendiente de agregar |
-| Screenshot | Pendiente de agregar |
-| **Resumen** | **Lo más valorado:** Consultar el historial de los componentes y tener la información organizada en un solo lugar. **Lo menos valorado:** Algunos datos técnicos podrían ser difíciles de interpretar. **Comentarios sobre la experiencia:** Consideró directo el registro y el inicio de sesión. Sugirió ejemplos en algunos campos, filtros específicos y reportes descargables. |
+| Los parámetros de proceso se pierden o no son consultables (Feature Assumption 1). | Respaldado parcialmente: durante las entrevistas se valoró la posibilidad de consultar las lecturas por banda, las recetas y el historial de sesiones. Asimismo, los participantes destacaron la importancia de centralizar la información y consultar los antecedentes de los procesos. Sin embargo, las entrevistas no demuestran que los parámetros se pierdan actualmente ni permiten determinar la frecuencia de este problema. |
+| Vincular cada sesión con su OF, WO y componente permite reconstruir la historia de la pieza (Feature Assumption 2). | Respaldado parcialmente: los participantes de Recuperation Supplier valoraron el registro relacionado de clientes, componentes y órdenes de recuperación, así como la consulta de sesiones anteriores. Además, identificaron la necesidad de contar con filtros adicionales para localizar componentes. Los resultados respaldan la utilidad de relacionar esta información, aunque no comprueban completamente la reconstrucción de toda la historia de la pieza. |
+| La presión por trazabilidad proviene del cliente minero (Business Assumption 2). | Pendiente de validación completa: los participantes de ambos segmentos destacaron la importancia de consultar antecedentes, registros y evidencia digital para supervisar los procesos y evaluar proveedores. Sin embargo, las entrevistas no profundizaron específicamente en las exigencias de trazabilidad de los clientes mineros. |
+| Las fallas recurrentes no se detectan ni se atribuyen a una parte (Feature Assumption 6). | Pendiente de validación: durante las entrevistas se valoró la identificación de desviaciones en las lecturas de las sesiones de rociado y la consulta de antecedentes. No obstante, las actividades realizadas no evaluaron específicamente el registro de fallas recurrentes, su frecuencia ni la identificación de las partes responsables. |
+| El registro de vida útil contra el PCR permite evaluar el desempeño real (Feature Assumption 8). | Pendiente de validación: los participantes del segmento Asset Owner destacaron la utilidad del historial de sesiones, las fechas de recuperación y los resultados de las mediciones para realizar el seguimiento de los componentes. Sin embargo, no se evaluó directamente la relación entre la vida útil y el PCR, por lo que el supuesto requiere una validación específica. |
+| La minera necesita una vista consolidada de sus componentes, sin importar el proveedor (Feature Assumption 10). | Respaldado parcialmente: los participantes de Asset Owner valoraron la consulta del historial y las lecturas de los componentes desde una misma plataforma, destacando la importancia de contar con información organizada para evaluar proveedores y gestionar activos. Sin embargo, no se probó directamente una vista consolidada que integre componentes de diferentes proveedores. |
 
-#### Entrevista 3: Noelia Paquiyauri
+**Conclusiones del análisis**
 
-| Campo | Detalle |
-|---|---|
-| Nombres y apellidos | Noelia Paquiyauri |
-| Edad | 26 años |
-| Distrito | Centro de Lima |
-| Ocupación | Pendiente de confirmar |
-| Duración | 8 minutos |
-| URL | Pendiente de agregar |
-| Screenshot | Pendiente de agregar |
-| **Resumen** | **Lo más valorado:** Pendiente de confirmar. **Lo menos valorado:** Pendiente de confirmar. **Comentarios sobre la experiencia:** Pendiente de completar con las observaciones de la entrevista. |
+1. Las entrevistas de validación evidenciaron que la centralización de la información constituye uno de los aspectos más valorados de Reliant. Los participantes de ambos segmentos destacaron la utilidad de consultar registros, antecedentes y datos técnicos desde una misma plataforma, lo que respalda la importancia de las funcionalidades relacionadas con la gestión de componentes, órdenes y sesiones de recuperación (Epics E03, E04 y E05).
+
+2. En el segmento Recuperation Supplier, las funcionalidades de registro de clientes, componentes y órdenes, configuración de recetas HVOF y seguimiento de sesiones de rociado fueron consideradas útiles para organizar y supervisar los procesos de recuperación. Sin embargo, se identificó la necesidad de incorporar campos de observaciones, explicaciones de los parámetros técnicos y filtros adicionales para facilitar la consulta de información.
+
+3. En el segmento Asset Owner, la consulta del historial de sesiones y las lecturas de los componentes fue especialmente valorada porque permite revisar los antecedentes de recuperación y disponer de información para evaluar a los proveedores. Esto respalda la importancia de las funcionalidades relacionadas con los reportes y la consulta de información histórica (Epic E08).
+
+4. Ambos segmentos identificaron oportunidades de mejora relacionadas con la búsqueda y organización de información. En particular, se propuso incorporar filtros por fechas, órdenes y componentes, así como opciones para descargar reportes y facilitar la interpretación de los datos técnicos. Estas necesidades deben considerarse en las siguientes iteraciones de la plataforma.
+
+5. Finalmente, el seguimiento de los componentes y la consulta de sus antecedentes fueron aspectos relevantes para el segmento Asset Owner. No obstante, la relación entre las sesiones de recuperación, el PCR, la vida útil y las fallas prematuras requiere una validación más específica antes de considerar completamente respaldadas las funcionalidades relacionadas con el seguimiento del desempeño de los componentes (Epic E09).
+
+
+
 
 ### 5.3.3. Evaluaciones según heurísticas.
 
