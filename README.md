@@ -27,7 +27,7 @@ Proyecto
 |:----------:|:-------------------------------------| 
 | u20241b962 | Navarro Aldoradin, Carolina Celeste  |
 | u20241f577 | Rivera Aguilar, Scarlet Josefina     |
-| u202317807 | Fernandez Seer, Mario Alonso         |
+
 
 **Periodo 202620**  
 
@@ -259,7 +259,6 @@ Ser la plataforma de referencia en Latinoamérica para el monitoreo y la trazabi
 |:------------------------------------------------------------------------|------------------------------------|-----------------------|-------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | <img src="assets/img/1.chapter-i/1.1.startup-profile/1.1.2.team-members-profiles/carolina-navarro.jpeg">  | Carolina Celeste Navarro Aldoradin | u20241b962            | Ingeniería de Software, Universidad Peruana de Ciencias Aplicadas | Cuento con conocimiento del lenguaje Java, C#, C++, Javascript, Python y Ladder. Asimismo, cuento con experiencia en proyectos de integración, monitoreo e IoT en entornos industriales.  |
 | <img src="assets/img/1.chapter-i/1.1.startup-profile/1.1.2.team-members-profiles/scarlet-rivera.png"> | Scarlet Josefina Rivera Aguilar    | u20241f577            | Ingeniería de Software, Universidad Peruana de Ciencias Aplicadas | Durante mi formación en Ingeniería de Software, actualmente en quinto ciclo, he desarrollado conocimientos en distintos lenguajes de programación, organización y planificación de proyectos. Asimismo, he participado en proyectos académicos relacionados con el desarrollo de aplicaciones web, diseño de interfaces y elaboración de prototipos. |
-| <img width="640" height="641" alt="image" src="https://github.com/user-attachments/assets/841e55fc-64c0-4acc-9e4f-a4f0530d995a" /> | Mario Alonso Fernández Seer | U202317807 | Ingeniería de Software, Universidad Peruana de Ciencias Aplicadas | Cuento con conocimientos en C++, Python, JavaScript, desarrollo web y diseño de bases de datos. Asimismo, poseo habilidades para el análisis de requisito, la documentación de proyectos y la investigación de usuarios. En Reliant participé en el levantamiento y análisis de información del segmento Asset Owner. |
 
 
 ## 1.2. Solution Profile
@@ -478,7 +477,7 @@ Se formula un hypothesis statement por cada feature assumption enunciado en la s
 
 
 ### 1.2.2.4. Lean UX Canvas.
-A continuación, se presenta el Lean UX Canvas (versión 2 de Jeff Gothelf) elaborado por el equipo. Este artefacto consolida el problema de negocio, los resultados esperados, los usuarios, los beneficios, las soluciones propuestas y las hipótesis del proyecto Reliant. Asimismo, los apartados 7 y 8 establecen las prioridades de aprendizaje y el trabajo mínimo necesario para validar los supuestos durante el primer ciclo de experimentación.
+A continuación, se presenta el Lean UX Canvas (versión 2 de Jeff Gothelf) elaborado por el equipo. Este artefacto consolida el problema de negocio, los resultados esperados, los usuarios, los beneficios, las soluciones propuestas y las hipótesis del proyecto Reliant. Asimismo, las secciones 7 y 8 establecen las prioridades de aprendizaje y el trabajo mínimo necesario para validar los supuestos durante el primer ciclo de experimentación.
 
 **1. Business Problem**
 Las organizaciones que operan procesos de recubrimiento térmico HVOF generan información relevante durante cada sesión de rociado mediante el PLC del equipo. Sin embargo, estos datos permanecen frecuentemente en registros locales, archivos aislados o formatos manuales que no se encuentran vinculados con la orden de fabricación (OF), la orden de trabajo (WO), el componente, la receta utilizada ni su desempeño posterior en campo.
@@ -4881,7 +4880,7 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Timing de inicio | 34:19 |
 | Duración | 6 minutos 49 segundos |
 | URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
-| Screenshot | <img src="assets/img/chapter-ii/needfinding/Christopher_segmento2.png"> |
+| Screenshot | <img src="assets/img/chapter-ii/needfinding/Christoper_segmento2.png"> |
 | **Resumen** | **Lo más valorado:** La posibilidad de consultar el historial de los componentes y tener la información organizada en un solo lugar. **Lo menos valorado:** Algunos datos técnicos podrían ser difíciles de interpretar si no se cuenta con una explicación adicional. **Comentarios sobre la experiencia:** Consideró directo el registro y el inicio de sesión. Valoró la posibilidad de revisar los antecedentes de los componentes y consultar los resultados de su recuperación antes de tomar decisiones. Señaló que confiaría en la evidencia digital si permite verificar su origen y consultar información completa del proceso. Sugirió incorporar ejemplos en algunos campos, filtros más específicos y opciones para descargar reportes con el historial y las lecturas de cada componente. |
 
 #### Entrevista 3: Rivaldo Muñoz
