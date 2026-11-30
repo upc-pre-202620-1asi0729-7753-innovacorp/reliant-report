@@ -123,10 +123,13 @@ Para la entrega TB1, el informe se actualizó siguiendo el mismo flujo de Git Fl
 
 Para la entrega AV2, el informe se trabajó en la rama `feature/av2-report` creada desde `develop` y se publicó con las ramas `release/2.1.x`. Rivera Aguilar, Scarlet Josefina actualizó los mock-ups del Landing Page y de la Web Application y las evidencias de las entrevistas de validación (78 commits); Navarro Aldoradin, Carolina Celeste reescribió el Student Outcome, unificó los statements del Capítulo I, actualizó los diagramas del Capítulo IV (componentes, clases del Frontend y base de datos), la configuración de despliegue y redactó la sección del Sprint 3, la evaluación heurística, las conclusiones y los anexos; Fernandez Seer, Mario Alonso aportó la documentación del reporte de sesión y las conclusiones de la evaluación heurística.
 
+Para la entrega final (TF), el informe se trabajó en ramas `feature/*` creadas desde `develop` (sprint goals en lenguaje de negocio, sprint backlogs con estado por tarea, sección 5.2.4 del Sprint 4, orden de los diagramas del núcleo del negocio a IAM, Anexo C de usuarios de prueba y retiro del integrante que dejó el equipo) y se publicó con la rama `release/3.0.0`. Navarro Aldoradin, Carolina Celeste redactó la sección del Sprint 4 y las correcciones de la revisión del docente; Rivera Aguilar, Scarlet Josefina actualizó las evidencias de las entrevistas de validación, la carátula y los videos. El gráfico de contribuidores de GitHub de `reliant-report` al cierre de la TF muestra 364 commits de scarletriveraaguilar-spec y 177 de genixmvp en el periodo del curso.
+
 | Entrega | Contribuidores (commits por semana, generado del historial de GitHub) |
 |---|---|
 | TB1 | <img src="assets/img/5.chapter-v/report-contributors-tb1.png" width="720"> |
 | AV2 | <img src="assets/img/5.chapter-v/report-contributors-av2.png" width="720"> |
+| TF | <img src="assets/img/5.chapter-v/report-contributors-tf.png" width="720"> |
 
 
 # Contenido
