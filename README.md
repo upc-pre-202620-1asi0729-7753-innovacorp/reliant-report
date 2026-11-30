@@ -1,3 +1,12 @@
+<style>
+@media print { @page { size: A4 portrait; margin: 14mm; } }
+body { max-width: 100%; }
+table { width: 100% !important; table-layout: fixed; border-collapse: collapse; font-size: 9pt; word-wrap: break-word; overflow-wrap: anywhere; }
+th, td { padding: 3px 5px; vertical-align: top; }
+img { max-width: 100%; height: auto; }
+pre, code { white-space: pre-wrap; word-break: break-word; }
+</style>
+
 <br><br><br>
 
 <div align="center">
