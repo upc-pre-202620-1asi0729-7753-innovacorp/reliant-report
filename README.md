@@ -4896,19 +4896,21 @@ Los commits del Sprint 4 se realizaron en ramas `feature/*` integradas a `develo
 
 #### 5.2.4.5. Execution Evidence for Sprint Review.
 
-El flujo verificado en el Sprint Review recorre las historias cerradas en el sprint sobre la plataforma desplegada:
+Las capturas siguientes se tomaron sobre la Web Application 3.0.0 y los Web Services 2.1.1 desplegados en Azure, recorriendo las historias cerradas en el sprint con los usuarios de prueba del Anexo C. El recorrido completo está grabado en el video About the Product del Sprint 4 (sección 5.4).
 
-| # | Historia | Evidencia |
-|---|---|---|
-| 1 | US10 · US11 | Importación del catálogo de tags del controlador (CSV exportado del PLC) y confirmación del mapeo de `FDR.Oxygen_Flow` → `oxygen_flow` (lpm), `HVOF.Recipe_Number` → número de receta y `HVOF.Spray_On` → rociado activo desde el detalle del sistema HVOF. |
-| 2 | US55 · US12 | Definición de `oxygen_fuel_ratio = oxygen_flow / fuel_flow` en la receta y cambio de estado del sistema a Mantenimiento/Activo; la telemetría es rechazada mientras el sistema no está activo. |
-| 3 | US52 · US57 · US56 | El simulador de telemetría (`tools/telemetry-simulator`) envía lotes sin sesión activa: la plataforma abre una sesión *Sin asignar*, la Web Application la muestra con el banner y el supervisor la asigna a una orden y receta; la verificación de receta pasa a *Verificada* o *No coincide* según el número cargado en el controlador. |
-| 4 | US31 · US32 · US34 · US29 | Las desviaciones y el caso de falla crítico generan alertas visibles en la campana y en la vista de Alertas; al tercer caso del mismo parámetro la plataforma marca el patrón recurrente; el supervisor atiende la alerta y queda registrado. |
-| 5 | US40 · US42 · US43 · US17 | Registro del retorno de campo de un componente entregado, resultado PCR calculado por la plataforma (falla prematura con las sesiones de origen) y reporte de cumplimiento PCR por proveedor, modelo y tipo de componente. |
-| 6 | US39 · US41 · US61 | Con el usuario de la minera: lista consolidada de componentes con proveedor y última entrega, historial del componente y sus certificados; con el proveedor: plantilla compartida con usuarios específicos. |
-| 7 | US33 · US58 · US51 | Preferencias de unidades y canal de correo del usuario; el correo de alerta sale por Mailchimp Transactional cuando la clave está configurada y la alerta permanece in-app cuando no. |
-
-Las capturas de este recorrido se encuentran en la carpeta `assets/img/5.chapter-v/5.2.4/` y en el video About the Product del Sprint 4 (sección 5.4).
+| # | Historias | Evidencia | Captura |
+|---|---|---|---|
+| 1 | US10 · US11 | Importación del catálogo de tags del controlador (CSV exportado del PLC) y confirmación del mapeo de `FDR.Oxygen_Flow` → `oxygen_flow` (lpm), `HVOF.Recipe_Number` → número de receta y `HVOF.Spray_On` → rociado activo desde el detalle del sistema HVOF. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-01-tag-mapping.png" width="480"> |
+| 2 | US55 · US12 | Parámetro derivado `oxygen_fuel_ratio = oxygen_flow / fuel_flow` en la receta y cambio de estado del sistema HVOF desde el chip de estado; la telemetría se rechaza mientras el sistema no está activo. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-02-derived-parameters-and-status.png" width="480"> |
+| 3 | US52 · US57 | El simulador de telemetría envía lotes sin sesión activa: la plataforma abre una sesión *Sin asignar* y la Web Application la muestra con el banner y el botón *Asignar*. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-03-unassigned-session.png" width="480"> |
+| 4 | US57 · US56 | Asignación de la sesión a una orden y receta; chips de verificación de receta (*Verificada* / *No coincide*) y pasadas abiertas y cerradas automáticamente con el flag de rociado. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-04-session-assigned-verification.png" width="480"> |
+| 5 | US31 · US32 · US34 | Campana con alertas pendientes, vista de Alertas con filtros por estado y severidad, enlace al caso de falla y *Marcar como atendida*. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-05-alerts.png" width="480"> |
+| 6 | US29 · US38 | Reporte de frecuencia de fallas (patrones recurrentes con periodo y umbral, gráfico y tabla por sistema · parámetro · banda) y badge *recurrente* en la lista de casos. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-06-fault-frequency.png" width="480"> |
+| 7 | US40 · US42 · US43 · US17 | Detalle del componente con su historial (recuperaciones y sesiones) y registro del retorno de campo con el resultado PCR calculado por la plataforma. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-07-field-return.png" width="480"> |
+| 8 | US42 | Cumplimiento PCR agrupado por proveedor, modelo de máquina y tipo de componente. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-08-pcr-compliance.png" width="480"> |
+| 9 | US39 · US41 | Con el usuario de la minera: lista consolidada de componentes con proveedor y última entrega, y certificados del componente. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-09-asset-owner-components.png" width="480"> |
+| 10 | US61 | Compartición de una plantilla de reporte con usuarios específicos. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-10-template-sharing.png" width="480"> |
+| 11 | US33 · US58 · US06 | Preferencias de unidades y canal de correo, y suscripción vigente en el menú de cuenta. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-11-preferences-and-subscription.png" width="480"> |
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review.
 
@@ -4925,6 +4927,8 @@ La documentación OpenAPI de los Web Services 2.1.x está publicada en [https://
 | Notifications | `GET /api/v1/alerts`, `GET /api/v1/alerts/{id}`, `PATCH /api/v1/alerts/{id}/attention`, `POST /api/v1/newsletter/subscriptions` | US31–US34, US51, US49 |
 | Reporting | `PATCH /api/v1/report-templates/{id}/sharing`, `GET /api/v1/generated-reports?componentId=` | US61, US41 |
 
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.6-swagger-alerts.png" alt="Documentación OpenAPI del bounded context Notifications" width="720"></p>
+
 Cada endpoint documenta sus respuestas RFC 9457 (`400 VALIDATION_ERROR`, `403 ACCESS_FORBIDDEN`, `404 *_NOT_FOUND`, `409 *_CONFLICT`, `422 BUSINESS_RULE_VIOLATION`, `503 SERVICE_UNAVAILABLE`) con el mensaje localizado según `Accept-Language`.
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review.
@@ -4937,6 +4941,16 @@ Cada endpoint documenta sus respuestas RFC 9457 (`400 VALIDATION_ERROR`, `403 AC
 
 El orden de publicación fue Web Services primero (la Web Application 3.0.0 consume los endpoints de la 2.1.x) y luego Web Application y Landing Page.
 
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-github-actions-platform.png" alt="GitHub Actions del despliegue de los Web Services 2.1.1" width="720"></p>
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-azure-app-settings.png" alt="App settings del App Service reliant-platform" width="720"></p>
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-swagger-2.1.png" alt="Swagger UI de los Web Services 2.1.1 desplegados" width="720"></p>
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-github-actions-webapp.png" alt="GitHub Actions del despliegue de la Web Application 3.0.0" width="720"></p>
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-webapp-3.0.0.png" alt="Web Application 3.0.0 desplegada" width="720"></p>
+
 #### 5.2.4.8. Team Collaboration Insights during Sprint.
 
 | Repositorio | Commits del sprint (sin merges) | genixmvp | scarletriveraaguilar-spec | MrBaru |
@@ -4947,6 +4961,10 @@ El orden de publicación fue Web Services primero (la Web Application 3.0.0 cons
 | `reliant-report` | — | Sprint 4, sprint goals, sprint backlogs, diagramas y anexos | Videos y evidencias de validación | Product Backlog y Trello |
 
 El trabajo de los Web Services se repartió por bounded context en ramas `feature/*`: Rivera Aguilar llevó los eventos de integración, la reconstitución de agregados y la localización de errores (release 1.1.0), y Navarro Aldoradin Billing, Docker, las fachadas y el cierre del backlog (releases 2.0.0 y 2.1.x). En la Web Application cada feature del backend tuvo su contraparte en una rama propia, y la release 3.0.0 se publicó recién con los Web Services 2.1.x desplegados. Los gráficos de contribuidores de GitHub (Insights → Contributors) de cada repositorio reflejan esta distribución para el rango 2026-11-14 → 2026-11-29.
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-platform.png" alt="Contribuidores de reliant-platform en el Sprint 4" width="720"></p>
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-webapp.png" alt="Contribuidores de reliant-webapp en el Sprint 4" width="720"></p>
 
 ## 5.3. Validation Interviews.
 
