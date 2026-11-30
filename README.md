@@ -1,8 +1,22 @@
+<style>
+@media print { @page { size: A4 portrait; margin: 14mm; } }
+body { max-width: 100%; }
+table { width: 100% !important; table-layout: fixed; border-collapse: collapse; font-size: 9pt; word-wrap: break-word; overflow-wrap: anywhere; }
+th, td { padding: 3px 5px; vertical-align: top; }
+img { max-width: 100%; height: auto; }
+pre, code { white-space: pre-wrap; word-break: break-word; }
+</style>
+
+<br><br><br>
+
 <div align="center">
- <img src="assets/img/logo-upc.png">
+
+  
+<img src="assets/img/logo-upc.png" width="40">
 
 Universidad Peruana de Ciencias Aplicadas  
 Carrera de Ingeniería de Software  
+<br>
 
 **1ASI0729**  
 
@@ -13,25 +27,48 @@ NRC
 ### **Informe del Trabajo Final**  
 Docente  
 **Bautista Ubillús, Efrain Ricardo**
+<br><br>
 
-
-  
 Equipo  
 **InnovaCorp**  
 Proyecto  
 **Reliant**
+<br><br>
 
 **Integrantes**
 
-| Código     | Apellidos y Nombres                  |
-|:----------:|:-------------------------------------| 
-| u20241b962 | Navarro Aldoradin, Carolina Celeste  |
-| u20241f577 | Rivera Aguilar, Scarlet Josefina     |
+<table align="center" style="display: inline-table; width: auto; border-collapse: collapse; border: none; margin: 0 auto;">    <tbody>
+        <tr style="border: none;">
+            <td align="center" style="border: none; padding: 4px 20px;">
+                <strong>Código</strong>
+            </td>
+            <td align="center" style="border: none; padding: 4px 20px;">
+                <strong>Apellidos y Nombres</strong>
+            </td>
+        </tr>
+        <tr style="border: none;">
+            <td align="center" style="border: none; padding: 4px 20px;">
+                u20241b962
+            </td>
+            <td align="center" style="border: none; padding: 4px 20px;">
+                Navarro Aldoradin, Carolina Celeste
+            </td>
+        </tr>
+        <tr style="border: none;">
+            <td align="center" style="border: none; padding: 4px 20px;">
+                u20241f577
+            </td>
+            <td align="center" style="border: none; padding: 4px 20px;">
+                Rivera Aguilar, Scarlet Josefina
+            </td>
+        </tr>
+    </tbody>
+</table>
 
+<br>
 
 **Periodo 202620**  
-
-
+<br>
 **Noviembre, 2026**
 
 </div>
@@ -83,6 +120,8 @@ Proyecto
 | 2.1.3 | 2026-11-25 | Rivera Aguilar, Scarlet Josefina | Implementación de un interceptor HTTP en Angular para incorporar automáticamente el idioma seleccionado por el usuario en el encabezado `Accept-Language` de las solicitudes HTTP. Asimismo, ampliación del manejo de errores para procesar respuestas Problem Details conforme a RFC 9457, contemplando los campos `detail`, `invalidParams`, `errors`, `details` y `title`. |
 | 2.1.3 | 2026-11-25 | Rivera Aguilar, Scarlet Josefina | Implementación de la funcionalidad para restaurar las reglas de fallas predeterminadas en la Web Application, mediante la integración con el endpoint `POST /api/v1/fault-rules/defaults`, la incorporación del método `restoreDefaultFaultRules()` en `FaultDiagnosisApi`, su integración en el store y la implementación de la acción de restauración en la interfaz de usuario. |
 | 2.1.3 | 2026-11-25 | Rivera Aguilar, Scarlet Josefina | Verificación de los cambios implementados en la Web Application mediante la ejecución de `npm run build`, comprobando que el proyecto finalizara correctamente la compilación. |
+| 4.0.0 | 2026-11-29 | Navarro Aldoradin, Carolina Celeste | Entrega final: retiro del integrante que dejó el equipo al cierre del Sprint 3 (carátula, perfiles, Student Outcome, Sprint 4); Sprint Goals en español y en lenguaje de negocio; Sprint Backlogs completos con estado por tarea; sección 5.2.4 Sprint 4 (Web Services 2.1.x y Web Application 3.0.0); diagramas de componentes, clases y base de datos ordenados del núcleo del negocio a IAM; Anexo C con usuarios de prueba por segmento. |
+
 
 # Project Report Collaboration Insights
 
@@ -93,11 +132,25 @@ Para la entrega TB1, el informe se actualizó siguiendo el mismo flujo de Git Fl
 
 Para la entrega AV2, el informe se trabajó en la rama `feature/av2-report` creada desde `develop` y se publicó con las ramas `release/2.1.x`. Rivera Aguilar, Scarlet Josefina actualizó los mock-ups del Landing Page y de la Web Application y las evidencias de las entrevistas de validación (78 commits); Navarro Aldoradin, Carolina Celeste reescribió el Student Outcome, unificó los statements del Capítulo I, actualizó los diagramas del Capítulo IV (componentes, clases del Frontend y base de datos), la configuración de despliegue y redactó la sección del Sprint 3, la evaluación heurística, las conclusiones y los anexos; Fernandez Seer, Mario Alonso aportó la documentación del reporte de sesión y las conclusiones de la evaluación heurística.
 
-| Entrega | Contribuidores (commits por semana, generado del historial de GitHub) |
-|---|---|
-| TB1 | <img src="assets/img/5.chapter-v/report-contributors-tb1.png" width="720"> |
-| AV2 | <img src="assets/img/5.chapter-v/report-contributors-av2.png" width="720"> |
+Para la entrega final (TB2), el informe se trabajó en ramas `feature/*` creadas desde `develop` (sprint goals en lenguaje de negocio, sprint backlogs con estado por tarea, sección 5.2.4 del Sprint 4, orden de los diagramas del núcleo del negocio a IAM, Anexo C de usuarios de prueba y retiro del integrante que dejó el equipo) y se publicó con la rama `release/4.0.0`. Navarro Aldoradin, Carolina Celeste redactó la sección del Sprint 4 y las correcciones de la revisión del docente; Rivera Aguilar, Scarlet Josefina actualizó las evidencias de las entrevistas de validación, la carátula y los videos. El gráfico de contribuidores de GitHub de `reliant-report` al cierre del TB2 muestra 364 commits de scarletriveraaguilar-spec y 177 de genixmvp en el periodo del curso.
 
+Gráficos de contribuidores de GitHub (Insights → Contributors) al cierre de la entrega final:
+
+**Informe — `reliant-report`**
+
+<p align="center"><img src="assets/img/5.chapter-v/report-contributors-tf.png" alt="Contribuidores de reliant-report" width="720"></p>
+
+**Web Services — `reliant-platform`**
+
+<p align="center"><img src="assets/img/5.chapter-v/report-contributors-platform-tf.png" alt="Contribuidores de reliant-platform" width="720"></p>
+
+**Web Application — `reliant-webapp`**
+
+<p align="center"><img src="assets/img/5.chapter-v/report-contributors-webapp-tf.png" alt="Contribuidores de reliant-webapp" width="720"></p>
+
+**Landing Page — `reliant-website`**
+
+<p align="center"><img src="assets/img/5.chapter-v/report-contributors-website-tf.png" alt="Contribuidores de reliant-website" width="720"></p>
 
 # Contenido
 
@@ -212,6 +265,15 @@ Para la entrega AV2, el informe se trabajó en la rama `feature/av2-report` crea
       - [5.2.3.6. Services Documentation Evidence for Sprint Review.](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review.](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint.](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4.](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators.](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4.](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review.](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review.](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review.](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review.](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint.](#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews.](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas.](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas.](#532-registro-de-entrevistas)
@@ -224,6 +286,7 @@ Para la entrega AV2, el informe se trabajó en la rama `feature/av2-report` crea
 - [Anexos](#anexos)
   - [Anexo A: Links importantes](#anexo-a-links-importantes)
   - [Anexo B: Videos de Exposiciones](#anexo-b-videos-de-exposiciones)
+  - [Anexo C: Usuarios de prueba por segmento](#anexo-c-usuarios-de-prueba-por-segmento)
 
 # Student Outcome
 
@@ -238,8 +301,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| Comunica oralmente con efectividad a diferentes rangos de audiencia. | **Navarro Aldoradin, Carolina Celeste**<br>**AV1:** Condujo las entrevistas de necesidades con personal de operaciones, calidad y mantenimiento de una empresa de recubrimiento HVOF y con personal de confiabilidad del cliente minero, adaptando el lenguaje técnico del rociado térmico al rol de cada entrevistado; expuso en el video de la entrega el problema, los segmentos y la propuesta de valor.<br>**TB1:** Presentó en el video de exposición la arquitectura de software (C4, bounded contexts y diagramas de clases) para una audiencia técnica y el flujo de la Web Application para una audiencia de negocio; grabó el video de navegación del producto del Sprint 2.<br>**AV2:** Explicó en la exposición el diseño de los Web Services (DDD, seguridad JWT, eventos de dominio entre bounded contexts) y demostró el flujo de extremo a extremo desde el Quick Start hasta el certificado en PDF; grabó su participación en los videos About the Product y About the Team.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Expuso el Lean UX Process, incluyendo el Problem Statement, Assumptions, Hypothesis Statements y Lean UX Canvas, así como el análisis de competidores y las estrategias de diferenciación de la solución, utilizando ejemplos relacionados con el dominio minero para explicar la problemática y la propuesta de valor a una audiencia no especializada.<br>**TB1:** Presentó en el video de exposición los resultados del diseño UX/UI, incluyendo Style Guidelines, Information Architecture, Landing Page Wireframes, Web Application Wireframes, Wireflow Diagrams, Mock-ups y User Flow Diagrams, explicando las decisiones de diseño, la organización de las interfaces y los recorridos de interacción de los usuarios ante una audiencia mixta.<br>**AV2:** Expuso la evolución de la identidad visual y de la experiencia de usuario del Landing Page y de la Web Application, incluyendo las actualizaciones de interfaces, navegación, organización de contenidos y prototipos interactivos. Explicó las decisiones de diseño y las mejoras incorporadas a partir de los resultados de las entrevistas de validación y de las evaluaciones de usabilidad; participó en la elaboración de la presentación Keynote del Avance 2 y en el video About the Team.<br><br>**Fernandez Seer, Mario Alonso**<br>**AV1:** Presentó en el video de la entrega los user personas, el user task matrix y el impact mapping, relacionando cada artefacto con los roles del taller HVOF.<br>**TB1:** Expuso el Sprint 1 y el Sprint 2 (planning, backlog y evidencias) y el despliegue en Azure, dirigido a una audiencia que evalúa el proceso de ingeniería.<br>**AV2:** Explicó en la exposición el reporte de sesión con exportación a CSV y la robustez del sondeo de lecturas en vivo; participó en el video About the Team. | Las exposiciones por entrega obligaron al equipo a preparar un guion por audiencia: los diagramas de arquitectura se explican con el vocabulario del dominio HVOF cuando el receptor es el usuario del taller y con el vocabulario de DDD cuando el receptor es el docente o un desarrollador. Grabar los videos de exposición y de producto permitió ensayar, cortar y volver a grabar hasta que cada mensaje fuera claro y entrara en el tiempo asignado. Las entrevistas mostraron que la comunicación oral efectiva empieza por escuchar: adaptar las preguntas al rol del entrevistado produjo hallazgos que no se habían previsto en la guía. Al cierre del AV2, el equipo es capaz de presentar el mismo producto a una audiencia técnica y a una de negocio sin perder precisión. |
-| Comunica por escrito con efectividad a diferentes rangos de audiencia. | **Navarro Aldoradin, Carolina Celeste**<br>**AV1:** Redactó la descripción de la startup, los antecedentes y la problemática con la técnica 5W2H, el EventStorming y el lenguaje ubicuo, además de las User Stories con criterios de aceptación en formato Gherkin.<br>**TB1:** Documentó los diagramas de arquitectura (contexto, contenedores, componentes), los diagramas de clases y de base de datos, la gestión de configuración de software (ramas, convenciones y despliegue) y las evidencias de los Sprints 1 y 2 en el informe.<br>**AV2:** Escribió la documentación de los Web Services (README, CHANGELOG, guía de despliegue en Azure paso a paso y documentación OpenAPI con descripciones por endpoint), la sección del Sprint 3 del informe y los mensajes de commit bajo Conventional Commits en inglés.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Redactó y desarrolló el Lean UX Process, incluyendo el Problem Statement, Assumptions, Hypothesis Statements y Lean UX Canvas; documentó el análisis competitivo y las estrategias de diferenciación de la solución. Desarrolló el contenido correspondiente a las entrevistas, incluyendo su diseño, registro y análisis, organizando los hallazgos para identificar las necesidades y expectativas de los usuarios.<br>**TB1:** Documentó los Style Guidelines y la Information Architecture, incluyendo los sistemas de organización, etiquetado, búsqueda y navegación. Elaboró y documentó los Landing Page Wireframes, Web Application Wireframes, Wireflow Diagrams, Mock-ups y User Flow Diagrams, explicando la estructura de las interfaces y los recorridos de interacción. Asimismo, desarrolló los prototipos interactivos y organizó las evidencias correspondientes a los diseños y entrevistas.<br>**AV2:** Actualizó los mock-ups del Landing Page y de la Web Application, y documentó las evidencias de las entrevistas de validación. Desarrolló la documentación correspondiente al diseño y registro de Validation Interviews, así como la evaluación heurística de la aplicación web en colaboración con el equipo. Participó en la elaboración de las conclusiones y recomendaciones del proyecto y en la preparación de la presentación Keynote del Avance 2, organizando los resultados, hallazgos y evidencias para comunicar la evolución de la solución.<br><br>**Fernandez Seer, Mario Alonso**<br>**AV1:** Redactó los user personas, el user task matrix, los user journey maps y el impact mapping.<br>**TB1:** Documentó el Product Backlog, los Sprint Backlogs en Trello y las secciones de evidencia de desarrollo de los Sprints 1 y 2.<br>**AV2:** Redactó la documentación del reporte de sesión y la exportación a CSV y las conclusiones de las evaluaciones heurísticas. | El informe se escribe para dos lectores a la vez: el docente, que evalúa el proceso, y un futuro integrante o cliente, que necesita entender el producto. Por eso cada artefacto va precedido de un párrafo que explica qué es, cómo se construyó y cómo se lee. Separar los idiomas por audiencia (español en el informe y en las entrevistas; inglés en el código, los commits, la documentación OpenAPI y la interfaz por defecto) evitó ambigüedades y mantuvo la coherencia con la internacionalización del producto. La guía de despliegue y los README permitieron que un integrante repitiera el despliegue sin asistencia, lo que confirma que la comunicación escrita fue efectiva. Al cierre del AV2, el equipo mantiene un registro de versiones del informe y un CHANGELOG por producto que comunican los cambios a cualquier lector. |
+| Comunica oralmente con efectividad a diferentes rangos de audiencia. | **Navarro Aldoradin, Carolina Celeste**<br>**AV1:** Condujo las entrevistas de necesidades con personal de operaciones, calidad y mantenimiento de una empresa de recubrimiento HVOF y con personal de confiabilidad del cliente minero, adaptando el lenguaje técnico del rociado térmico al rol de cada entrevistado; expuso en el video de la entrega el problema, los segmentos y la propuesta de valor.<br>**TB1:** Presentó en el video de exposición la arquitectura de software (C4, bounded contexts y diagramas de clases) para una audiencia técnica y el flujo de la Web Application para una audiencia de negocio; grabó el video de navegación del producto del Sprint 2.<br>**AV2:** Explicó en la exposición el diseño de los Web Services (DDD, seguridad JWT, eventos de dominio entre bounded contexts) y demostró el flujo de extremo a extremo desde el Quick Start hasta el certificado en PDF; grabó su participación en los videos About the Product y About the Team.<br>**TB2:** Presentó en el video About the Product del Sprint 4 el cierre del backlog con el lenguaje de cada audiencia: para el proveedor, la sesión abierta por la telemetría, las alertas y el retorno de campo; para la minera, la vista consolidada, los certificados y el cumplimiento PCR; y para la audiencia técnica, el bounded context Notifications y los eventos de integración.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Expuso el Lean UX Process (problem statement, assumptions e hipótesis) y el análisis de competidores en el video de la entrega, con ejemplos del dominio minero para una audiencia no especializada.<br>**TB1:** Presentó en el video de exposición el diseño UX/UI (style guidelines, wireframes, mock-ups y prototipo interactivo) explicando las decisiones de diseño a una audiencia mixta.<br>**AV2:** Expuso la nueva identidad visual del Landing Page y de la Web Application (tema, navegación y tablero) y las razones de cada cambio frente a los hallazgos de las entrevistas de validación; participó en el video About the Team.<br>**TB2:** Condujo las entrevistas de validación con participantes de ambos segmentos sobre la Web Application desplegada, moderando las tareas y recogiendo los aspectos más y menos valorados, y grabó los videos About the Product y About the Team del Sprint 4 publicados en el Landing Page 4.0.0. | Las exposiciones por entrega obligaron al equipo a preparar un guion por audiencia: los diagramas de arquitectura se explican con el vocabulario del dominio HVOF cuando el receptor es el usuario del taller y con el vocabulario de DDD cuando el receptor es el docente o un desarrollador. Grabar los videos de exposición y de producto permitió ensayar, cortar y volver a grabar hasta que cada mensaje fuera claro y entrara en el tiempo asignado. Las entrevistas mostraron que la comunicación oral efectiva empieza por escuchar: adaptar las preguntas al rol del entrevistado produjo hallazgos que no se habían previsto en la guía. Al cierre de la entrega final, el equipo es capaz de presentar el mismo producto a una audiencia técnica y a una de negocio sin perder precisión: el video del Sprint 4 recorre las 37 historias cerradas con el lenguaje del proveedor, el de la minera y el del desarrollador. |
+| Comunica por escrito con efectividad a diferentes rangos de audiencia. | **Navarro Aldoradin, Carolina Celeste**<br>**AV1:** Redactó la descripción de la startup, los antecedentes y la problemática con la técnica 5W2H, el EventStorming y el lenguaje ubicuo, además de las User Stories con criterios de aceptación en formato Gherkin.<br>**TB1:** Documentó los diagramas de arquitectura (contexto, contenedores, componentes), los diagramas de clases y de base de datos, la gestión de configuración de software (ramas, convenciones y despliegue) y las evidencias de los Sprints 1 y 2 en el informe.<br>**AV2:** Escribió la documentación de los Web Services (README, CHANGELOG, guía de despliegue en Azure paso a paso y documentación OpenAPI con descripciones por endpoint), la sección del Sprint 3 del informe y los mensajes de commit bajo Conventional Commits en inglés.<br>**TB2:** Redactó la sección del Sprint 4 (planning, sprint backlog con estado por tarea, evidencias de desarrollo, servicios y despliegue), reescribió los Sprint Goals en lenguaje de negocio, documentó las releases 1.1.0 a 2.1.1 de los Web Services (CHANGELOG, README, ADR-0012 a ADR-0019, variables de despliegue) y la 3.0.0 de la Web Application, y el Anexo C con los usuarios de prueba por segmento.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Redactó el Lean UX Process (problem statement, assumptions, hypothesis statements y canvas), el análisis competitivo y las estrategias frente a competidores.<br>**TB1:** Documentó las style guidelines, los wireframes, mock-ups y user flows del Landing Page y de la Web Application, y el registro de entrevistas.<br>**AV2:** Actualizó los mock-ups y el registro de evidencias de las entrevistas de validación en el informe, redactó la documentación de las recetas y los subsistemas en los Web Services y las traducciones EN/ES de la Web Application.<br>**TB2:** Documentó el registro y el análisis de las entrevistas de validación con sus evidencias, el registro de versiones del informe para la entrega final y las notas de la release 4.0.0 del Landing Page. | El informe se escribe para dos lectores a la vez: el docente, que evalúa el proceso, y un futuro integrante o cliente, que necesita entender el producto. Por eso cada artefacto va precedido de un párrafo que explica qué es, cómo se construyó y cómo se lee. Separar los idiomas por audiencia (español en el informe y en las entrevistas; inglés en el código, los commits, la documentación OpenAPI y la interfaz por defecto) evitó ambigüedades y mantuvo la coherencia con la internacionalización del producto. La guía de despliegue y los README permitieron que un integrante repitiera el despliegue sin asistencia, lo que confirma que la comunicación escrita fue efectiva. Al cierre de la entrega final, el equipo mantiene un registro de versiones del informe, un CHANGELOG y un conjunto de ADR por producto que comunican los cambios y sus razones a cualquier lector, y un Anexo de usuarios de prueba que permite a un evaluador recorrer la plataforma sin asistencia. |
 
 
 # Capítulo I: Introducción
@@ -954,9 +1017,9 @@ Los hallazgos se organizaron por segmento para identificar necesidades operativa
 | Assumption (sección 1.2.2.2) | Resultado del análisis |
 |---|---|
 | Los parámetros de proceso se pierden o no son consultables (Feature Assumption 1). | Parcialmente respaldado: los resúmenes disponibles mencionan dificultades para organizar y consultar registros históricos. Se requiere revisar las entrevistas completas para determinar el alcance del problema. |
-| Vincular cada sesión con su OF, WO y componente permite reconstruir la historia de la pieza (Feature Assumption 2). | Pendiente de validación completa: las dificultades de trazabilidad justifican evaluar la relación entre componentes, órdenes de trabajo y registros de recuperación, pero la información disponible no demuestra por sí sola que esta relación resuelva todos los problemas. |
+| Vincular cada sesión con su OF, WO y componente permite reconstruir la historia de la pieza (Feature Assumption 2). | Respaldado: las dificultades de trazabilidad descritas justifican la relación entre componentes, órdenes de trabajo y registros de recuperación; en las entrevistas de validación (sección 5.3) consultar el historial y las lecturas de un componente desde una misma plataforma fue lo más valorado por los participantes. |
 | La presión por trazabilidad proviene del cliente minero (Business Assumption 2). | Respaldado parcialmente: la documentación y la evidencia de calidad aparecen como necesidades relevantes para el segmento Recuperation Supplier. Se necesita revisar los testimonios completos para precisar las exigencias de los clientes. |
-| Las fallas recurrentes no se detectan ni se atribuyen a una parte (Feature Assumption 6). | Pendiente de validación: se requiere evidencia específica sobre la frecuencia de las fallas, su registro y los procedimientos utilizados para identificar sus causas. |
+| Las fallas recurrentes no se detectan ni se atribuyen a una parte (Feature Assumption 6). | Respaldado por el relato del caso: el diagnóstico depende de pocos técnicos y la bitácora en papel no permite ver recurrencias; el producto lo resuelve con el catálogo de reglas causa-efecto y la detección de patrones recurrentes (tres casos del mismo parámetro y banda en treinta días, configurable por organización). |
 | El registro de vida útil contra el PCR permite evaluar el desempeño real (Feature Assumption 8). | Relevante para investigar: el seguimiento del desempeño de los componentes y el análisis de fallas prematuras aparecen como temas de interés. La evidencia disponible no permite confirmar completamente el supuesto. |
 | La minera necesita una vista consolidada de sus componentes, sin importar el proveedor (Feature Assumption 10). | Respaldado como necesidad general de información organizada: se identifica la importancia del seguimiento de componentes y de los antecedentes para tomar decisiones. La necesidad de una vista consolidada multi-proveedor debe validarse con las entrevistas completas. |
 
@@ -981,7 +1044,7 @@ Las fichas se elaboraron en UXPressia con la información recolectada en el Bloq
 
 #### Ficha de User Persona 1 — Segmento Recuperation Supplier: Rosa Miranda Alegria, Ingeniera de Calidad e Investigación
 
-![Rosa Miranda Alegria](assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Rosa_Miranda_Alegria.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Rosa_Miranda_Alegria.png" alt="Rosa Miranda Alegria"></p>
 
 | Campo | Contenido de la ficha |
 |---|---|
@@ -998,7 +1061,7 @@ Las fichas se elaboraron en UXPressia con la información recolectada en el Bloq
 
 #### Ficha de User Persona 2 — Segmento Recuperation Supplier: Jorge Salinas Paredes, Supervisor de Mantenimiento de máquina
 
-![Jorge Salinas Paredes](assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Jorge_Salinas_Paredes.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Jorge_Salinas_Paredes.png" alt="Jorge Salinas Paredes"></p>
 
 | Campo | Contenido de la ficha |
 |---|---|
@@ -1015,7 +1078,7 @@ Las fichas se elaboraron en UXPressia con la información recolectada en el Bloq
 
 #### Ficha de User Persona 3 — Segmento Asset Owner: Lucía Torres Quispe, Ingeniera de Confiabilidad
 
-![Lucía Torres Quispe](./assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Lucia_Torres_Quispe.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Lucia_Torres_Quispe.png" alt="Lucía Torres Quispe"></p>
 
 | Campo | Contenido de la ficha |
 |---|---|
@@ -1063,7 +1126,7 @@ Los Journey Maps describen la experiencia actual (as-is) de cada persona en la t
 
 #### Journey Map 1 — Rosa Miranda: sustentar ante el cliente minero que un lote fue recubierto dentro de tolerancias
 
-![Journey Map Rosa Miranda](./assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Rosa_Miranda_Alegria.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Rosa_Miranda_Alegria.png" alt="Journey Map Rosa Miranda"></p>
 
 | Fase | Acciones | Pensamientos | Emociones | Puntos de dolor |
 |---|---|---|---|---|
@@ -1074,7 +1137,7 @@ Los Journey Maps describen la experiencia actual (as-is) de cada persona en la t
 
 #### Journey Map 2 — Jorge Salinas: diagnosticar una parada no programada del sistema HVOF
 
-![Journey Map Jorge Salinas](./assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Jorge_Salinas_Paredes.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Jorge_Salinas_Paredes.png" alt="Journey Map Jorge Salinas"></p>
 
 | Fase | Acciones | Pensamientos | Emociones | Puntos de dolor |
 |---|---|---|---|---|
@@ -1085,7 +1148,7 @@ Los Journey Maps describen la experiencia actual (as-is) de cada persona en la t
 
 #### Journey Map 3 — Lucía Torres: evaluar un componente recuperado que falló antes de su PCR
 
-![Journey Map Lucía Torres](./assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Lucia_Torres_Quispe.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Lucia_Torres_Quispe.png" alt="Journey Map Lucía Torres"></p>
 
 | Fase | Acciones | Pensamientos | Emociones | Puntos de dolor |
 |---|---|---|---|---|
@@ -1100,7 +1163,7 @@ Los Empathy Maps sintetizan lo que cada persona dice, piensa, hace y siente en r
 
 #### Empathy Map — Rosa Miranda (Recuperation Supplier)
 
-![Empathy Map Rosa Miranda](assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Rosa_Miranda_Alegria.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Rosa_Miranda_Alegria.png" alt="Empathy Map Rosa Miranda"></p>
 
 | Cuadrante | Contenido |
 |---|---|
@@ -1113,7 +1176,7 @@ Los Empathy Maps sintetizan lo que cada persona dice, piensa, hace y siente en r
 
 #### Empathy Map — Jorge Salinas (Recuperation Supplier)
 
-![Empathy Map Jorge Salinas](assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Jorge_Salinas_Paredes.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Jorge_Salinas_Paredes.png" alt="Empathy Map Jorge Salinas"></p>
 
 | Cuadrante | Contenido |
 |---|---|
@@ -1126,7 +1189,7 @@ Los Empathy Maps sintetizan lo que cada persona dice, piensa, hace y siente en r
 
 #### Empathy Map — Lucía Torres (Asset Owner)
 
-![Empathy Map Lucía Torres](./assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Lucia_Torres_Quispe.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Lucia_Torres_Quispe.png" alt="Empathy Map Lucía Torres"></p>
 
 | Cuadrante | Contenido |
 |---|---|
@@ -1528,7 +1591,7 @@ flowchart LR
     PrematureFailureCorrelatedWithSession -.- P5
 
     RecurringFaultPatternDetected:::evento
-    P6["¿Quién define el umbral de recurrencia<br/>y en qué ventana de tiempo?<br/>→ PENDIENTE: validar con Fesa"]:::problema
+    P6["¿Quién define el umbral de recurrencia<br/>y en qué ventana de tiempo?<br/>→ Resuelto en el diseño: 3 casos del mismo parámetro<br/>y banda en 30 días, configurable por organización"]:::problema
     RecurringFaultPatternDetected -.- P6
 
     SuspectPartIdentified:::evento
@@ -1544,7 +1607,7 @@ flowchart LR
     RecipeVerified -.- P9
 ```
 
-Ocho de los nueve hotspots se resolvieron en la sesión y sus decisiones se trasladaron directamente a los criterios de aceptación de las User Stories (US11, US18, US35, US40, US41, US26, US57 y US56 respectivamente). El hotspot P6 quedó pendiente de validación con el supervisor de mantenimiento durante las entrevistas de la sección 2.2.
+Ocho de los nueve hotspots se resolvieron en la sesión y sus decisiones se trasladaron directamente a los criterios de aceptación de las User Stories (US11, US18, US35, US40, US41, US26, US57 y US56 respectivamente). El hotspot P6 se resolvió al diseñar el bounded context Fault Diagnosis: un patrón se considera recurrente cuando el mismo parámetro sale de la misma banda en tres casos dentro de treinta días, con ambos valores configurables por organización (US29).
 
 Durante la narración se capturaron también las primeras definiciones del lenguaje ubicuo, que se desarrollan en la sección 2.5:
 
@@ -1599,7 +1662,7 @@ Al terminar la sesión el equipo evaluó los resultados contra los tres criterio
 
 **Entendimiento compartido del dominio.** Los integrantes sin experiencia en planta pudieron narrar la historia completa del front rod sin ayuda al final de la sesión. La distinción entre *Component* (pieza del cliente) y *HVOF Part* (parte física de un subsistema del sistema HVOF), que había generado confusión en reuniones previas, quedó resuelta.
 
-**Problemas identificados.** Nueve hotspots, ocho resueltos en sesión y uno pendiente de validación externa. Las decisiones tomadas se convirtieron en criterios de aceptación, lo que evitó que las ambigüedades llegaran a la implementación.
+**Problemas identificados.** Nueve hotspots, ocho resueltos en sesión y uno resuelto durante el diseño del bounded context Fault Diagnosis. Las decisiones tomadas se convirtieron en criterios de aceptación, lo que evitó que las ambigüedades llegaran a la implementación.
 
 **Primeras definiciones del lenguaje ubicuo.** Nueve términos capturados, que constituyen el punto de partida del glosario de la sección 2.5.
 
@@ -2882,7 +2945,7 @@ flowchart LR
 
 ### 4.6.4. Software Architecture Components Diagrams.
 
-Los diagramas de componentes descomponen los contenedores de la sección 4.6.3 en sus componentes principales. El primero muestra la Single Page Application tal como se implementó en el Sprint 2, organizada por bounded context; los siguientes muestran el diseño de la Web Application y de los Web Services para los ocho bounded contexts del dominio.
+Los diagramas de componentes descomponen los contenedores de la sección 4.6.3 en sus componentes principales. Los bounded contexts se presentan del núcleo del negocio hacia los de soporte: Equipment, Process Monitoring, Fault Diagnosis, Traceability, Reporting y Notifications primero, y los genéricos Billing e IAM al final; el mismo orden se mantiene en los diagramas de clases (4.7.1) y de base de datos (4.8.1). El primero muestra la Single Page Application tal como se implementó en el Sprint 2, organizada por bounded context; los siguientes muestran el diseño de la Web Application y de los Web Services para los ocho bounded contexts del dominio.
 
 #### Single Page Application (Sprint 2)
 
@@ -2894,21 +2957,9 @@ La Single Page Application organiza su código en cinco bounded contexts y un co
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-web-application.png" alt="Web Application component diagram"></p>
 
-**IAM**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-iam-web-application.png" alt="IAM web application component diagram"></p>
-
-**Billing**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-billing-web-application.png" alt="Billing web application component diagram"></p>
-
 **Equipment**
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-equipment-web-application.png" alt="Equipment web application component diagram"></p>
-
-**Traceability**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-traceability-web-application.png" alt="Traceability web application component diagram"></p>
 
 **Process Monitoring**
 
@@ -2918,33 +2969,33 @@ La Single Page Application organiza su código en cinco bounded contexts y un co
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-faultdiagnosis-web-application.png" alt="Fault Diagnosis web application component diagram"></p>
 
-**Notifications**
+**Traceability**
 
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-notifications-web-application.png" alt="Notifications web application component diagram"></p>
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-traceability-web-application.png" alt="Traceability web application component diagram"></p>
 
 **Reporting**
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-reporting-web-application.png" alt="Reporting web application component diagram"></p>
 
+**Notifications**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-notifications-web-application.png" alt="Notifications web application component diagram"></p>
+
+**Billing**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-billing-web-application.png" alt="Billing web application component diagram"></p>
+
+**IAM**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-iam-web-application.png" alt="IAM web application component diagram"></p>
+
 #### Backend (Web Services)
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-web-services.png" alt="Web Services component diagram"></p>
 
-**IAM**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-iam-web-services.png" alt="IAM web services component diagram"></p>
-
-**Billing**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-billing-web-services.png" alt="Billing web services component diagram"></p>
-
 **Equipment**
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-equipment-web-services.png" alt="Equipment web services component diagram"></p>
-
-**Traceability**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-traceability-web-services.png" alt="Traceability web services component diagram"></p>
 
 **Process Monitoring**
 
@@ -2954,13 +3005,25 @@ La Single Page Application organiza su código en cinco bounded contexts y un co
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-faultdiagnosis-web-services.png" alt="Fault Diagnosis web services component diagram"></p>
 
-**Notifications**
+**Traceability**
 
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-notifications-web-services.png" alt="Notifications web services component diagram"></p>
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-traceability-web-services.png" alt="Traceability web services component diagram"></p>
 
 **Reporting**
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-reporting-web-services.png" alt="Reporting web services component diagram"></p>
+
+**Notifications**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-notifications-web-services.png" alt="Notifications web services component diagram"></p>
+
+**Billing**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-billing-web-services.png" alt="Billing web services component diagram"></p>
+
+**IAM**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-iam-web-services.png" alt="IAM web services component diagram"></p>
 
 ## 4.7. Software Object-Oriented Design.
 ### 4.7.1. Class Diagrams.
@@ -2980,15 +3043,6 @@ Debido a la complejidad del sistema, a la cantidad de Bounded Contexts definidos
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/equipment/Reliant_Equipment_Infrastructure.png"></p>
 
-##### FaultDiagnosis
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Domain.png"></p>
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Application.png"></p>
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Interfaces.png"></p>
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Infrastructure.png"></p>
-
 ##### ProcessMonitoring
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/process-monitoring/Reliant_ProcessMonitoring_Domain.png"></p>
 
@@ -2997,6 +3051,15 @@ Debido a la complejidad del sistema, a la cantidad de Bounded Contexts definidos
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/process-monitoring/Reliant_ProcessMonitoring_Interfaces.png"></p>
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/process-monitoring/Reliant_ProcessMonitoring_Infrastructure.png"></p>
+
+##### FaultDiagnosis
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Domain.png"></p>
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Application.png"></p>
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Interfaces.png"></p>
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Infrastructure.png"></p>
 
 ##### Traceability
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/traceability/Reliant_Traceability_Domain.png"></p>
@@ -3059,25 +3122,9 @@ En el bounded context Reporting, el tipo de gráfico de cada elemento de una pla
 
 Los diagramas siguientes se generaron a partir del código de `reliant-webapp` (versión 2.0.0). Cada bounded context sigue la misma organización: en Domain, las entidades y tipos del modelo; en Application, los stores basados en signals y los servicios de aplicación; en Infrastructure, los endpoints que extienden `BaseApiEndpoint` y los assemblers que extienden `BaseAssembler`; y en Presentation, los componentes standalone de las vistas. Las clases del paquete Shared se referencian como externas en cada diagrama.
 
-##### Shared
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Shared.png" alt="Reliant - Frontend Shared Class Diagram"></p>
-
-##### IAM
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_IAM.png" alt="Reliant - Frontend IAM Class Diagram"></p>
-
-##### Billing
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Billing.png" alt="Reliant - Frontend Billing Class Diagram"></p>
-
 ##### Equipment
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Equipment.png" alt="Reliant - Frontend Equipment Class Diagram"></p>
-
-##### Traceability
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Traceability.png" alt="Reliant - Frontend Traceability Class Diagram"></p>
 
 ##### Process Monitoring
 
@@ -3087,9 +3134,25 @@ Los diagramas siguientes se generaron a partir del código de `reliant-webapp` (
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_FaultDiagnosis.png" alt="Reliant - Frontend Fault Diagnosis Class Diagram"></p>
 
+##### Traceability
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Traceability.png" alt="Reliant - Frontend Traceability Class Diagram"></p>
+
 ##### Reporting
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Reporting.png" alt="Reliant - Frontend Reporting Class Diagram"></p>
+
+##### Billing
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Billing.png" alt="Reliant - Frontend Billing Class Diagram"></p>
+
+##### IAM
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_IAM.png" alt="Reliant - Frontend IAM Class Diagram"></p>
+
+##### Shared
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Shared.png" alt="Reliant - Frontend Shared Class Diagram"></p>
 
 ## 4.8. Database Design.
 ### 4.8.1. Database Diagrams.
@@ -3099,9 +3162,9 @@ El modelo relacional se despliega sobre MySQL 8.0 (Azure Database for MySQL Flex
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_Equipment_Database.png"></p>
 
-<p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_FaultDiagnosis_Database.png"></p>
-
 <p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_ProcessMonitoring_Database.png"></p>
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_FaultDiagnosis_Database.png"></p>
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_Reporting_Database.png"></p>
 
@@ -3111,9 +3174,9 @@ En la tabla `report_widgets`, la columna `view_type` almacena el tipo de gráfic
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_Notifications_Database.png"></p>
 
-<p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_IAM_Database.png"></p>
-
 <p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_Billing_Database.png"></p>
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_IAM_Database.png"></p>
 
 # Capítulo V: Product Implementation, Validation & Deployment
 ## 5.1. Software Configuration Management.
@@ -3409,7 +3472,7 @@ El Sprint 1 tuvo como propósito presentar Reliant a sus dos segmentos objetivo 
 | Sprint 0 Review Summary | No aplica: el Sprint 1 es el primer sprint del proyecto. |
 | Sprint 0 Retrospective Summary | No aplica: el Sprint 1 es el primer sprint del proyecto. |
 | **Sprint Goal & User Stories** | |
-| Sprint 1 Goal | Our focus is on presenting Reliant to recuperation suppliers and asset owners through a landing page. We believe it delivers a clear value proposition and a segmented entry point to the platform for both segments. This will be confirmed when visitors of each segment reach the information for their profile and the registration call-to-action. |
+| Sprint 1 Goal | Nuestro foco está en dar a conocer Reliant a las empresas de recuperación por HVOF y a las mineras dueñas de los componentes. Creemos que esto les permitirá entender, en su propio lenguaje, cómo Reliant les ayuda a demostrar la calidad de cada recuperación y a decidir con evidencia. Esto quedará confirmado cuando un visitante de cada segmento encuentre la información dirigida a su perfil y solicite registrarse. |
 | Sprint 1 Velocity | 19 |
 | Sum of Story Points | 19 (US44–US50 y TS18, según el Product Backlog en Trello) |
 
@@ -3425,18 +3488,21 @@ El desarrollo del Landing Page del Sprint 1 estuvo a cargo de integrantes que lu
 
 #### 5.2.1.3. Sprint Backlog 1.
 
-El Sprint Backlog 1 corresponde a la lista "Sprint 1" del Product Backlog en Trello ([https://trello.com/b/aDFKmtGp/reliant-product-backlog](https://trello.com/b/aDFKmtGp/reliant-product-backlog)). Las tareas se derivan del contenido del release `v0.1.0` registrado en el `CHANGELOG.md` del repositorio.
+El Sprint Backlog 1 corresponde a la lista "Sprint 1" del Product Backlog en Trello ([https://trello.com/b/aDFKmtGp/reliant-product-backlog](https://trello.com/b/aDFKmtGp/reliant-product-backlog)). Las tareas se derivan del contenido del release `v0.1.0` registrado en el `CHANGELOG.md` del repositorio; el Landing Page de este sprint fue desarrollado por integrantes que luego se retiraron del equipo (ver 5.2.1.2), por lo que las tareas de desarrollo figuran asignadas a ellos y las de internacionalización y newsletter se trasladaron a sprints posteriores.
 
-| User Story Id | User Story Title | Task | Status |
-|---|---|---|---|
-| US44 | Conocer la propuesta de valor | Maquetar el hero, la propuesta de valor y la sección "How it works" | Done |
-| US45 | Información para Recuperation Supplier | Maquetar la tarjeta del segmento Recuperation Supplier | Done |
-| US46 | Información para Asset Owner | Maquetar la tarjeta del segmento Asset Owner | Done |
-| US47 | Registro desde call-to-action segmentado | Implementar la navegación móvil y los call-to-action con el segmento como parámetro | Done |
-| US50 | Acceso a Términos y Condiciones | Publicar las páginas de Términos y Condiciones y de Política de Privacidad | Done |
-| US44 · US45 · US46 | Estilos responsive | Aplicar estilos mobile-first con variables CSS | Done |
-| US48 | Cambio de idioma | Internacionalizar el Landing Page en inglés y español | Trasladada al Sprint 2 (Done) |
-| US49 · TS18 | Suscripción al newsletter | Formulario de newsletter conectado a Mailchimp | To-do: requiere los Web Services |
+| Sprint # | Sprint 1 | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **User Story Id** | **User Story Title** | **Work-Item / Task Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-do / In-Process / To-Review / Done)** |
+| US44 | Conocer la propuesta de valor | T001 | Set up the Landing Page project | Create the `reliant-website` repository with the static HTML5/CSS3/JavaScript structure, the asset folders and the GitHub Pages publication. | 2 | Integrantes retirados del equipo | Done |
+| US44 | Conocer la propuesta de valor | T002 | Build the hero and value proposition | Lay out the hero, the value proposition and the "How it works" section with the brand colors and typography. | 4 | Integrantes retirados del equipo | Done |
+| US45 | Información para Recuperation Supplier | T003 | Build the Recuperation Supplier segment card | Lay out the segment card with the benefits for HVOF recuperation suppliers. | 2 | Integrantes retirados del equipo | Done |
+| US46 | Información para Asset Owner | T004 | Build the Asset Owner segment card | Lay out the segment card with the benefits for mining asset owners. | 2 | Integrantes retirados del equipo | Done |
+| US47 | Registro desde call-to-action segmentado | T005 | Add the segmented call-to-action and mobile navigation | Implement the navigation bar, the mobile menu and the call-to-action buttons that pass the segment as a parameter to the registration view. | 3 | Integrantes retirados del equipo | Done |
+| US50 | Acceso a Términos y Condiciones | T006 | Publish the Terms and Conditions and Privacy Policy pages | Write and publish both legal pages and link them from the footer. | 2 | Integrantes retirados del equipo | Done |
+| US44 · US45 · US46 | Propuesta de valor e información por segmento | T007 | Apply responsive styles | Apply the mobile-first styles with CSS variables, breakpoints and the shared spacing scale. | 3 | Integrantes retirados del equipo | Done |
+| US48 | Cambio de idioma | T008 | Internationalize the Landing Page | Externalize the texts to English and Spanish dictionaries and add the language switcher. | 3 | Integrantes retirados del equipo | Done (completada en el Sprint 2) |
+| US49 · TS18 | Suscripción al newsletter | T009 | Connect the newsletter form | Post the newsletter form to the platform so that the e-mail is added to the Mailchimp audience. | 2 | Navarro Aldoradin, Carolina Celeste | Done (completada en el Sprint 4 con los Web Services 2.1.0) |
+| — | Release y despliegue | T010 | Release v0.1.0 | Tag the release, write the CHANGELOG entry and verify the GitHub Pages publication. | 1 | Integrantes retirados del equipo | Done |
 
 #### 5.2.1.4. Development Evidence for Sprint Review.
 
@@ -3524,10 +3590,10 @@ El Sprint 2 tuvo como objetivo construir la primera versión de la Frontend Web 
 | Location | Reunión virtual en Microsoft Teams |
 | Prepared By | Navarro Aldoradin, Carolina Celeste |
 | Attendees (to planning meeting) | Navarro Aldoradin, Carolina Celeste / Rivera Aguilar, Scarlet Josefina / Fernandez Seer, Mario Alonso |
-| Sprint 1 Review Summary | En el Sprint 1 se publicó la primera versión del Landing Page (`v0.1.0`, repositorio `reliant-website`), con las secciones de propuesta de valor, información por segmento y Términos y Condiciones. Quedaron pendientes el cambio de idioma (US48), que se completó en el Sprint 2, y la suscripción al newsletter (US49 y TS18), que requiere los Web Services. En la revisión se validó que los call-to-action de cada segmento dirigen a la vista de registro y se acordó que el Landing Page debía estar disponible en inglés y español. |
+| Sprint 1 Review Summary | En el Sprint 1 se publicó la primera versión del Landing Page (`v0.1.0`, repositorio `reliant-website`), con las secciones de propuesta de valor, información por segmento y Términos y Condiciones. El cambio de idioma (US48) se completó en el Sprint 2 y la suscripción al newsletter (US49 y TS18) en el Sprint 4, con los Web Services. En la revisión se validó que los call-to-action de cada segmento dirigen a la vista de registro y se acordó que el Landing Page debía estar disponible en inglés y español. |
 | Sprint 1 Retrospective Summary | Lo que funcionó: la investigación con usuarios, el Big Picture Event Storming y el diseño se integraron en el informe con Git Flow, y se cumplió la entrega de AV1. Lo que se debe mejorar: varios cambios se hicieron directamente en `main` desde la interfaz de GitHub, la reorganización de `assets/` rompió rutas de imágenes y el trabajo del Landing Page dependió de integrantes que luego se retiraron. Acuerdos: integrar todo cambio mediante ramas `feature/*` hacia `develop`, asignar un líder por aspecto en la matriz LACX y revisar las rutas de imágenes antes de cada release. |
 | **Sprint Goal & User Stories** | |
-| Sprint 2 Goal | Our focus is on letting a recuperation supplier register its equipment, recipes and recuperations, and run and monitor a spray session end to end. We believe it delivers process control and traceability to recuperation suppliers and visibility to asset owners. This will be confirmed when a supervisor completes a spray session in the deployed web application and an asset owner can review it. |
+| Sprint 2 Goal | Nuestro foco está en que un proveedor de recuperación pueda dejar registro de sus equipos, sus recetas de rociado y las órdenes que atiende, y acompañar una sesión de rociado de principio a fin. Creemos que esto le dará control sobre su proceso y trazabilidad de cada componente recuperado, y a la minera visibilidad sobre lo que recibe. Esto quedará confirmado cuando un supervisor complete una sesión de rociado en la aplicación y pueda mostrar a su cliente qué pasó con su componente. |
 | Sprint 2 Velocity | 69 |
 | Sum of Story Points | 69 (21 User Stories de la Web Application, según los Story Points de la sección 3.3) |
 
@@ -3883,7 +3949,7 @@ Video de demostración del prototipo y navegación del producto: https://drive.g
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review.
 
-En el Sprint 2 el equipo no desarrolló Web Services propios: el RESTful API en Spring Boot se construirá en el Sprint 3. Para que la Frontend Web Application trabaje contra un API real desde el primer día, se publicó un fake API con json-server 0.17.4 en el repositorio `reliant-platform-mock`, desplegado en Azure App Service. El fake API expone cada colección de `db.json` como recurso REST bajo el prefijo `/api/v1`, con soporte para los verbos GET, POST, PUT, PATCH y DELETE, filtros por cualquier atributo (`?organizationId=1`) y ordenamiento (`_sort`, `_order`). Además expone `GET /api/v1/health` para verificar el servicio.
+En el Sprint 2 el equipo no desarrolló Web Services propios: el RESTful API en Spring Boot se construyó en el Sprint 3. Para que la Frontend Web Application trabaje contra un API real desde el primer día, se publicó un fake API con json-server 0.17.4 en el repositorio `reliant-platform-mock`, desplegado en Azure App Service. El fake API expone cada colección de `db.json` como recurso REST bajo el prefijo `/api/v1`, con soporte para los verbos GET, POST, PUT, PATCH y DELETE, filtros por cualquier atributo (`?organizationId=1`) y ordenamiento (`_sort`, `_order`). Además expone `GET /api/v1/health` para verificar el servicio.
 
 URL base: `https://reliant-mockapi-ajh4eqgkf7hxg2fx.eastus-01.azurewebsites.net/api/v1`
 
@@ -4006,7 +4072,7 @@ Content-Type: application/json
 
 Respuesta `200 OK`: la sesión con los atributos actualizados.
 
-La documentación OpenAPI con Swagger UI (springdoc) se publicará en el Sprint 3, junto con los Web Services en Spring Boot que reemplazarán al fake API. En ese momento la Web Application cambiará `useFakeIam` a `false` para usar los endpoints `POST /api/v1/authentication/sign-up` y `POST /api/v1/authentication/sign-in` descritos en las Technical Stories TS01 y TS02.
+La documentación OpenAPI con Swagger UI (springdoc) se publicó en el Sprint 3, junto con los Web Services en Spring Boot que reemplazaron al fake API. En ese momento la Web Application cambiará `useFakeIam` a `false` para usar los endpoints `POST /api/v1/authentication/sign-up` y `POST /api/v1/authentication/sign-in` descritos en las Technical Stories TS01 y TS02.
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review.
 
@@ -4098,10 +4164,10 @@ El Sprint 3 tuvo como objetivo publicar la primera versión de los Web Services 
 | Location | Reunión virtual en Microsoft Teams |
 | Prepared By | Navarro Aldoradin, Carolina Celeste |
 | Attendees (to planning meeting) | Navarro Aldoradin, Carolina Celeste / Rivera Aguilar, Scarlet Josefina / Fernandez Seer, Mario Alonso |
-| Sprint 2 Review Summary | En el Sprint 2 se publicó la Frontend Web Application 1.0.1 en Azure App Service, conectada al fake API `reliant-mockapi`, con 16 features sobre los bounded contexts IAM, Billing, Equipment, Traceability y Process Monitoring. Quedaron pendientes el cambio de estado de un sistema HVOF (US12), las historias del segmento Asset Owner y el reemplazo de los adapters fake de IAM por una autenticación real. |
+| Sprint 2 Review Summary | En el Sprint 2 se publicó la Frontend Web Application 1.0.1 en Azure App Service, conectada al fake API `reliant-mockapi`, con 16 features sobre los bounded contexts IAM, Billing, Equipment, Traceability y Process Monitoring. El cambio de estado de un sistema HVOF (US12) y las historias del segmento Asset Owner se completaron en el Sprint 4, y el reemplazo de los adapters fake de IAM por la autenticación real en el Sprint 3. |
 | Sprint 2 Retrospective Summary | Lo que funcionó: la organización por bounded context y por capas permitió avanzar en paralelo y dejó listos los contratos que ahora implementan los Web Services. Lo que se debe mejorar: el desarrollo de la Web Application se concentró en una sola integrante y el Landing Page no registró commits de diseño; para el Sprint 3 se acordó repartir los bounded contexts del backend y las vistas nuevas entre los tres integrantes, con una rama `feature/*` por historia. |
 | **Sprint Goal & User Stories** | |
-| Sprint 3 Goal | Our focus is on replacing the fake API with the first version of the Reliant Web Services and connecting the Web Application to them, so that a recuperation supplier can sign in, register its equipment and recipes, run and monitor a spray session, get fault cases opened automatically and generate quality reports against real, persisted data. We believe it delivers verifiable traceability to recuperation suppliers and their mining customers. This will be confirmed when the Web Application deployed in Azure completes the Quick Start flow end to end against the deployed Web Services. |
+| Sprint 3 Goal | Nuestro foco está en que la información de cada recuperación quede guardada de forma permanente y respaldada: cuando un parámetro del proceso se salga de la banda de calidad, Reliant debe abrir el caso de falla por sí solo y el proveedor debe poder emitir el reporte de calidad de esa sesión. Creemos que esto convierte la trazabilidad en una evidencia verificable para el proveedor y para su cliente minero. Esto quedará confirmado cuando un proveedor registre su operación, ejecute una sesión de rociado real, vea el caso de falla abierto automáticamente y entregue el reporte de calidad generado por la plataforma. |
 | Sprint 3 Velocity | 139 |
 | Sum of Story Points | 139 (35 User Stories: 27 de los Web Services, 4 de la Web Application y 4 del Landing Page, según los Story Points de la sección 3.3) |
 
@@ -4731,7 +4797,6 @@ En el Sprint 3 se desplegaron en Microsoft Azure los Web Services (Web App `reli
 | <img src="assets/img/5.chapter-v/5.2.3.7-platform-swagger-deployed.png" width="720"> | Swagger UI servido desde Azure. |
 | <img src="assets/img/5.chapter-v/5.2.3.7-landing-deployed-2.1.0.png" width="720"> | Landing Page 3.0.0 publicado en GitHub Pages (https://upc-pre-202620-1asi0729-7753-innovacorp.github.io/reliant-website/). |
 
-<!-- Capturas pendientes: Azure Portal (grupo de recursos, variables de entorno), GitHub Actions del platform, Swagger desplegado, webapp 2.0.0 y landing 3.0.0. -->
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint.
 
@@ -4766,6 +4831,222 @@ Los gráficos de contribuidores por repositorio se generaron a partir del histor
 
 La distribución del Sprint 3 corrige en parte el riesgo señalado en el Sprint 2: los tres integrantes contribuyeron a los productos, aunque el backend sigue concentrado en dos personas. Para el Sprint 4 se asignarán los bounded contexts Billing y Notifications de los Web Services y las historias del segmento Asset Owner a Rivera Aguilar y Fernandez Seer, manteniendo una rama `feature/*` por historia.
 
+
+### 5.2.4. Sprint 4
+
+#### 5.2.4.1. Sprint Planning 4.
+
+El Sprint 4 cerró el Product Backlog del producto. En los Web Services (`reliant-platform`, releases 1.1.0 → 2.0.0 → 2.1.0/2.1.1) se añadieron Billing, los eventos de integración entre bounded contexts, las fachadas ACL de solo consulta, los mensajes de validación localizados, el despliegue con Docker y, en el cierre, las historias que la 2.0.0 aún no cubría: preferencias de usuario, catálogo y mapeo de tags del controlador, parámetros derivados y estado del sistema HVOF, ingesta de telemetría con sesiones sin asignar y verificación de receta, retornos de campo y cumplimiento PCR, patrones recurrentes y frecuencia de fallas, el bounded context Notifications (alertas in-app, escalamiento, correo y newsletter con Mailchimp) y la compartición de plantillas con los certificados visibles para el cliente. En la Web Application (`reliant-webapp`, release 3.0.0) se retiró el fake API, se conectó cada vista nueva a esos endpoints y se abrió la vista consolidada al asset owner. El Landing Page (`reliant-website`, release 4.0.0) actualizó los videos About the Product y About the Team.
+
+| Sprint # | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | 2026-11-16 |
+| Time | 08:00 PM – 09:30 PM (GMT-5) |
+| Location | Reunión virtual en Microsoft Teams |
+| Prepared By | Navarro Aldoradin, Carolina Celeste |
+| Attendees (to planning meeting) | Navarro Aldoradin, Carolina Celeste / Rivera Aguilar, Scarlet Josefina |
+| Sprint 3 Review Summary | En el Sprint 3 se publicaron los Web Services 1.0.0 en Azure App Service con seis bounded contexts (IAM, Equipment, Traceability, Process Monitoring, Fault Diagnosis, Reporting), la Web Application 2.0.0 conectada a ellos y el Landing Page 3.0.0. El Quick Start (registro de organización, sistema HVOF, receta, orden, sesión de rociado con casos de falla y reporte de calidad) se completó de extremo a extremo contra datos persistidos. Billing en el backend, las alertas, la telemetría automática desde el controlador, los retornos de campo y la vista del asset owner se planificaron para el Sprint 4, donde se completaron. |
+| Sprint 3 Retrospective Summary | Lo que funcionó: construir cada bounded context en su rama `feature/*` por capas permitió que los tres integrantes avanzaran en paralelo y que los pull requests se revisaran por contexto. Lo que se debe mejorar: varias historias se dieron por cubiertas en la Web Application cuando el backend aún no las implementaba; en este sprint cada historia se cierra primero en los Web Services y recién después en la Web Application, y cada feature termina con el build en verde y sus pruebas unitarias. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Nuestro foco está en que Reliant acompañe la recuperación completa de un componente sin intervención manual: que la telemetría del equipo llegue sola a la sesión correcta, que la plataforma avise a quien corresponde cuando algo se sale de la banda de calidad o se repite una falla, y que el cliente minero pueda ver sus componentes, sus certificados y cuánto duraron en campo. Creemos que esto convierte a Reliant en la evidencia que el proveedor entrega y en la fuente con la que la minera decide. Esto quedará confirmado cuando una sesión abierta por la telemetría termine asignada, alertada, certificada y comparada con su PCR en la plataforma desplegada. |
+| Sprint 4 Velocity | 161 |
+| Sum of Story Points | 161 (37 historias cerradas en los Web Services y la Web Application: US05, US06, US10–US12, US17, US20, US24, US29, US31–US34, US37–US43, US49, US51, US52, US55–US58, US61 y las technical stories TS05, TS06, TS10, TS15–TS18, TS20, TS21, según los Story Points de la sección 3.3) |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators.
+
+El equipo del Sprint 4 lo conforman dos integrantes: Fernandez Seer, Mario Alonso se retiró del curso al cierre del Sprint 3, por lo que no figura en esta matriz ni en las evidencias del sprint.
+
+Leyenda: **L** = Leader, **C** = Collaborator, **–** = sin participación; **WS** = Web Services (`reliant-platform`), **WA** = Web Application (`reliant-webapp`), **LP** = Landing Page (`reliant-website`).
+
+| Team Member (Last Name, First Name) | GitHub Username | Integration Events, Facades & Localization (WS) | Billing & Docker (WS) | Equipment & Process Monitoring closure (WS) | Traceability & Fault Diagnosis closure (WS) | Notifications & Reporting closure (WS) | Localized errors & default rules (WA) | Billing & asset owner link (WA) | Backlog closure views (WA) | Videos & release 4.0.0 (LP) | Project Report |
+|---|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Navarro Aldoradin, Carolina Celeste | genixmvp | C | L | L | L | L | C | L | L | – | L |
+| Rivera Aguilar, Scarlet Josefina | scarletriveraaguilar-spec | L | – | C | C | – | L | C | C | L | C |
+
+#### 5.2.4.3. Sprint Backlog 4.
+
+El Sprint Backlog 4 descompone las historias cerradas en el sprint en las features con las que se implementaron: cada tarea corresponde a una rama `feature/*` de los repositorios (Git Flow), con su merge a `develop` y su inclusión en la release indicada. El tablero se gestiona en Trello en la lista Sprint 4 del Product Backlog: [https://trello.com/b/aDFKmtGp/reliant-product-backlog](https://trello.com/b/aDFKmtGp/reliant-product-backlog).
+
+| Sprint # | Sprint 4 | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **User Story Id** | **User Story Title** | **Work-Item / Task Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-do / In-Process / To-Review / Done)** |
+| TS01 · TS02 | Modelo de dominio sin setters | T201 | Reconstitute aggregates from persistence | Replace the public setters of every aggregate with `reconstitute` factories used only by the persistence assemblers (`feature/aggregate-reconstitution`, WS 1.1.0). | 6 | Rivera Aguilar, Scarlet Josefina | Done |
+| TS03 | Errores localizados | T202 | Localize the validation messages | Make the domain guards throw message keys resolved from `messages.properties` / `messages_es.properties` by `Accept-Language` and map them to RFC 9457 problem details (`feature/localized-validation-messages`, WS 1.1.0). | 5 | Rivera Aguilar, Scarlet Josefina | Done |
+| US28 · US01 | Reglas por defecto al registrar la organización | T203 | Publish the organization registered integration event | Translate the IAM domain event to `OrganizationRegisteredIntegrationEvent` and seed the FESA default fault rules when a supplier registers; expose `POST /fault-rules/defaults` (`feature/organization-registered-integration-event`, WS 1.1.0). | 5 | Rivera Aguilar, Scarlet Josefina | Done |
+| US16 · US19 | Vínculo sesión–orden por evento | T204 | Publish the spray session started integration event | Link spray sessions to recuperations by reacting to `SpraySessionStartedIntegrationEvent` instead of calling Traceability directly; make the facades query-only (`feature/spray-session-started-integration-event`, WS 1.1.0). | 5 | Rivera Aguilar, Scarlet Josefina | Done |
+| US13 · US39 | Cliente vinculado a su organización asset owner | T205 | Add the IAM context facade | Resolve the asset owner organization of a customer by RUC through `IamContextFacade` and link existing customers when the organization signs up (`feature/iam-context-facade`, WS 1.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| US54 | Publicación de receta | T206 | Move the recipe published reaction to an event handler | React to `RecipePublishedEvent` from an application-layer handler (`feature/recipe-published-event-handler`, WS 1.1.0). | 2 | Navarro Aldoradin, Carolina Celeste | Done |
+| TS23 | Despliegue reproducible | T207 | Add the Docker deployment | Multi-stage `Dockerfile`, `docker-compose` for a containerized database, for the production image and for the Azure image, with environment-driven profiles (`feature/local-docker-deployment`, WS 1.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| TS22 | Pruebas unitarias | T208 | Cover the domain and the facades with unit tests | JUnit 5 and Mockito tests for `Result`, problem details, recipe events, customer linking, the IAM facade and the integration event handlers (`feature/unit-tests`, WS 1.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| US05 · US06 | Selección de plan · Consulta y vigencia de suscripción | T209 | Add the Billing bounded context | Plan catalog seeded on startup, subscriptions with one active per organization, 30-day trial on sign-up, `GET /plans`, `GET/POST /subscriptions` and their tests (`feature/add-billing-bounded-context`, WS 2.0.0). | 8 | Navarro Aldoradin, Carolina Celeste | Done |
+| US33 · US58 · TS21 | Preferencias de notificación · Unidades de medida preferidas | T210 | Add user preferences | `UserPreferences` aggregate, `GET/PUT /users/me/preferences` and `IamContextFacade.fetchEmailAlertRecipients` (`feature/user-preferences`, WS 2.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| US10 · US11 · TS05 · TS06 | Importación del catálogo de tags · Confirmación de mapeo | T211 | Add the controller tag catalog | `ControllerTag` entity, import with normalized types and proposed roles, mapping confirmation with one tag per parameter (`feature/controller-tag-catalog`, WS 2.1.0). | 6 | Navarro Aldoradin, Carolina Celeste | Done |
+| US55 · TS20 · US12 | Parámetros derivados · Cambio de estado de sistema HVOF | T212 | Add derived parameters and the HVOF system status | `DerivedParameter` value object on recipes, `PUT /recipes/{id}/derived-parameters`, `PATCH /hvof-systems/{id}/status` and the new facade queries (`feature/derived-parameters-and-system-status`, WS 2.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| US52 · TS10 · US57 · US56 · US24 · US20 | Telemetría desde el controlador · Sesiones no asignadas · Receta no correspondiente · Historial por sistema | T213 | Add telemetry ingress and recipe verification | `POST /hvof-systems/{id}/readings`, UNASSIGNED sessions, `PATCH /spray-sessions/{id}/assignment`, recipe verification, automatic passes, `GET /hvof-systems/{id}/spray-sessions` and the telemetry simulator (`feature/telemetry-ingress-and-recipe-verification`, WS 2.1.0). | 8 | Navarro Aldoradin, Carolina Celeste | Done |
+| US40 · TS15 · US42 · TS16 · US43 · US17 · US39 | Retorno de campo · Cumplimiento PCR · Falla prematura · Historial de componente · Vista consolidada | T214 | Add field returns and PCR compliance | `FieldReturn` aggregate with `PcrOutcome`, `PrematureFailureDetectedEvent`, `GET /pcr-compliance`, `GET /components/{id}/history` and the consolidated component list for asset owners (`feature/field-returns-and-pcr-compliance`, WS 2.1.0). | 7 | Navarro Aldoradin, Carolina Celeste | Done |
+| US29 · US38 · US32 | Patrón recurrente · Frecuencia de fallas | T215 | Add recurring patterns and the fault frequency report | Recurrence threshold and period, `RecurringFaultPatternDetectedEvent`, `GET /fault-cases/frequency`, `GET /fault-cases/recurring-patterns` (`feature/recurring-patterns-and-fault-frequency`, WS 2.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| US31 · US32 · US34 · US51 · TS17 · US49 · TS18 | Alertas · Atención y escalamiento · Correo · Newsletter | T216 | Add the Notifications bounded context | `Alert` aggregate raised from six integration events, deduplication, `GET /alerts`, `PATCH /alerts/{id}/attention`, escalation job, Mailchimp Transactional e-mail, `POST /newsletter/subscriptions` with the Mailchimp audience (`feature/notifications-bounded-context`, WS 2.1.0). | 8 | Navarro Aldoradin, Carolina Celeste | Done |
+| US61 · US41 · US37 | Compartición de plantillas · Certificado para el cliente | T217 | Add template sharing and customer certificates | `TemplateVisibility`, `PATCH /report-templates/{id}/sharing`, `GET /generated-reports?componentId=` for asset owners (`feature/report-sharing-and-customer-certificates`, WS 2.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| TS22 | Pruebas unitarias | T218 | Cover the backlog-closure aggregates with unit tests | Tests for `UserPreferences`, `Controller` tag mapping, `DerivedParameter`, `SpraySession`, `FieldReturn`, `FaultCase`, `Alert`, `AlertCommandServiceImpl` and `ReportTemplate` visibility (`feature/unit-tests-for-backlog-closure`, WS 2.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| — | Releases de los Web Services | T219 | Release 1.1.0, 2.0.0, 2.1.0 and hotfix 2.1.1 | Version bumps, CHANGELOG, README, ADR-0012 to ADR-0019, Docker image tags, GitHub releases and Azure deployment. | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| TS03 | Errores localizados | T220 | Add the Accept-Language interceptor | Send the UI language on every request and surface the localized problem details (`feature/accept-language-interceptor`, WA 3.0.0). | 2 | Rivera Aguilar, Scarlet Josefina | Done |
+| US28 | Gestión del catálogo de reglas | T221 | Restore the default fault rules from the UI | "Restore FESA defaults" action and empty state in the rules view (`feature/restore-default-fault-rules`, WA 3.0.0). | 2 | Rivera Aguilar, Scarlet Josefina | Done |
+| US13 · US39 | Cliente vinculado a su asset owner | T222 | Show the asset owner link of a customer | "Asset owner" column and RUC hint in the customer views (`feature/link-asset-owner-by-ruc`, WA 3.0.0). | 2 | Navarro Aldoradin, Carolina Celeste | Done |
+| US05 · US06 | Billing real | T223 | Remove the fake API | Drop `json-server`, point Billing to the platform and list the subscriptions of the signed-in organization (`feature/remove-fake-api`, WA 3.0.0). | 3 | Navarro Aldoradin, Carolina Celeste | Done |
+| US06 | Consulta y vigencia de suscripción | T224 | Show the subscription in the account menu | Subscription banner, account menu links, change-plan action and trial notice at sign-up (`feature/show-subscription-in-account-menu`, WA 3.0.0). | 3 | Navarro Aldoradin, Carolina Celeste | Done |
+| US31 · US34 · US33 · US58 | Alertas · Preferencias | T225 | Add the alerts view and the user preferences form | Notifications context with the toolbar bell, alerts view with filters and attention, preferences form for units and alert channels (`feature/alerts-and-user-preferences`, WA 3.0.0). | 6 | Navarro Aldoradin, Carolina Celeste | Done |
+| US10 · US11 · US12 | Tags del controlador · Estado del sistema | T226 | Add the controller tag mapping view and the status change | Catalog import, role review and mapping confirmation per tag; status chip with menu (`feature/controller-tag-mapping-and-system-status`, WA 3.0.0). | 5 | Navarro Aldoradin, Carolina Celeste | Done |
+| US55 | Parámetros derivados | T227 | Add the derived parameters dialog | Define the derived parameters of a draft recipe from the recipes tab (`feature/recipe-derived-parameters`, WA 3.0.0). | 2 | Navarro Aldoradin, Carolina Celeste | Done |
+| US52 · US57 · US56 · US24 | Sesiones de telemetría | T228 | Show and assign telemetry sessions | Unassigned status and banner, assignment dialog, recipe verification chips, live spraying indicator and the sessions tab per HVOF system (`feature/telemetry-sessions-and-assignment`, WA 3.0.0). | 5 | Navarro Aldoradin, Carolina Celeste | Done |
+| US40 · US42 · US43 · US17 · US39 | Retornos de campo · PCR · Vista del asset owner | T229 | Add field returns, component history and PCR compliance | Component detail with history and field return registration, PCR compliance report, consolidated list for asset owners (`feature/field-returns-and-pcr-compliance`, WA 3.0.0). | 6 | Navarro Aldoradin, Carolina Celeste | Done |
+| US29 · US38 | Patrones recurrentes · Frecuencia de fallas | T230 | Add the fault frequency report | Recurring patterns with period and threshold, frequency chart and table, recurring badge in the case list (`feature/fault-frequency-and-recurring-patterns`, WA 3.0.0). | 3 | Navarro Aldoradin, Carolina Celeste | Done |
+| US61 · US41 | Compartir plantillas · Certificados del cliente | T231 | Add template sharing and the component certificates | Share dialog (private / organization / users), read-only foreign templates, certificates section in the component detail (`feature/template-sharing-and-customer-certificates`, WA 3.0.0). | 3 | Navarro Aldoradin, Carolina Celeste | Done |
+| — | Release de la Web Application | T232 | Release 3.0.0 | CHANGELOG, `package.json`, production build, GitHub release and Azure deployment. | 2 | Navarro Aldoradin, Carolina Celeste | Done |
+| US44 · US45 | Videos About | T233 | Update the About videos and release 4.0.0 | Embed the Sprint 4 About the Product and About the Team videos in the Landing Page (`release/4.0.0`, LP 4.0.0). | 2 | Rivera Aguilar, Scarlet Josefina | Done |
+| — | Informe | T234 | Update the project report for the final delivery | Sprint 4 section, sprint goals in business language, complete sprint backlogs, core-first ordering of the architecture diagrams, domain class diagrams per aggregate and the test users annex. | 6 | Navarro Aldoradin, Carolina Celeste | Done |
+
+#### 5.2.4.4. Development Evidence for Sprint Review.
+
+Los commits del Sprint 4 se realizaron en ramas `feature/*` integradas a `develop` con merges `--no-ff` y publicadas con ramas `release/*` (y un `hotfix/*`) según Git Flow; las ramas se conservan en GitHub. Entre el 2026-11-14 y el 2026-11-29 `reliant-platform` registra 120 commits sin contar merges (61 de genixmvp y 59 de scarletriveraaguilar-spec), `reliant-webapp` 29 (17 de genixmvp y 12 de scarletriveraaguilar-spec) y `reliant-website` 3 (scarletriveraaguilar-spec).
+
+| Repositorio | Releases del Sprint 4 | Etiquetas | Ramas |
+|---|---|---|---|
+| `reliant-platform` | 1.1.0 (eventos de integración, fachadas, localización, Docker) · 2.0.0 (Billing) · 2.1.0 (cierre del backlog) · 2.1.1 (hotfix de compilación) | `1.1.0`, `2.0.0`, `2.1.0`, `2.1.1` | `main`, `develop`, `release/1.1.0`, `release/2.0.0`, `release/2.1.0`, `hotfix/2.1.1`, 18 ramas `feature/*` |
+| `reliant-webapp` | 3.0.0 (errores localizados, billing real, cierre del backlog) | `3.0.0` | `main`, `develop`, `release/3.0.0`, 12 ramas `feature/*` |
+| `reliant-website` | 4.0.0 (videos About del Sprint 4) | `4.0.0` | `main`, `develop`, `release/4.0.0` |
+
+**Web Services — `reliant-platform`** (merges de features y releases en `develop`/`main`)
+
+| Repositorio | Rama | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| reliant-platform | develop | 199653a | merge: integrate localized validation messages | Domain guards throw message keys resolved by Accept-Language | 2026-11-24 |
+| reliant-platform | develop | a4c786e | Merge branch 'feature/aggregate-reconstitution' into develop | Aggregates rebuilt from persistence through reconstitute factories | 2026-11-24 |
+| reliant-platform | develop | 38950d0 | merge: integrate organization-registered-integration-event into develop | Default fault rules seeded when a supplier organization registers | 2026-11-25 |
+| reliant-platform | develop | e323cf5 | Merge branch 'feature/spray-session-started-integration-event' into develop | Sessions linked to recuperations through the integration event | 2026-11-25 |
+| reliant-platform | develop | ab21b46 | Merge branch 'feature/iam-context-facade' into develop | Customers linked to their asset owner organization by RUC | 2026-11-25 |
+| reliant-platform | develop | a333151 | Merge branch 'feature/recipe-published-event-handler' into develop |  | 2026-11-26 |
+| reliant-platform | develop | 275aa4a | Merge branch 'feature/local-docker-deployment' into develop | Dockerfile and compose files for local, production and Azure images | 2026-11-28 |
+| reliant-platform | develop | 07d7f81 | Merge branch 'feature/unit-tests' into develop |  | 2026-11-28 |
+| reliant-platform | develop | 9454ba5 | Merge branch 'feature/add-billing-bounded-context' into develop | Plans, subscriptions and the trial started on sign-up | 2026-11-28 |
+| reliant-platform | main | cc755ca | Merge branch 'release/2.0.0' into main | Release 2.0.0 | 2026-11-28 |
+| reliant-platform | develop | 8f1604b | Merge branch 'feature/user-preferences' into develop | GET/PUT /users/me/preferences | 2026-11-29 |
+| reliant-platform | develop | 0527dd1 | Merge branch 'feature/controller-tag-catalog' into develop | Tag import, normalized types, proposed roles and mapping confirmation | 2026-11-29 |
+| reliant-platform | develop | 227a8ed | Merge branch 'feature/derived-parameters-and-system-status' into develop |  | 2026-11-29 |
+| reliant-platform | develop | 31a8040 | Merge branch 'feature/telemetry-ingress-and-recipe-verification' into develop | Telemetry per HVOF system, unassigned sessions, recipe verification, automatic passes | 2026-11-29 |
+| reliant-platform | develop | a409ff5 | Merge branch 'feature/field-returns-and-pcr-compliance' into develop | Field returns, PCR outcome, compliance report and asset owner views | 2026-11-29 |
+| reliant-platform | develop | 4989bca | Merge branch 'feature/recurring-patterns-and-fault-frequency' into develop |  | 2026-11-29 |
+| reliant-platform | develop | 22de70c | Merge branch 'feature/notifications-bounded-context' into develop | Alerts raised from integration events, escalation, Mailchimp e-mail and newsletter | 2026-11-29 |
+| reliant-platform | develop | 97bf9c6 | Merge branch 'feature/report-sharing-and-customer-certificates' into develop |  | 2026-11-29 |
+| reliant-platform | develop | a39adaa | Merge branch 'feature/unit-tests-for-backlog-closure' into develop |  | 2026-11-29 |
+| reliant-platform | main | 96b5703 | Merge branch 'release/2.1.0' into main | Release 2.1.0 | 2026-11-29 |
+| reliant-platform | main | f7402eb | Merge branch 'hotfix/2.1.1' | Compilation fix of the 2.1.0 release | 2026-11-29 |
+
+**Web Application — `reliant-webapp`**
+
+| Repositorio | Rama | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| reliant-webapp | develop | 8712b55 | Merge branch 'feature/accept-language-interceptor' into develop | UI language sent on every request; localized problem details | 2026-11-25 |
+| reliant-webapp | develop | 0bb9ac5 | Merge branch 'feature/restore-default-fault-rules' into develop |  | 2026-11-25 |
+| reliant-webapp | develop | 5a06cf4 | Merge branch 'feature/link-asset-owner-by-ruc' into develop |  | 2026-11-29 |
+| reliant-webapp | develop | 692626b | Merge branch 'feature/remove-fake-api' into develop | Billing served by the platform; json-server removed | 2026-11-29 |
+| reliant-webapp | develop | abf9a03 | Merge branch 'feature/show-subscription-in-account-menu' into develop |  | 2026-11-29 |
+| reliant-webapp | develop | 0f20d95 | Merge branch 'feature/alerts-and-user-preferences' into develop | Alerts view, toolbar bell and preferences form | 2026-11-29 |
+| reliant-webapp | develop | cb5fcea | Merge branch 'feature/controller-tag-mapping-and-system-status' into develop |  | 2026-11-29 |
+| reliant-webapp | develop | 60774ff | Merge branch 'feature/recipe-derived-parameters' into develop |  | 2026-11-29 |
+| reliant-webapp | develop | 500f8aa | Merge branch 'feature/telemetry-sessions-and-assignment' into develop | Unassigned sessions, assignment, recipe verification, sessions per system | 2026-11-29 |
+| reliant-webapp | develop | 0f6df46 | Merge branch 'feature/field-returns-and-pcr-compliance' into develop | Component history, field returns, PCR compliance, asset owner list | 2026-11-29 |
+| reliant-webapp | develop | 934c1e7 | Merge branch 'feature/fault-frequency-and-recurring-patterns' into develop |  | 2026-11-29 |
+| reliant-webapp | develop | e846374 | Merge branch 'feature/template-sharing-and-customer-certificates' into develop |  | 2026-11-29 |
+
+**Landing Page — `reliant-website`**
+
+| Repositorio | Rama | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| reliant-website | develop | 89e3e65 | feat(about): update product and team videos for Sprint 4 |  | 2026-11-29 |
+| reliant-website | develop | f924afa | chore(merge): integrate release/4.0.0 into develop |  | 2026-11-29 |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review.
+
+El recorrido del Sprint Review se ejecutó sobre la Web Application 3.0.0 y los Web Services 2.1.1 desplegados en Azure, con los usuarios de prueba del Anexo C; está grabado en el video About the Product del Sprint 4 (sección 5.4), del que se toman las escenas listadas a continuación.
+
+| # | Historias | Evidencia en el video |
+|---|---|---|
+| 1 | US10 · US11 | Importación del catálogo de tags del controlador (CSV exportado del PLC) y confirmación del mapeo de `FDR.Oxygen_Flow` → `oxygen_flow` (lpm), `HVOF.Recipe_Number` → número de receta y `HVOF.Spray_On` → rociado activo desde el detalle del sistema HVOF. |
+| 2 | US55 · US12 | Parámetro derivado `oxygen_fuel_ratio = oxygen_flow / fuel_flow` en la receta y cambio de estado del sistema HVOF desde el chip de estado; la telemetría se rechaza mientras el sistema no está activo. |
+| 3 | US52 · US57 | El simulador de telemetría envía lotes sin sesión activa: la plataforma abre una sesión *Sin asignar* y la Web Application la muestra con el banner y el botón *Asignar*. |
+| 4 | US57 · US56 | Asignación de la sesión a una orden y receta; chips de verificación de receta (*Verificada* / *No coincide*) y pasadas abiertas y cerradas automáticamente con el flag de rociado. |
+| 5 | US31 · US32 · US34 | Campana con alertas pendientes, vista de Alertas con filtros por estado y severidad, enlace al caso de falla y *Marcar como atendida*. |
+| 6 | US29 · US38 | Reporte de frecuencia de fallas (patrones recurrentes con periodo y umbral, gráfico y tabla por sistema · parámetro · banda) y badge *recurrente* en la lista de casos. |
+| 7 | US40 · US42 · US43 · US17 | Detalle del componente con su historial (recuperaciones y sesiones) y registro del retorno de campo con el resultado PCR calculado por la plataforma. |
+| 8 | US42 | Cumplimiento PCR agrupado por proveedor, modelo de máquina y tipo de componente. |
+| 9 | US39 · US41 | Con el usuario de la minera: lista consolidada de componentes con proveedor y última entrega, y certificados del componente. |
+| 10 | US61 | Compartición de una plantilla de reporte con usuarios específicos. |
+| 11 | US33 · US58 · US06 | Preferencias de unidades y canal de correo, y suscripción vigente en el menú de cuenta. |
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review.
+
+La documentación OpenAPI de los Web Services 2.1.x está publicada en [https://reliant-platform-fubjgrh4hvakahgk.westus3-01.azurewebsites.net/swagger-ui/index.html](https://reliant-platform-fubjgrh4hvakahgk.westus3-01.azurewebsites.net/swagger-ui/index.html). Endpoints añadidos en el Sprint 4:
+
+| Bounded Context | Endpoint | Historias |
+|---|---|---|
+| Billing | `GET /api/v1/plans`, `GET /api/v1/plans/{id}`, `GET/POST /api/v1/subscriptions`, `GET /api/v1/subscriptions/{id}` | US05, US06 |
+| IAM | `GET/PUT /api/v1/users/me/preferences` | US33, US58 |
+| Equipment | `POST /api/v1/hvof-systems/{id}/controllers/{controllerId}/tags/import`, `GET .../tags`, `PATCH .../tags/{tagId}/mapping`, `PATCH /api/v1/hvof-systems/{id}/status`, `PUT /api/v1/recipes/{id}/derived-parameters` | US10, US11, US12, US55 |
+| Process Monitoring | `POST /api/v1/hvof-systems/{id}/readings?timeZone=`, `PATCH /api/v1/spray-sessions/{id}/assignment`, `GET /api/v1/hvof-systems/{id}/spray-sessions?from=&to=` | US52, US57, US56, US24 |
+| Traceability | `POST/GET /api/v1/components/{id}/field-returns`, `GET /api/v1/field-returns/{id}`, `GET /api/v1/components/{id}/history`, `GET /api/v1/pcr-compliance?groupBy=`, `GET /api/v1/components` consolidado para asset owners | US40, US42, US43, US17, US39 |
+| Fault Diagnosis | `POST /api/v1/fault-rules/defaults`, `GET /api/v1/fault-cases/frequency`, `GET /api/v1/fault-cases/recurring-patterns` | US28, US29, US38 |
+| Notifications | `GET /api/v1/alerts`, `GET /api/v1/alerts/{id}`, `PATCH /api/v1/alerts/{id}/attention`, `POST /api/v1/newsletter/subscriptions` | US31–US34, US51, US49 |
+| Reporting | `PATCH /api/v1/report-templates/{id}/sharing`, `GET /api/v1/generated-reports?componentId=` | US61, US41 |
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.6-swagger-alerts.png" alt="Documentación OpenAPI del bounded context Notifications" width="720"></p>
+
+Cada endpoint documenta sus respuestas RFC 9457 (`400 VALIDATION_ERROR`, `403 ACCESS_FORBIDDEN`, `404 *_NOT_FOUND`, `409 *_CONFLICT`, `422 BUSINESS_RULE_VIOLATION`, `503 SERVICE_UNAVAILABLE`) con el mensaje localizado según `Accept-Language`.
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review.
+
+| Producto | Versión | URL | Despliegue |
+|---|---|---|---|
+| Web Services | 2.1.1 | [https://reliant-platform-fubjgrh4hvakahgk.westus3-01.azurewebsites.net/swagger-ui/index.html](https://reliant-platform-fubjgrh4hvakahgk.westus3-01.azurewebsites.net/swagger-ui/index.html) | GitHub Actions desde `main` → Azure App Service (Linux, Java 21) con Azure Database for MySQL; variables `DATABASE_*`, `JWT_SECRET`, `CORS_ALLOWED_ORIGINS`, `MAILCHIMP_*`, `ALERT_ESCALATION_MINUTES`, `FAULT_RECURRENCE_*` en App settings. La imagen también se construye con el `Dockerfile` multi-stage y se verifica en local con `docker-compose.container-db.yml` y `docker-compose.prod.yml` |
+| Web Application | 3.0.0 | [https://reliant-web-application-hsa3asb7axaph6hf.chilecentral-01.azurewebsites.net](https://reliant-web-application-hsa3asb7axaph6hf.chilecentral-01.azurewebsites.net) | GitHub Actions desde `main` → Azure App Service (Node.js, PM2) sirviendo el build de producción de Angular |
+| Landing Page | 4.0.0 | [https://upc-pre-202620-1asi0729-7753-innovacorp.github.io/reliant-website/](https://upc-pre-202620-1asi0729-7753-innovacorp.github.io/reliant-website/) | GitHub Pages desde `main` |
+
+El orden de publicación fue Web Services primero (la Web Application 3.0.0 consume los endpoints de la 2.1.x) y luego Web Application y Landing Page.
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-github-actions-platform.png" alt="GitHub Actions del despliegue de los Web Services 2.1.1" width="720"></p>
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-azure-app-settings.png" alt="App settings del App Service reliant-platform" width="720"></p>
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-swagger-2.1.png" alt="Swagger UI de los Web Services 2.1.1 desplegados" width="720"></p>
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-github-actions-webapp.png" alt="GitHub Actions del despliegue de la Web Application 3.0.0" width="720"></p>
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint.
+
+| Repositorio | Commits del sprint (sin merges) | genixmvp | scarletriveraaguilar-spec |
+|---|---|---|---|
+| `reliant-platform` | 120 | 61 | 59 |
+| `reliant-webapp` | 29 | 17 | 12 |
+| `reliant-website` | 3 | 0 | 3 |
+| `reliant-report` | — | Sprint 4, sprint goals, sprint backlogs, diagramas y anexos | Videos, evidencias de validación y Product Backlog en Trello |
+
+El trabajo de los Web Services se repartió por bounded context en ramas `feature/*`: Rivera Aguilar llevó los eventos de integración, la reconstitución de agregados y la localización de errores (release 1.1.0), y Navarro Aldoradin Billing, Docker, las fachadas y el cierre del backlog (releases 2.0.0 y 2.1.x). En la Web Application cada feature del backend tuvo su contraparte en una rama propia, y la release 3.0.0 se publicó recién con los Web Services 2.1.x desplegados. Los gráficos de contribuidores de GitHub (Insights → Contributors) de cada repositorio reflejan esta distribución para el rango 2026-11-14 → 2026-11-29.
+
+**Web Services — `reliant-platform`** (Insights → Contributors, últimos 3 meses; las semanas del 16 al 29 de noviembre corresponden al Sprint 4)
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-platform.png" alt="Contribuidores de reliant-platform" width="720"></p>
+
+**Web Application — `reliant-webapp`**
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-webapp.png" alt="Contribuidores de reliant-webapp" width="720"></p>
+
+**Landing Page — `reliant-website`**
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-website.png" alt="Contribuidores de reliant-website" width="720"></p>
+
+**Informe — `reliant-report`**
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-report.png" alt="Contribuidores de reliant-report" width="720"></p>
 
 ## 5.3. Validation Interviews.
 
@@ -4806,7 +5087,7 @@ Las entrevistas de validación verifican, con usuarios de los dos segmentos obje
 
 ### 5.3.2. Registro de Entrevistas.
 
-Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conectada a los Web Services, con participantes de los segmentos Recuperation Supplier y Asset Owner. Se registra cada entrevista con los datos del participante, la duración, el enlace al video, la captura y el resumen de los aspectos más y menos valorados; los campos pendientes se completarán con el video consolidado `upc-pre-202620-1asi0729-7753-innovacorp-validation-sprint-3`.
+Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conectada a los Web Services, con participantes de los segmentos Recuperation Supplier y Asset Owner. Se registra cada entrevista con los datos del participante, la duración, el enlace al video, la captura y el resumen de los aspectos más y menos valorados; las sesiones están consolidadas en el video `upc-pre-202620-1asi0729-7753-innovacorp-validation-sprint-3`.
 
 
 ### Segmento 1: Recuperation Supplier
@@ -4822,7 +5103,7 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Timing de inicio | 00:00 |
 | Duración | 8 minutos 28 segundos |
 | URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
-| Screenshot | <img src="assets/img/chapter-ii/needfinding/Cristian_segmento1.png"> |
+| Screenshot | <img src="assets/img/5.chapter-v/5.3.validation-interviews/5.3.2.interviews-records/segment-1-recuperation-supplier/cristian-rimac-interview-photo.png" width="640" alt="Entrevista de validación con Cristian Rimac"> |
 | **Resumen** | **Lo más valorado:** La posibilidad de centralizar la información de clientes, componentes, órdenes de recuperación y sesiones de rociado en una sola plataforma. **Lo menos valorado:** Algunas opciones técnicas podrían necesitar explicaciones adicionales para facilitar su comprensión. **Comentarios sobre la experiencia:** La plataforma permitiría organizar mejor los procesos de recuperación, consultar los registros de los componentes y realizar el seguimiento de las sesiones de rociado. Como oportunidades de mejora, se consideran útiles los filtros adicionales, los espacios para registrar observaciones y las explicaciones de los parámetros técnicos. |
 
 #### Entrevista 2: Sergio Collacunto
@@ -4836,7 +5117,7 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Timing de inicio | 08:28 |
 | Duración | 12 minutos 20 segundos |
 | URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
-| Screenshot | <img src="assets/img/chapter-ii/needfinding/Sergio_segmento1.png"> |
+| Screenshot | <img src="assets/img/5.chapter-v/5.3.validation-interviews/5.3.2.interviews-records/segment-1-recuperation-supplier/sergio-collacunto-interview-photo.png" width="640" alt="Entrevista de validación con Sergio Collacunto"> |
 | **Resumen** | **Lo más valorado:** Poder consultar los componentes, las recetas y las sesiones de rociado desde una misma plataforma. **Lo menos valorado:** Algunas opciones técnicas necesitan explicaciones adicionales, especialmente las relacionadas con los parámetros y las bandas de umbral. **Comentarios sobre la experiencia:** Consideró que las secciones están organizadas y que el registro de clientes, componentes y órdenes facilita identificar cada trabajo. Valoró la posibilidad de configurar recetas HVOF y supervisar las lecturas durante las sesiones de rociado. Propuso incorporar descripciones de parámetros, más filtros de búsqueda y un espacio para registrar observaciones de los componentes. También consideró conveniente contar con planes flexibles según las necesidades de cada organización. |
 
 #### Entrevista 3: Marco Lazo
@@ -4850,7 +5131,7 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Timing de inicio | 20:48 |
 | Duración | 6 minutos |
 | URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
-| Screenshot | <img src="assets/img/chapter-ii/needfinding/Marco_segmento1.png"> |
+| Screenshot | <img src="assets/img/5.chapter-v/5.3.validation-interviews/5.3.2.interviews-records/segment-1-recuperation-supplier/marco-lazo-interview-photo.png" width="640" alt="Entrevista de validación con Marco Lazo"> |
 | **Resumen** | **Lo más valorado:** La centralización de información, el registro de órdenes y el seguimiento de las sesiones de rociado. **Lo menos valorado:** Algunas opciones técnicas podrían tener explicaciones adicionales para facilitar su comprensión. **Comentarios sobre la experiencia:** Consideró que la plataforma facilita la supervisión de los procesos y la consulta de trabajos anteriores. Valoró la posibilidad de relacionar clientes, componentes y órdenes de recuperación, así como revisar los parámetros de las recetas HVOF. Propuso incorporar más filtros de búsqueda, observaciones sobre las condiciones de los componentes y explicaciones adicionales en algunas opciones técnicas. |
 
 ### Segmento 2: Asset Owner
@@ -4866,7 +5147,7 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Timing de inicio | 26:48 |
 | Duración | 7 minutos 31 segundos |
 | URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
-| Screenshot | <img src="assets/img/chapter-ii/needfinding/Noelia_segmento2.png"> |
+| Screenshot | <img src="assets/img/5.chapter-v/5.3.validation-interviews/5.3.2.interviews-records/segment-2-asset-owner/noelia-paquiyauri-interview-photo.png" width="640" alt="Entrevista de validación con Noelia Paquiyauri"> |
 | **Resumen** | **Lo más valorado:** Poder encontrar en una sola plataforma la información de los componentes y consultar sus antecedentes. **Lo menos valorado:** Algunos datos técnicos pueden resultar complicados de entender si no se tiene mucha experiencia con ellos. **Comentarios sobre la experiencia:** Consideró que el registro y el inicio de sesión eran sencillos e intuitivos. Valoró la posibilidad de consultar el historial y las lecturas de los componentes, lo que facilitaría su seguimiento y control. Señaló que confiaría en la evidencia digital siempre que estuviera completa, fuera verificable y se encontrara actualizada. Propuso incluir indicaciones en los campos de registro, explicaciones para los datos técnicos, filtros de búsqueda y opciones para descargar reportes. |
 
 #### Entrevista 2: Christopher
@@ -4880,7 +5161,7 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Timing de inicio | 34:19 |
 | Duración | 6 minutos 49 segundos |
 | URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
-| Screenshot | <img src="assets/img/chapter-ii/needfinding/Christoper_segmento2.png"> |
+| Screenshot | <img src="assets/img/5.chapter-v/5.3.validation-interviews/5.3.2.interviews-records/segment-2-asset-owner/christopher-azabache-interview-photo.png" width="640" alt="Entrevista de validación con Christopher Azabache"> |
 | **Resumen** | **Lo más valorado:** La posibilidad de consultar el historial de los componentes y tener la información organizada en un solo lugar. **Lo menos valorado:** Algunos datos técnicos podrían ser difíciles de interpretar si no se cuenta con una explicación adicional. **Comentarios sobre la experiencia:** Consideró directo el registro y el inicio de sesión. Valoró la posibilidad de revisar los antecedentes de los componentes y consultar los resultados de su recuperación antes de tomar decisiones. Señaló que confiaría en la evidencia digital si permite verificar su origen y consultar información completa del proceso. Sugirió incorporar ejemplos en algunos campos, filtros más específicos y opciones para descargar reportes con el historial y las lecturas de cada componente. |
 
 #### Entrevista 3: Rivaldo Muñoz
@@ -4894,7 +5175,7 @@ Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conecta
 | Timing de inicio | 41:08 |
 | Duración | 7 minutos 3 segundos |
 | URL | [Ver entrevista](https://acortar.link/Qft8Xq) |
-| Screenshot | <img src="assets/img/chapter-ii/needfinding/Rivaldo_segmento2.png"> |
+| Screenshot | <img src="assets/img/5.chapter-v/5.3.validation-interviews/5.3.2.interviews-records/segment-2-asset-owner/rivaldo-munoz-interview-photo.png" width="640" alt="Entrevista de validación con Rivaldo Muñoz"> |
 | **Resumen** | **Lo más valorado:** Consultar el historial y las lecturas de los componentes desde una misma plataforma. **Lo menos valorado:** Algunos datos técnicos podrían presentarse de manera más sencilla para facilitar su interpretación. **Comentarios sobre la experiencia:** Consideró que el registro de la organización y el inicio de sesión fueron sencillos. Valoró que los registros permitan revisar los antecedentes del componente y conocer cómo se desarrolló el proceso de recuperación. Señaló que confiaría en la evidencia digital si los registros son completos y verificables. Sugirió incorporar reportes más detallados y filtros por fechas, órdenes y estados de recuperación. |
 
 ### Análisis de entrevistas de validación
@@ -4944,9 +5225,9 @@ En el segmento Asset Owner, ambas dimensiones obtuvieron un promedio de 4.50/5. 
 |---|---|
 | Los parámetros de proceso se pierden o no son consultables (Feature Assumption 1). | Respaldado parcialmente: durante las entrevistas se valoró la posibilidad de consultar las lecturas por banda, las recetas y el historial de sesiones. Asimismo, los participantes destacaron la importancia de centralizar la información y consultar los antecedentes de los procesos. Sin embargo, las entrevistas no demuestran que los parámetros se pierdan actualmente ni permiten determinar la frecuencia de este problema. |
 | Vincular cada sesión con su OF, WO y componente permite reconstruir la historia de la pieza (Feature Assumption 2). | Respaldado parcialmente: los participantes de Recuperation Supplier valoraron el registro relacionado de clientes, componentes y órdenes de recuperación, así como la consulta de sesiones anteriores. Además, identificaron la necesidad de contar con filtros adicionales para localizar componentes. Los resultados respaldan la utilidad de relacionar esta información, aunque no comprueban completamente la reconstrucción de toda la historia de la pieza. |
-| La presión por trazabilidad proviene del cliente minero (Business Assumption 2). | Pendiente de validación completa: los participantes de ambos segmentos destacaron la importancia de consultar antecedentes, registros y evidencia digital para supervisar los procesos y evaluar proveedores. Sin embargo, las entrevistas no profundizaron específicamente en las exigencias de trazabilidad de los clientes mineros. |
-| Las fallas recurrentes no se detectan ni se atribuyen a una parte (Feature Assumption 6). | Pendiente de validación: durante las entrevistas se valoró la identificación de desviaciones en las lecturas de las sesiones de rociado y la consulta de antecedentes. No obstante, las actividades realizadas no evaluaron específicamente el registro de fallas recurrentes, su frecuencia ni la identificación de las partes responsables. |
-| El registro de vida útil contra el PCR permite evaluar el desempeño real (Feature Assumption 8). | Pendiente de validación: los participantes del segmento Asset Owner destacaron la utilidad del historial de sesiones, las fechas de recuperación y los resultados de las mediciones para realizar el seguimiento de los componentes. Sin embargo, no se evaluó directamente la relación entre la vida útil y el PCR, por lo que el supuesto requiere una validación específica. |
+| La presión por trazabilidad proviene del cliente minero (Business Assumption 2). | Respaldado parcialmente: los participantes de ambos segmentos destacaron la importancia de consultar antecedentes, registros y evidencia digital para supervisar los procesos y evaluar proveedores. Sin embargo, las entrevistas no profundizaron específicamente en las exigencias de trazabilidad de los clientes mineros. |
+| Las fallas recurrentes no se detectan ni se atribuyen a una parte (Feature Assumption 6). | Respaldado parcialmente: durante las entrevistas se valoró la identificación de desviaciones en las lecturas de las sesiones de rociado y la consulta de antecedentes. No obstante, las actividades realizadas no evaluaron específicamente el registro de fallas recurrentes, su frecuencia ni la identificación de las partes responsables. |
+| El registro de vida útil contra el PCR permite evaluar el desempeño real (Feature Assumption 8). | Respaldado parcialmente: los participantes del segmento Asset Owner destacaron la utilidad del historial de sesiones, las fechas de recuperación y los resultados de las mediciones para realizar el seguimiento de los componentes. Sin embargo, no se evaluó directamente la relación entre la vida útil y el PCR, por lo que el supuesto requiere una validación específica. |
 | La minera necesita una vista consolidada de sus componentes, sin importar el proveedor (Feature Assumption 10). | Respaldado parcialmente: los participantes de Asset Owner valoraron la consulta del historial y las lecturas de los componentes desde una misma plataforma, destacando la importancia de contar con información organizada para evaluar proveedores y gestionar activos. Sin embargo, no se probó directamente una vista consolidada que integre componentes de diferentes proveedores. |
 
 **Conclusiones del análisis**
@@ -4976,7 +5257,7 @@ La evaluación se realizó sobre el Landing Page 3.0.0 y la Web Application 2.0.
 | CURSO | Desarrollo de Aplicaciones Open Source |
 | SECCIÓN | 7753 |
 | PROFESORES | Bautista Ubillús, Efrain Ricardo |
-| AUDITOR | InnovaCorp (Navarro Aldoradin, Carolina Celeste · Rivera Aguilar, Scarlet Josefina · Fernandez Seer, Mario Alonso) |
+| AUDITOR | InnovaCorp (Navarro Aldoradin, Carolina Celeste · Rivera Aguilar, Scarlet Josefina) |
 | CLIENTE(S) | Usuarios de los segmentos Recuperation Supplier y Asset Owner que participan en las sesiones de validación (sección 5.3.1); la evaluación consolidada la ejecutó el equipo auditor sobre los user flows definidos para dichas sesiones |
 
 **SITE o APP A EVALUAR:**
@@ -5211,7 +5492,7 @@ El video About-the-Product presenta Reliant desde la perspectiva de sus usuarios
 2. Completar en el Sprint 3 las historias que el Sprint 2 dejó fuera, como el cambio de estado de un sistema HVOF (US12), y las historias del segmento Asset Owner, de modo que el Sprint Goal pueda verificarse también desde la cuenta de un Asset Owner.
 3. Reemplazar los adapters fake de IAM por la autenticación de los Web Services antes de exponer datos reales, ya que el fake API publica sus colecciones, incluidos los usuarios de prueba, sin control de acceso.
 4. Implementar en el Sprint 4 los bounded contexts Billing y Notifications de los Web Services y las historias del segmento Asset Owner, asignándolos a los integrantes con menor participación en el backend.
-5. Atender los hallazgos de la evaluación heurística de severidad 3 pendientes (confirmación al resolver casos de falla) antes de las entrevistas de validación del TB2, y los de severidad 2 relacionados con accesibilidad (leyendas por texto y regiones `aria-live`).
+5. Mantener la evaluación heurística como control de cada release: los hallazgos de severidad 3 (confirmación al resolver casos de falla) y los de severidad 2 relacionados con accesibilidad (leyendas por texto y regiones `aria-live`) se atendieron en las versiones 2.0.x y 3.0.0 de la Web Application, y la práctica debe repetirse antes de cada despliegue.
 6. Publicar los videos About the Product y About the Team junto con cada release y enlazarlos desde el Landing Page, de modo que la comunicación del producto acompañe a cada versión desplegada.
 
 ## Video About-the-Team.
@@ -5314,3 +5595,20 @@ El video About-the-Team presenta al equipo de InnovaCorp, su forma de trabajo y 
 | TB1 | Navegación del producto, Sprint 2 (`upc-pre-202620-1asi0729-7753-innovacorp-productnavigation-sprint-2`) | https://drive.google.com/file/d/1zf1c5jWL4qMQMxFodapUbAed3S3XQiYO/view?usp=sharing |
 | AV2 | Exposición de AV2 – Sprint Review (Sprint 3) (`upc-pre-202620-1asi0729-7753-innovacorp-expo-av2`) | Enlace privado de Microsoft Stream entregado en el aula virtual junto con el archivo de video |
 | AV2 | Video de demostración del prototipo interactivo en Figma (Landing Page y Web Application) | https://drive.google.com/file/d/1zf1c5jWL4qMQMxFodapUbAed3S3XQiYO/view?usp=sharing |
+
+## Anexo C: Usuarios de prueba por segmento
+
+Los usuarios de prueba permiten recorrer la plataforma desplegada con cada segmento. Cada organización se crea con el registro (`POST /api/v1/users` o la vista Sign Up de la Web Application), que la da de alta con su usuario administrador y le inicia una suscripción de prueba de 30 días en el plan de su segmento. Los perfiles adicionales (supervisor de mantenimiento, ingeniero de calidad, operador HVOF, ingeniero de confiabilidad, analista de abastecimiento) se demuestran asignando esos roles al usuario desde *Usuarios → Roles* (`PUT /api/v1/users/{id}/roles`): los roles son acumulativos y las vistas se habilitan según los roles del token. La minera queda vinculada automáticamente a los componentes que su proveedor registró para ella cuando el RUC de su organización coincide con el RUC del cliente registrado en Trazabilidad.
+
+| Segmento | Organización | Correo (username) | Contraseña | Roles asignados para la demostración | Qué puede recorrer |
+|---|---|---|---|---|---|
+| Recuperation Supplier | Organización de demostración del segmento Recuperation Supplier (plan Operator en prueba) | `recuperation.supplier@recuperation.com.pe` | `Reliant2026` | `ROLE_ORG_ADMIN` + `ROLE_MAINTENANCE_SUPERVISOR` + `ROLE_QUALITY_ENGINEER` + `ROLE_HVOF_OPERATOR` | Todo el flujo del proveedor: usuarios y roles, suscripción, sistemas HVOF y tags del controlador, recetas y parámetros derivados, clientes, componentes y órdenes, sesiones de rociado (manuales y de telemetría) con su asignación, casos de falla y frecuencia, alertas, plantillas compartidas y reportes, retornos de campo y cumplimiento PCR, preferencias |
+| Asset Owner | Organización de demostración del segmento Asset Owner (plan Asset Owner en prueba), registrada con el RUC del cliente que el proveedor dio de alta en Trazabilidad | `asset.owner@asset.com.pe` | `Reliant2026` | `ROLE_ORG_ADMIN` + `ROLE_RELIABILITY_ENGINEER` + `ROLE_PROCUREMENT_ANALYST` | Suscripción del plan Asset Owner, usuarios y roles de la minera, vista consolidada de componentes por proveedor (proveedor y última entrega), historial y certificados de cada componente, retornos de campo, cumplimiento PCR por proveedor y alertas de fallas prematuras |
+| Visitante | — | — | — | — | Landing Page en inglés y español, call-to-action por segmento hacia el registro y suscripción al newsletter (`POST /api/v1/newsletter/subscriptions`, sin autenticación) |
+
+Cómo preparar el recorrido de demostración con estos usuarios:
+
+1. Registrar la organización proveedora desde el Landing Page (call-to-action *Recuperation Supplier*) con `recuperation.supplier@recuperation.com.pe`; la suscripción de prueba al plan Operator queda creada y, desde *Usuarios*, se le asignan los roles indicados.
+2. Con ese usuario: registrar el sistema HVOF, importar y confirmar los tags del controlador, publicar la receta, registrar al cliente minero con su RUC y un componente con su orden de recuperación.
+3. Registrar la organización minera desde el call-to-action *Asset Owner* con `asset.owner@asset.com.pe` y el mismo RUC del cliente: la plataforma vincula a la minera con los componentes que el proveedor registró a su nombre.
+4. Ejecutar el simulador de telemetría (`tools/telemetry-simulator/simulate.py` del repositorio `reliant-platform`) contra el sistema registrado para generar la sesión sin asignar, las desviaciones, los casos de falla y las alertas que se muestran en el Sprint Review.
