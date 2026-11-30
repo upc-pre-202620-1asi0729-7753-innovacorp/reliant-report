@@ -125,12 +125,23 @@ Para la entrega AV2, el informe se trabajó en la rama `feature/av2-report` crea
 
 Para la entrega final (TF), el informe se trabajó en ramas `feature/*` creadas desde `develop` (sprint goals en lenguaje de negocio, sprint backlogs con estado por tarea, sección 5.2.4 del Sprint 4, orden de los diagramas del núcleo del negocio a IAM, Anexo C de usuarios de prueba y retiro del integrante que dejó el equipo) y se publicó con la rama `release/3.0.0`. Navarro Aldoradin, Carolina Celeste redactó la sección del Sprint 4 y las correcciones de la revisión del docente; Rivera Aguilar, Scarlet Josefina actualizó las evidencias de las entrevistas de validación, la carátula y los videos. El gráfico de contribuidores de GitHub de `reliant-report` al cierre de la TF muestra 364 commits de scarletriveraaguilar-spec y 177 de genixmvp en el periodo del curso.
 
-| Entrega | Contribuidores (commits por semana, generado del historial de GitHub) |
-|---|---|
-| TB1 | <img src="assets/img/5.chapter-v/report-contributors-tb1.png" width="720"> |
-| AV2 | <img src="assets/img/5.chapter-v/report-contributors-av2.png" width="720"> |
-| TF | <img src="assets/img/5.chapter-v/report-contributors-tf.png" width="720"> |
+Gráficos de contribuidores de GitHub (Insights → Contributors) al cierre de la entrega final:
 
+**Informe — `reliant-report`**
+
+<p align="center"><img src="assets/img/5.chapter-v/report-contributors-tf.png" alt="Contribuidores de reliant-report" width="720"></p>
+
+**Web Services — `reliant-platform`**
+
+<p align="center"><img src="assets/img/5.chapter-v/report-contributors-platform-tf.png" alt="Contribuidores de reliant-platform" width="720"></p>
+
+**Web Application — `reliant-webapp`**
+
+<p align="center"><img src="assets/img/5.chapter-v/report-contributors-webapp-tf.png" alt="Contribuidores de reliant-webapp" width="720"></p>
+
+**Landing Page — `reliant-website`**
+
+<p align="center"><img src="assets/img/5.chapter-v/report-contributors-website-tf.png" alt="Contribuidores de reliant-website" width="720"></p>
 
 # Contenido
 
