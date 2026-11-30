@@ -2864,7 +2864,7 @@ flowchart LR
 
 ### 4.6.4. Software Architecture Components Diagrams.
 
-Los diagramas de componentes descomponen los contenedores de la sección 4.6.3 en sus componentes principales. El primero muestra la Single Page Application tal como se implementó en el Sprint 2, organizada por bounded context; los siguientes muestran el diseño de la Web Application y de los Web Services para los ocho bounded contexts del dominio.
+Los diagramas de componentes descomponen los contenedores de la sección 4.6.3 en sus componentes principales. Los bounded contexts se presentan del núcleo del negocio hacia los de soporte: Equipment, Process Monitoring, Fault Diagnosis, Traceability, Reporting y Notifications primero, y los genéricos Billing e IAM al final; el mismo orden se mantiene en los diagramas de clases (4.7.1) y de base de datos (4.8.1). El primero muestra la Single Page Application tal como se implementó en el Sprint 2, organizada por bounded context; los siguientes muestran el diseño de la Web Application y de los Web Services para los ocho bounded contexts del dominio.
 
 #### Single Page Application (Sprint 2)
 
@@ -2876,21 +2876,9 @@ La Single Page Application organiza su código en cinco bounded contexts y un co
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-web-application.png" alt="Web Application component diagram"></p>
 
-**IAM**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-iam-web-application.png" alt="IAM web application component diagram"></p>
-
-**Billing**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-billing-web-application.png" alt="Billing web application component diagram"></p>
-
 **Equipment**
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-equipment-web-application.png" alt="Equipment web application component diagram"></p>
-
-**Traceability**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-traceability-web-application.png" alt="Traceability web application component diagram"></p>
 
 **Process Monitoring**
 
@@ -2900,33 +2888,33 @@ La Single Page Application organiza su código en cinco bounded contexts y un co
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-faultdiagnosis-web-application.png" alt="Fault Diagnosis web application component diagram"></p>
 
-**Notifications**
+**Traceability**
 
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-notifications-web-application.png" alt="Notifications web application component diagram"></p>
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-traceability-web-application.png" alt="Traceability web application component diagram"></p>
 
 **Reporting**
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-reporting-web-application.png" alt="Reporting web application component diagram"></p>
 
+**Notifications**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-notifications-web-application.png" alt="Notifications web application component diagram"></p>
+
+**Billing**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-billing-web-application.png" alt="Billing web application component diagram"></p>
+
+**IAM**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-iam-web-application.png" alt="IAM web application component diagram"></p>
+
 #### Backend (Web Services)
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-web-services.png" alt="Web Services component diagram"></p>
 
-**IAM**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-iam-web-services.png" alt="IAM web services component diagram"></p>
-
-**Billing**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-billing-web-services.png" alt="Billing web services component diagram"></p>
-
 **Equipment**
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-equipment-web-services.png" alt="Equipment web services component diagram"></p>
-
-**Traceability**
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-traceability-web-services.png" alt="Traceability web services component diagram"></p>
 
 **Process Monitoring**
 
@@ -2936,13 +2924,25 @@ La Single Page Application organiza su código en cinco bounded contexts y un co
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-faultdiagnosis-web-services.png" alt="Fault Diagnosis web services component diagram"></p>
 
-**Notifications**
+**Traceability**
 
-<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-notifications-web-services.png" alt="Notifications web services component diagram"></p>
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-traceability-web-services.png" alt="Traceability web services component diagram"></p>
 
 **Reporting**
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-reporting-web-services.png" alt="Reporting web services component diagram"></p>
+
+**Notifications**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-notifications-web-services.png" alt="Notifications web services component diagram"></p>
+
+**Billing**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-billing-web-services.png" alt="Billing web services component diagram"></p>
+
+**IAM**
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.6.domain-driven-software-architecture/4.6.4.software-architecture-components-diagrams/reliant-c4-components-iam-web-services.png" alt="IAM web services component diagram"></p>
 
 ## 4.7. Software Object-Oriented Design.
 ### 4.7.1. Class Diagrams.
@@ -2962,15 +2962,6 @@ Debido a la complejidad del sistema, a la cantidad de Bounded Contexts definidos
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/equipment/Reliant_Equipment_Infrastructure.png"></p>
 
-##### FaultDiagnosis
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Domain.png"></p>
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Application.png"></p>
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Interfaces.png"></p>
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Infrastructure.png"></p>
-
 ##### ProcessMonitoring
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/process-monitoring/Reliant_ProcessMonitoring_Domain.png"></p>
 
@@ -2979,6 +2970,15 @@ Debido a la complejidad del sistema, a la cantidad de Bounded Contexts definidos
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/process-monitoring/Reliant_ProcessMonitoring_Interfaces.png"></p>
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/process-monitoring/Reliant_ProcessMonitoring_Infrastructure.png"></p>
+
+##### FaultDiagnosis
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Domain.png"></p>
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Application.png"></p>
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Interfaces.png"></p>
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/fault-diagnosis/Reliant_FaultDiagnosis_Infrastructure.png"></p>
 
 ##### Traceability
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/traceability/Reliant_Traceability_Domain.png"></p>
@@ -3041,25 +3041,9 @@ En el bounded context Reporting, el tipo de gráfico de cada elemento de una pla
 
 Los diagramas siguientes se generaron a partir del código de `reliant-webapp` (versión 2.0.0). Cada bounded context sigue la misma organización: en Domain, las entidades y tipos del modelo; en Application, los stores basados en signals y los servicios de aplicación; en Infrastructure, los endpoints que extienden `BaseApiEndpoint` y los assemblers que extienden `BaseAssembler`; y en Presentation, los componentes standalone de las vistas. Las clases del paquete Shared se referencian como externas en cada diagrama.
 
-##### Shared
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Shared.png" alt="Reliant - Frontend Shared Class Diagram"></p>
-
-##### IAM
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_IAM.png" alt="Reliant - Frontend IAM Class Diagram"></p>
-
-##### Billing
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Billing.png" alt="Reliant - Frontend Billing Class Diagram"></p>
-
 ##### Equipment
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Equipment.png" alt="Reliant - Frontend Equipment Class Diagram"></p>
-
-##### Traceability
-
-<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Traceability.png" alt="Reliant - Frontend Traceability Class Diagram"></p>
 
 ##### Process Monitoring
 
@@ -3069,9 +3053,25 @@ Los diagramas siguientes se generaron a partir del código de `reliant-webapp` (
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_FaultDiagnosis.png" alt="Reliant - Frontend Fault Diagnosis Class Diagram"></p>
 
+##### Traceability
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Traceability.png" alt="Reliant - Frontend Traceability Class Diagram"></p>
+
 ##### Reporting
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Reporting.png" alt="Reliant - Frontend Reporting Class Diagram"></p>
+
+##### Billing
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Billing.png" alt="Reliant - Frontend Billing Class Diagram"></p>
+
+##### IAM
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_IAM.png" alt="Reliant - Frontend IAM Class Diagram"></p>
+
+##### Shared
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.7.software-object-oriented-design/4.7.1.class-diagrams/frontend/Reliant_Frontend_Shared.png" alt="Reliant - Frontend Shared Class Diagram"></p>
 
 ## 4.8. Database Design.
 ### 4.8.1. Database Diagrams.
@@ -3081,9 +3081,9 @@ El modelo relacional se despliega sobre MySQL 8.0 (Azure Database for MySQL Flex
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_Equipment_Database.png"></p>
 
-<p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_FaultDiagnosis_Database.png"></p>
-
 <p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_ProcessMonitoring_Database.png"></p>
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_FaultDiagnosis_Database.png"></p>
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_Reporting_Database.png"></p>
 
@@ -3093,9 +3093,9 @@ En la tabla `report_widgets`, la columna `view_type` almacena el tipo de gráfic
 
 <p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_Notifications_Database.png"></p>
 
-<p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_IAM_Database.png"></p>
-
 <p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_Billing_Database.png"></p>
+
+<p align="center"><img src="assets/img/4.chapter-iv/4.8.database-design/4.8.1.database-diagrams/Reliant_IAM_Database.png"></p>
 
 # Capítulo V: Product Implementation, Validation & Deployment
 ## 5.1. Software Configuration Management.
