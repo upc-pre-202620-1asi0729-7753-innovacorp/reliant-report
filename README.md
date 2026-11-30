@@ -5012,9 +5012,21 @@ El orden de publicación fue Web Services primero (la Web Application 3.0.0 cons
 
 El trabajo de los Web Services se repartió por bounded context en ramas `feature/*`: Rivera Aguilar llevó los eventos de integración, la reconstitución de agregados y la localización de errores (release 1.1.0), y Navarro Aldoradin Billing, Docker, las fachadas y el cierre del backlog (releases 2.0.0 y 2.1.x). En la Web Application cada feature del backend tuvo su contraparte en una rama propia, y la release 3.0.0 se publicó recién con los Web Services 2.1.x desplegados. Los gráficos de contribuidores de GitHub (Insights → Contributors) de cada repositorio reflejan esta distribución para el rango 2026-11-14 → 2026-11-29.
 
-<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-platform.png" alt="Contribuidores de reliant-platform en el Sprint 4" width="720"></p>
+**Web Services — `reliant-platform`** (Insights → Contributors, últimos 3 meses; las semanas del 16 al 29 de noviembre corresponden al Sprint 4)
 
-<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-webapp.png" alt="Contribuidores de reliant-webapp en el Sprint 4" width="720"></p>
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-platform.png" alt="Contribuidores de reliant-platform" width="720"></p>
+
+**Web Application — `reliant-webapp`**
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-webapp.png" alt="Contribuidores de reliant-webapp" width="720"></p>
+
+**Landing Page — `reliant-website`**
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-website.png" alt="Contribuidores de reliant-website" width="720"></p>
+
+**Informe — `reliant-report`**
+
+<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.8-contributors-report.png" alt="Contribuidores de reliant-report" width="720"></p>
 
 ## 5.3. Validation Interviews.
 
