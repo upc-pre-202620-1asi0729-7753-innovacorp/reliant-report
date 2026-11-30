@@ -194,6 +194,15 @@ Para la entrega AV2, el informe se trabajó en la rama `feature/av2-report` crea
       - [5.2.3.6. Services Documentation Evidence for Sprint Review.](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review.](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint.](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4.](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators.](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4.](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review.](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review.](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review.](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review.](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint.](#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews.](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas.](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas.](#532-registro-de-entrevistas)
@@ -4751,6 +4760,193 @@ Los gráficos de contribuidores por repositorio se generaron a partir del histor
 
 La distribución del Sprint 3 corrige en parte el riesgo señalado en el Sprint 2: los tres integrantes contribuyeron a los productos, aunque el backend sigue concentrado en dos personas. Para el Sprint 4 se asignarán los bounded contexts Billing y Notifications de los Web Services y las historias del segmento Asset Owner a Rivera Aguilar y Fernandez Seer, manteniendo una rama `feature/*` por historia.
 
+
+### 5.2.4. Sprint 4
+
+#### 5.2.4.1. Sprint Planning 4.
+
+El Sprint 4 cerró el Product Backlog del producto. En los Web Services (`reliant-platform`, releases 1.1.0 → 2.0.0 → 2.1.0/2.1.1) se añadieron Billing, los eventos de integración entre bounded contexts, las fachadas ACL de solo consulta, los mensajes de validación localizados, el despliegue con Docker y, en el cierre, las historias que la 2.0.0 aún no cubría: preferencias de usuario, catálogo y mapeo de tags del controlador, parámetros derivados y estado del sistema HVOF, ingesta de telemetría con sesiones sin asignar y verificación de receta, retornos de campo y cumplimiento PCR, patrones recurrentes y frecuencia de fallas, el bounded context Notifications (alertas in-app, escalamiento, correo y newsletter con Mailchimp) y la compartición de plantillas con los certificados visibles para el cliente. En la Web Application (`reliant-webapp`, release 3.0.0) se retiró el fake API, se conectó cada vista nueva a esos endpoints y se abrió la vista consolidada al asset owner. El Landing Page (`reliant-website`, release 4.0.0) actualizó los videos About the Product y About the Team.
+
+| Sprint # | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | 2026-11-16 |
+| Time | 08:00 PM – 09:30 PM (GMT-5) |
+| Location | Reunión virtual en Microsoft Teams |
+| Prepared By | Navarro Aldoradin, Carolina Celeste |
+| Attendees (to planning meeting) | Navarro Aldoradin, Carolina Celeste / Rivera Aguilar, Scarlet Josefina / Fernandez Seer, Mario Alonso |
+| Sprint 3 Review Summary | En el Sprint 3 se publicaron los Web Services 1.0.0 en Azure App Service con seis bounded contexts (IAM, Equipment, Traceability, Process Monitoring, Fault Diagnosis, Reporting), la Web Application 2.0.0 conectada a ellos y el Landing Page 3.0.0. El Quick Start (registro de organización, sistema HVOF, receta, orden, sesión de rociado con casos de falla y reporte de calidad) se completó de extremo a extremo contra datos persistidos. Quedaron pendientes Billing en el backend (la Web Application lo cubría con el fake API), las alertas, la telemetría automática desde el controlador, los retornos de campo y la vista del asset owner. |
+| Sprint 3 Retrospective Summary | Lo que funcionó: construir cada bounded context en su rama `feature/*` por capas permitió que los tres integrantes avanzaran en paralelo y que los pull requests se revisaran por contexto. Lo que se debe mejorar: varias historias se dieron por cubiertas en la Web Application cuando el backend aún no las implementaba; en este sprint cada historia se cierra primero en los Web Services y recién después en la Web Application, y cada feature termina con el build en verde y sus pruebas unitarias. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Nuestro foco está en que Reliant acompañe la recuperación completa de un componente sin intervención manual: que la telemetría del equipo llegue sola a la sesión correcta, que la plataforma avise a quien corresponde cuando algo se sale de la banda de calidad o se repite una falla, y que el cliente minero pueda ver sus componentes, sus certificados y cuánto duraron en campo. Creemos que esto convierte a Reliant en la evidencia que el proveedor entrega y en la fuente con la que la minera decide. Esto quedará confirmado cuando una sesión abierta por la telemetría termine asignada, alertada, certificada y comparada con su PCR en la plataforma desplegada. |
+| Sprint 4 Velocity | 161 |
+| Sum of Story Points | 161 (37 historias cerradas en los Web Services y la Web Application: US05, US06, US10–US12, US17, US20, US24, US29, US31–US34, US37–US43, US49, US51, US52, US55–US58, US61 y las technical stories TS05, TS06, TS10, TS15–TS18, TS20, TS21, según los Story Points de la sección 3.3) |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators.
+
+Leyenda: **L** = Leader, **C** = Collaborator, **–** = sin participación; **WS** = Web Services (`reliant-platform`), **WA** = Web Application (`reliant-webapp`), **LP** = Landing Page (`reliant-website`).
+
+| Team Member (Last Name, First Name) | GitHub Username | Integration Events, Facades & Localization (WS) | Billing & Docker (WS) | Equipment & Process Monitoring closure (WS) | Traceability & Fault Diagnosis closure (WS) | Notifications & Reporting closure (WS) | Localized errors & default rules (WA) | Billing & asset owner link (WA) | Backlog closure views (WA) | Videos & release 4.0.0 (LP) | Project Report |
+|---|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Navarro Aldoradin, Carolina Celeste | genixmvp | C | L | L | L | L | C | L | L | – | L |
+| Rivera Aguilar, Scarlet Josefina | scarletriveraaguilar-spec | L | – | C | C | – | L | C | C | L | C |
+| Fernandez Seer, Mario Alonso | MrBaru | – | – | – | – | – | – | – | – | – | C |
+
+#### 5.2.4.3. Sprint Backlog 4.
+
+El Sprint Backlog 4 descompone las historias cerradas en el sprint en las features con las que se implementaron: cada tarea corresponde a una rama `feature/*` de los repositorios (Git Flow), con su merge a `develop` y su inclusión en la release indicada. El tablero se gestiona en Trello en la lista Sprint 4 del Product Backlog: [https://trello.com/b/aDFKmtGp/reliant-product-backlog](https://trello.com/b/aDFKmtGp/reliant-product-backlog).
+
+| Sprint # | Sprint 4 | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **User Story Id** | **User Story Title** | **Work-Item / Task Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-do / In-Process / To-Review / Done)** |
+| TS01 · TS02 | Modelo de dominio sin setters | T201 | Reconstitute aggregates from persistence | Replace the public setters of every aggregate with `reconstitute` factories used only by the persistence assemblers (`feature/aggregate-reconstitution`, WS 1.1.0). | 6 | Rivera Aguilar, Scarlet Josefina | Done |
+| TS03 | Errores localizados | T202 | Localize the validation messages | Make the domain guards throw message keys resolved from `messages.properties` / `messages_es.properties` by `Accept-Language` and map them to RFC 9457 problem details (`feature/localized-validation-messages`, WS 1.1.0). | 5 | Rivera Aguilar, Scarlet Josefina | Done |
+| US28 · US01 | Reglas por defecto al registrar la organización | T203 | Publish the organization registered integration event | Translate the IAM domain event to `OrganizationRegisteredIntegrationEvent` and seed the FESA default fault rules when a supplier registers; expose `POST /fault-rules/defaults` (`feature/organization-registered-integration-event`, WS 1.1.0). | 5 | Rivera Aguilar, Scarlet Josefina | Done |
+| US16 · US19 | Vínculo sesión–orden por evento | T204 | Publish the spray session started integration event | Link spray sessions to recuperations by reacting to `SpraySessionStartedIntegrationEvent` instead of calling Traceability directly; make the facades query-only (`feature/spray-session-started-integration-event`, WS 1.1.0). | 5 | Rivera Aguilar, Scarlet Josefina | Done |
+| US13 · US39 | Cliente vinculado a su organización asset owner | T205 | Add the IAM context facade | Resolve the asset owner organization of a customer by RUC through `IamContextFacade` and link existing customers when the organization signs up (`feature/iam-context-facade`, WS 1.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| US54 | Publicación de receta | T206 | Move the recipe published reaction to an event handler | React to `RecipePublishedEvent` from an application-layer handler (`feature/recipe-published-event-handler`, WS 1.1.0). | 2 | Navarro Aldoradin, Carolina Celeste | Done |
+| TS23 | Despliegue reproducible | T207 | Add the Docker deployment | Multi-stage `Dockerfile`, `docker-compose` for a containerized database, for the production image and for the Azure image, with environment-driven profiles (`feature/local-docker-deployment`, WS 1.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| TS22 | Pruebas unitarias | T208 | Cover the domain and the facades with unit tests | JUnit 5 and Mockito tests for `Result`, problem details, recipe events, customer linking, the IAM facade and the integration event handlers (`feature/unit-tests`, WS 1.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| US05 · US06 | Selección de plan · Consulta y vigencia de suscripción | T209 | Add the Billing bounded context | Plan catalog seeded on startup, subscriptions with one active per organization, 30-day trial on sign-up, `GET /plans`, `GET/POST /subscriptions` and their tests (`feature/add-billing-bounded-context`, WS 2.0.0). | 8 | Navarro Aldoradin, Carolina Celeste | Done |
+| US33 · US58 · TS21 | Preferencias de notificación · Unidades de medida preferidas | T210 | Add user preferences | `UserPreferences` aggregate, `GET/PUT /users/me/preferences` and `IamContextFacade.fetchEmailAlertRecipients` (`feature/user-preferences`, WS 2.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| US10 · US11 · TS05 · TS06 | Importación del catálogo de tags · Confirmación de mapeo | T211 | Add the controller tag catalog | `ControllerTag` entity, import with normalized types and proposed roles, mapping confirmation with one tag per parameter (`feature/controller-tag-catalog`, WS 2.1.0). | 6 | Navarro Aldoradin, Carolina Celeste | Done |
+| US55 · TS20 · US12 | Parámetros derivados · Cambio de estado de sistema HVOF | T212 | Add derived parameters and the HVOF system status | `DerivedParameter` value object on recipes, `PUT /recipes/{id}/derived-parameters`, `PATCH /hvof-systems/{id}/status` and the new facade queries (`feature/derived-parameters-and-system-status`, WS 2.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| US52 · TS10 · US57 · US56 · US24 · US20 | Telemetría desde el controlador · Sesiones no asignadas · Receta no correspondiente · Historial por sistema | T213 | Add telemetry ingress and recipe verification | `POST /hvof-systems/{id}/readings`, UNASSIGNED sessions, `PATCH /spray-sessions/{id}/assignment`, recipe verification, automatic passes, `GET /hvof-systems/{id}/spray-sessions` and the telemetry simulator (`feature/telemetry-ingress-and-recipe-verification`, WS 2.1.0). | 8 | Navarro Aldoradin, Carolina Celeste | Done |
+| US40 · TS15 · US42 · TS16 · US43 · US17 · US39 | Retorno de campo · Cumplimiento PCR · Falla prematura · Historial de componente · Vista consolidada | T214 | Add field returns and PCR compliance | `FieldReturn` aggregate with `PcrOutcome`, `PrematureFailureDetectedEvent`, `GET /pcr-compliance`, `GET /components/{id}/history` and the consolidated component list for asset owners (`feature/field-returns-and-pcr-compliance`, WS 2.1.0). | 7 | Navarro Aldoradin, Carolina Celeste | Done |
+| US29 · US38 · US32 | Patrón recurrente · Frecuencia de fallas | T215 | Add recurring patterns and the fault frequency report | Recurrence threshold and period, `RecurringFaultPatternDetectedEvent`, `GET /fault-cases/frequency`, `GET /fault-cases/recurring-patterns` (`feature/recurring-patterns-and-fault-frequency`, WS 2.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| US31 · US32 · US34 · US51 · TS17 · US49 · TS18 | Alertas · Atención y escalamiento · Correo · Newsletter | T216 | Add the Notifications bounded context | `Alert` aggregate raised from six integration events, deduplication, `GET /alerts`, `PATCH /alerts/{id}/attention`, escalation job, Mailchimp Transactional e-mail, `POST /newsletter/subscriptions` with the Mailchimp audience (`feature/notifications-bounded-context`, WS 2.1.0). | 8 | Navarro Aldoradin, Carolina Celeste | Done |
+| US61 · US41 · US37 | Compartición de plantillas · Certificado para el cliente | T217 | Add template sharing and customer certificates | `TemplateVisibility`, `PATCH /report-templates/{id}/sharing`, `GET /generated-reports?componentId=` for asset owners (`feature/report-sharing-and-customer-certificates`, WS 2.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| TS22 | Pruebas unitarias | T218 | Cover the backlog-closure aggregates with unit tests | Tests for `UserPreferences`, `Controller` tag mapping, `DerivedParameter`, `SpraySession`, `FieldReturn`, `FaultCase`, `Alert`, `AlertCommandServiceImpl` and `ReportTemplate` visibility (`feature/unit-tests-for-backlog-closure`, WS 2.1.0). | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| — | Releases de los Web Services | T219 | Release 1.1.0, 2.0.0, 2.1.0 and hotfix 2.1.1 | Version bumps, CHANGELOG, README, ADR-0012 to ADR-0019, Docker image tags, GitHub releases and Azure deployment. | 4 | Navarro Aldoradin, Carolina Celeste | Done |
+| TS03 | Errores localizados | T220 | Add the Accept-Language interceptor | Send the UI language on every request and surface the localized problem details (`feature/accept-language-interceptor`, WA 3.0.0). | 2 | Rivera Aguilar, Scarlet Josefina | Done |
+| US28 | Gestión del catálogo de reglas | T221 | Restore the default fault rules from the UI | "Restore FESA defaults" action and empty state in the rules view (`feature/restore-default-fault-rules`, WA 3.0.0). | 2 | Rivera Aguilar, Scarlet Josefina | Done |
+| US13 · US39 | Cliente vinculado a su asset owner | T222 | Show the asset owner link of a customer | "Asset owner" column and RUC hint in the customer views (`feature/link-asset-owner-by-ruc`, WA 3.0.0). | 2 | Navarro Aldoradin, Carolina Celeste | Done |
+| US05 · US06 | Billing real | T223 | Remove the fake API | Drop `json-server`, point Billing to the platform and list the subscriptions of the signed-in organization (`feature/remove-fake-api`, WA 3.0.0). | 3 | Navarro Aldoradin, Carolina Celeste | Done |
+| US06 | Consulta y vigencia de suscripción | T224 | Show the subscription in the account menu | Subscription banner, account menu links, change-plan action and trial notice at sign-up (`feature/show-subscription-in-account-menu`, WA 3.0.0). | 3 | Navarro Aldoradin, Carolina Celeste | Done |
+| US31 · US34 · US33 · US58 | Alertas · Preferencias | T225 | Add the alerts view and the user preferences form | Notifications context with the toolbar bell, alerts view with filters and attention, preferences form for units and alert channels (`feature/alerts-and-user-preferences`, WA 3.0.0). | 6 | Navarro Aldoradin, Carolina Celeste | Done |
+| US10 · US11 · US12 | Tags del controlador · Estado del sistema | T226 | Add the controller tag mapping view and the status change | Catalog import, role review and mapping confirmation per tag; status chip with menu (`feature/controller-tag-mapping-and-system-status`, WA 3.0.0). | 5 | Navarro Aldoradin, Carolina Celeste | Done |
+| US55 | Parámetros derivados | T227 | Add the derived parameters dialog | Define the derived parameters of a draft recipe from the recipes tab (`feature/recipe-derived-parameters`, WA 3.0.0). | 2 | Navarro Aldoradin, Carolina Celeste | Done |
+| US52 · US57 · US56 · US24 | Sesiones de telemetría | T228 | Show and assign telemetry sessions | Unassigned status and banner, assignment dialog, recipe verification chips, live spraying indicator and the sessions tab per HVOF system (`feature/telemetry-sessions-and-assignment`, WA 3.0.0). | 5 | Navarro Aldoradin, Carolina Celeste | Done |
+| US40 · US42 · US43 · US17 · US39 | Retornos de campo · PCR · Vista del asset owner | T229 | Add field returns, component history and PCR compliance | Component detail with history and field return registration, PCR compliance report, consolidated list for asset owners (`feature/field-returns-and-pcr-compliance`, WA 3.0.0). | 6 | Navarro Aldoradin, Carolina Celeste | Done |
+| US29 · US38 | Patrones recurrentes · Frecuencia de fallas | T230 | Add the fault frequency report | Recurring patterns with period and threshold, frequency chart and table, recurring badge in the case list (`feature/fault-frequency-and-recurring-patterns`, WA 3.0.0). | 3 | Navarro Aldoradin, Carolina Celeste | Done |
+| US61 · US41 | Compartir plantillas · Certificados del cliente | T231 | Add template sharing and the component certificates | Share dialog (private / organization / users), read-only foreign templates, certificates section in the component detail (`feature/template-sharing-and-customer-certificates`, WA 3.0.0). | 3 | Navarro Aldoradin, Carolina Celeste | Done |
+| — | Release de la Web Application | T232 | Release 3.0.0 | CHANGELOG, `package.json`, production build, GitHub release and Azure deployment. | 2 | Navarro Aldoradin, Carolina Celeste | Done |
+| US44 · US45 | Videos About | T233 | Update the About videos and release 4.0.0 | Embed the Sprint 4 About the Product and About the Team videos in the Landing Page (`release/4.0.0`, LP 4.0.0). | 2 | Rivera Aguilar, Scarlet Josefina | Done |
+| — | Informe | T234 | Update the project report for the final delivery | Sprint 4 section, sprint goals in business language, complete sprint backlogs, core-first ordering of the architecture diagrams, domain class diagrams per aggregate and the test users annex. | 6 | Navarro Aldoradin, Carolina Celeste | Done |
+
+#### 5.2.4.4. Development Evidence for Sprint Review.
+
+Los commits del Sprint 4 se realizaron en ramas `feature/*` integradas a `develop` con merges `--no-ff` y publicadas con ramas `release/*` (y un `hotfix/*`) según Git Flow; las ramas se conservan en GitHub. Entre el 2026-11-14 y el 2026-11-29 `reliant-platform` registra 120 commits sin contar merges (61 de genixmvp y 59 de scarletriveraaguilar-spec), `reliant-webapp` 29 (17 de genixmvp y 12 de scarletriveraaguilar-spec) y `reliant-website` 3 (scarletriveraaguilar-spec).
+
+| Repositorio | Releases del Sprint 4 | Etiquetas | Ramas |
+|---|---|---|---|
+| `reliant-platform` | 1.1.0 (eventos de integración, fachadas, localización, Docker) · 2.0.0 (Billing) · 2.1.0 (cierre del backlog) · 2.1.1 (hotfix de compilación) | `1.1.0`, `2.0.0`, `2.1.0`, `2.1.1` | `main`, `develop`, `release/1.1.0`, `release/2.0.0`, `release/2.1.0`, `hotfix/2.1.1`, 18 ramas `feature/*` |
+| `reliant-webapp` | 3.0.0 (errores localizados, billing real, cierre del backlog) | `3.0.0` | `main`, `develop`, `release/3.0.0`, 12 ramas `feature/*` |
+| `reliant-website` | 4.0.0 (videos About del Sprint 4) | `4.0.0` | `main`, `develop`, `release/4.0.0` |
+
+**Web Services — `reliant-platform`** (merges de features y releases en `develop`/`main`)
+
+| Repositorio | Rama | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| reliant-platform | develop | 199653a | merge: integrate localized validation messages | Domain guards throw message keys resolved by Accept-Language | 2026-11-24 |
+| reliant-platform | develop | a4c786e | Merge branch 'feature/aggregate-reconstitution' into develop | Aggregates rebuilt from persistence through reconstitute factories | 2026-11-24 |
+| reliant-platform | develop | 38950d0 | merge: integrate organization-registered-integration-event into develop | Default fault rules seeded when a supplier organization registers | 2026-11-25 |
+| reliant-platform | develop | e323cf5 | Merge branch 'feature/spray-session-started-integration-event' into develop | Sessions linked to recuperations through the integration event | 2026-11-25 |
+| reliant-platform | develop | ab21b46 | Merge branch 'feature/iam-context-facade' into develop | Customers linked to their asset owner organization by RUC | 2026-11-25 |
+| reliant-platform | develop | a333151 | Merge branch 'feature/recipe-published-event-handler' into develop |  | 2026-11-26 |
+| reliant-platform | develop | 275aa4a | Merge branch 'feature/local-docker-deployment' into develop | Dockerfile and compose files for local, production and Azure images | 2026-11-28 |
+| reliant-platform | develop | 07d7f81 | Merge branch 'feature/unit-tests' into develop |  | 2026-11-28 |
+| reliant-platform | develop | 9454ba5 | Merge branch 'feature/add-billing-bounded-context' into develop | Plans, subscriptions and the trial started on sign-up | 2026-11-28 |
+| reliant-platform | main | cc755ca | Merge branch 'release/2.0.0' into main | Release 2.0.0 | 2026-11-28 |
+| reliant-platform | develop | 8f1604b | Merge branch 'feature/user-preferences' into develop | GET/PUT /users/me/preferences | 2026-11-29 |
+| reliant-platform | develop | 0527dd1 | Merge branch 'feature/controller-tag-catalog' into develop | Tag import, normalized types, proposed roles and mapping confirmation | 2026-11-29 |
+| reliant-platform | develop | 227a8ed | Merge branch 'feature/derived-parameters-and-system-status' into develop |  | 2026-11-29 |
+| reliant-platform | develop | 31a8040 | Merge branch 'feature/telemetry-ingress-and-recipe-verification' into develop | Telemetry per HVOF system, unassigned sessions, recipe verification, automatic passes | 2026-11-29 |
+| reliant-platform | develop | a409ff5 | Merge branch 'feature/field-returns-and-pcr-compliance' into develop | Field returns, PCR outcome, compliance report and asset owner views | 2026-11-29 |
+| reliant-platform | develop | 4989bca | Merge branch 'feature/recurring-patterns-and-fault-frequency' into develop |  | 2026-11-29 |
+| reliant-platform | develop | 22de70c | Merge branch 'feature/notifications-bounded-context' into develop | Alerts raised from integration events, escalation, Mailchimp e-mail and newsletter | 2026-11-29 |
+| reliant-platform | develop | 97bf9c6 | Merge branch 'feature/report-sharing-and-customer-certificates' into develop |  | 2026-11-29 |
+| reliant-platform | develop | a39adaa | Merge branch 'feature/unit-tests-for-backlog-closure' into develop |  | 2026-11-29 |
+| reliant-platform | main | 96b5703 | Merge branch 'release/2.1.0' into main | Release 2.1.0 | 2026-11-29 |
+| reliant-platform | main | f7402eb | Merge branch 'hotfix/2.1.1' | Compilation fix of the 2.1.0 release | 2026-11-29 |
+
+**Web Application — `reliant-webapp`**
+
+| Repositorio | Rama | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| reliant-webapp | develop | 8712b55 | Merge branch 'feature/accept-language-interceptor' into develop | UI language sent on every request; localized problem details | 2026-11-25 |
+| reliant-webapp | develop | 0bb9ac5 | Merge branch 'feature/restore-default-fault-rules' into develop |  | 2026-11-25 |
+| reliant-webapp | develop | 5a06cf4 | Merge branch 'feature/link-asset-owner-by-ruc' into develop |  | 2026-11-29 |
+| reliant-webapp | develop | 692626b | Merge branch 'feature/remove-fake-api' into develop | Billing served by the platform; json-server removed | 2026-11-29 |
+| reliant-webapp | develop | abf9a03 | Merge branch 'feature/show-subscription-in-account-menu' into develop |  | 2026-11-29 |
+| reliant-webapp | develop | 0f20d95 | Merge branch 'feature/alerts-and-user-preferences' into develop | Alerts view, toolbar bell and preferences form | 2026-11-29 |
+| reliant-webapp | develop | cb5fcea | Merge branch 'feature/controller-tag-mapping-and-system-status' into develop |  | 2026-11-29 |
+| reliant-webapp | develop | 60774ff | Merge branch 'feature/recipe-derived-parameters' into develop |  | 2026-11-29 |
+| reliant-webapp | develop | 500f8aa | Merge branch 'feature/telemetry-sessions-and-assignment' into develop | Unassigned sessions, assignment, recipe verification, sessions per system | 2026-11-29 |
+| reliant-webapp | develop | 0f6df46 | Merge branch 'feature/field-returns-and-pcr-compliance' into develop | Component history, field returns, PCR compliance, asset owner list | 2026-11-29 |
+| reliant-webapp | develop | 934c1e7 | Merge branch 'feature/fault-frequency-and-recurring-patterns' into develop |  | 2026-11-29 |
+| reliant-webapp | develop | e846374 | Merge branch 'feature/template-sharing-and-customer-certificates' into develop |  | 2026-11-29 |
+
+**Landing Page — `reliant-website`**
+
+| Repositorio | Rama | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| reliant-website | develop | 89e3e65 | feat(about): update product and team videos for Sprint 4 |  | 2026-11-29 |
+| reliant-website | develop | f924afa | chore(merge): integrate release/4.0.0 into develop |  | 2026-11-29 |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review.
+
+El flujo verificado en el Sprint Review recorre las historias cerradas en el sprint sobre la plataforma desplegada:
+
+| # | Historia | Evidencia |
+|---|---|---|
+| 1 | US10 · US11 | Importación del catálogo de tags del controlador (CSV exportado del PLC) y confirmación del mapeo de `FDR.Oxygen_Flow` → `oxygen_flow` (lpm), `HVOF.Recipe_Number` → número de receta y `HVOF.Spray_On` → rociado activo desde el detalle del sistema HVOF. |
+| 2 | US55 · US12 | Definición de `oxygen_fuel_ratio = oxygen_flow / fuel_flow` en la receta y cambio de estado del sistema a Mantenimiento/Activo; la telemetría es rechazada mientras el sistema no está activo. |
+| 3 | US52 · US57 · US56 | El simulador de telemetría (`tools/telemetry-simulator`) envía lotes sin sesión activa: la plataforma abre una sesión *Sin asignar*, la Web Application la muestra con el banner y el supervisor la asigna a una orden y receta; la verificación de receta pasa a *Verificada* o *No coincide* según el número cargado en el controlador. |
+| 4 | US31 · US32 · US34 · US29 | Las desviaciones y el caso de falla crítico generan alertas visibles en la campana y en la vista de Alertas; al tercer caso del mismo parámetro la plataforma marca el patrón recurrente; el supervisor atiende la alerta y queda registrado. |
+| 5 | US40 · US42 · US43 · US17 | Registro del retorno de campo de un componente entregado, resultado PCR calculado por la plataforma (falla prematura con las sesiones de origen) y reporte de cumplimiento PCR por proveedor, modelo y tipo de componente. |
+| 6 | US39 · US41 · US61 | Con el usuario de la minera: lista consolidada de componentes con proveedor y última entrega, historial del componente y sus certificados; con el proveedor: plantilla compartida con usuarios específicos. |
+| 7 | US33 · US58 · US51 | Preferencias de unidades y canal de correo del usuario; el correo de alerta sale por Mailchimp Transactional cuando la clave está configurada y la alerta permanece in-app cuando no. |
+
+Las capturas de este recorrido se encuentran en la carpeta `assets/img/5.chapter-v/5.2.4/` y en el video About the Product del Sprint 4 (sección 5.4).
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review.
+
+La documentación OpenAPI de los Web Services 2.1.x está publicada en [https://reliant-platform-fubjgrh4hvakahgk.westus3-01.azurewebsites.net/swagger-ui/index.html](https://reliant-platform-fubjgrh4hvakahgk.westus3-01.azurewebsites.net/swagger-ui/index.html). Endpoints añadidos en el Sprint 4:
+
+| Bounded Context | Endpoint | Historias |
+|---|---|---|
+| Billing | `GET /api/v1/plans`, `GET /api/v1/plans/{id}`, `GET/POST /api/v1/subscriptions`, `GET /api/v1/subscriptions/{id}` | US05, US06 |
+| IAM | `GET/PUT /api/v1/users/me/preferences` | US33, US58 |
+| Equipment | `POST /api/v1/hvof-systems/{id}/controllers/{controllerId}/tags/import`, `GET .../tags`, `PATCH .../tags/{tagId}/mapping`, `PATCH /api/v1/hvof-systems/{id}/status`, `PUT /api/v1/recipes/{id}/derived-parameters` | US10, US11, US12, US55 |
+| Process Monitoring | `POST /api/v1/hvof-systems/{id}/readings?timeZone=`, `PATCH /api/v1/spray-sessions/{id}/assignment`, `GET /api/v1/hvof-systems/{id}/spray-sessions?from=&to=` | US52, US57, US56, US24 |
+| Traceability | `POST/GET /api/v1/components/{id}/field-returns`, `GET /api/v1/field-returns/{id}`, `GET /api/v1/components/{id}/history`, `GET /api/v1/pcr-compliance?groupBy=`, `GET /api/v1/components` consolidado para asset owners | US40, US42, US43, US17, US39 |
+| Fault Diagnosis | `POST /api/v1/fault-rules/defaults`, `GET /api/v1/fault-cases/frequency`, `GET /api/v1/fault-cases/recurring-patterns` | US28, US29, US38 |
+| Notifications | `GET /api/v1/alerts`, `GET /api/v1/alerts/{id}`, `PATCH /api/v1/alerts/{id}/attention`, `POST /api/v1/newsletter/subscriptions` | US31–US34, US51, US49 |
+| Reporting | `PATCH /api/v1/report-templates/{id}/sharing`, `GET /api/v1/generated-reports?componentId=` | US61, US41 |
+
+Cada endpoint documenta sus respuestas RFC 9457 (`400 VALIDATION_ERROR`, `403 ACCESS_FORBIDDEN`, `404 *_NOT_FOUND`, `409 *_CONFLICT`, `422 BUSINESS_RULE_VIOLATION`, `503 SERVICE_UNAVAILABLE`) con el mensaje localizado según `Accept-Language`.
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review.
+
+| Producto | Versión | URL | Despliegue |
+|---|---|---|---|
+| Web Services | 2.1.1 | [https://reliant-platform-fubjgrh4hvakahgk.westus3-01.azurewebsites.net/swagger-ui/index.html](https://reliant-platform-fubjgrh4hvakahgk.westus3-01.azurewebsites.net/swagger-ui/index.html) | GitHub Actions desde `main` → Azure App Service (Linux, Java 21) con Azure Database for MySQL; variables `DATABASE_*`, `JWT_SECRET`, `CORS_ALLOWED_ORIGINS`, `MAILCHIMP_*`, `ALERT_ESCALATION_MINUTES`, `FAULT_RECURRENCE_*` en App settings. La imagen también se construye con el `Dockerfile` multi-stage y se verifica en local con `docker-compose.container-db.yml` y `docker-compose.prod.yml` |
+| Web Application | 3.0.0 | [https://reliant-web-application-hsa3asb7axaph6hf.chilecentral-01.azurewebsites.net](https://reliant-web-application-hsa3asb7axaph6hf.chilecentral-01.azurewebsites.net) | GitHub Actions desde `main` → Azure App Service (Node.js, PM2) sirviendo el build de producción de Angular |
+| Landing Page | 4.0.0 | [https://upc-pre-202620-1asi0729-7753-innovacorp.github.io/reliant-website/](https://upc-pre-202620-1asi0729-7753-innovacorp.github.io/reliant-website/) | GitHub Pages desde `main` |
+
+El orden de publicación fue Web Services primero (la Web Application 3.0.0 consume los endpoints de la 2.1.x) y luego Web Application y Landing Page.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint.
+
+| Repositorio | Commits del sprint (sin merges) | genixmvp | scarletriveraaguilar-spec | MrBaru |
+|---|---|---|---|---|
+| `reliant-platform` | 120 | 61 | 59 | 0 |
+| `reliant-webapp` | 29 | 17 | 12 | 0 |
+| `reliant-website` | 3 | 0 | 3 | 0 |
+| `reliant-report` | — | Sprint 4, sprint goals, sprint backlogs, diagramas y anexos | Videos y evidencias de validación | Product Backlog y Trello |
+
+El trabajo de los Web Services se repartió por bounded context en ramas `feature/*`: Rivera Aguilar llevó los eventos de integración, la reconstitución de agregados y la localización de errores (release 1.1.0), y Navarro Aldoradin Billing, Docker, las fachadas y el cierre del backlog (releases 2.0.0 y 2.1.x). En la Web Application cada feature del backend tuvo su contraparte en una rama propia, y la release 3.0.0 se publicó recién con los Web Services 2.1.x desplegados. Los gráficos de contribuidores de GitHub (Insights → Contributors) de cada repositorio reflejan esta distribución para el rango 2026-11-14 → 2026-11-29.
 
 ## 5.3. Validation Interviews.
 
