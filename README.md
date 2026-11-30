@@ -3407,18 +3407,21 @@ El desarrollo del Landing Page del Sprint 1 estuvo a cargo de integrantes que lu
 
 #### 5.2.1.3. Sprint Backlog 1.
 
-El Sprint Backlog 1 corresponde a la lista "Sprint 1" del Product Backlog en Trello ([https://trello.com/b/aDFKmtGp/reliant-product-backlog](https://trello.com/b/aDFKmtGp/reliant-product-backlog)). Las tareas se derivan del contenido del release `v0.1.0` registrado en el `CHANGELOG.md` del repositorio.
+El Sprint Backlog 1 corresponde a la lista "Sprint 1" del Product Backlog en Trello ([https://trello.com/b/aDFKmtGp/reliant-product-backlog](https://trello.com/b/aDFKmtGp/reliant-product-backlog)). Las tareas se derivan del contenido del release `v0.1.0` registrado en el `CHANGELOG.md` del repositorio; el Landing Page de este sprint fue desarrollado por integrantes que luego se retiraron del equipo (ver 5.2.1.2), por lo que las tareas de desarrollo figuran asignadas a ellos y las de internacionalización y newsletter se trasladaron a sprints posteriores.
 
-| User Story Id | User Story Title | Task | Status |
-|---|---|---|---|
-| US44 | Conocer la propuesta de valor | Maquetar el hero, la propuesta de valor y la sección "How it works" | Done |
-| US45 | Información para Recuperation Supplier | Maquetar la tarjeta del segmento Recuperation Supplier | Done |
-| US46 | Información para Asset Owner | Maquetar la tarjeta del segmento Asset Owner | Done |
-| US47 | Registro desde call-to-action segmentado | Implementar la navegación móvil y los call-to-action con el segmento como parámetro | Done |
-| US50 | Acceso a Términos y Condiciones | Publicar las páginas de Términos y Condiciones y de Política de Privacidad | Done |
-| US44 · US45 · US46 | Estilos responsive | Aplicar estilos mobile-first con variables CSS | Done |
-| US48 | Cambio de idioma | Internacionalizar el Landing Page en inglés y español | Trasladada al Sprint 2 (Done) |
-| US49 · TS18 | Suscripción al newsletter | Formulario de newsletter conectado a Mailchimp | To-do: requiere los Web Services |
+| Sprint # | Sprint 1 | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **User Story Id** | **User Story Title** | **Work-Item / Task Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-do / In-Process / To-Review / Done)** |
+| US44 | Conocer la propuesta de valor | T001 | Set up the Landing Page project | Create the `reliant-website` repository with the static HTML5/CSS3/JavaScript structure, the asset folders and the GitHub Pages publication. | 2 | Integrantes retirados del equipo | Done |
+| US44 | Conocer la propuesta de valor | T002 | Build the hero and value proposition | Lay out the hero, the value proposition and the "How it works" section with the brand colors and typography. | 4 | Integrantes retirados del equipo | Done |
+| US45 | Información para Recuperation Supplier | T003 | Build the Recuperation Supplier segment card | Lay out the segment card with the benefits for HVOF recuperation suppliers. | 2 | Integrantes retirados del equipo | Done |
+| US46 | Información para Asset Owner | T004 | Build the Asset Owner segment card | Lay out the segment card with the benefits for mining asset owners. | 2 | Integrantes retirados del equipo | Done |
+| US47 | Registro desde call-to-action segmentado | T005 | Add the segmented call-to-action and mobile navigation | Implement the navigation bar, the mobile menu and the call-to-action buttons that pass the segment as a parameter to the registration view. | 3 | Integrantes retirados del equipo | Done |
+| US50 | Acceso a Términos y Condiciones | T006 | Publish the Terms and Conditions and Privacy Policy pages | Write and publish both legal pages and link them from the footer. | 2 | Integrantes retirados del equipo | Done |
+| US44 · US45 · US46 | Propuesta de valor e información por segmento | T007 | Apply responsive styles | Apply the mobile-first styles with CSS variables, breakpoints and the shared spacing scale. | 3 | Integrantes retirados del equipo | Done |
+| US48 | Cambio de idioma | T008 | Internationalize the Landing Page | Externalize the texts to English and Spanish dictionaries and add the language switcher. | 3 | Fernandez Seer, Mario Alonso | To-do (trasladada al Sprint 2, donde se completó) |
+| US49 · TS18 | Suscripción al newsletter | T009 | Connect the newsletter form | Post the newsletter form to the platform so that the e-mail is added to the Mailchimp audience. | 2 | Navarro Aldoradin, Carolina Celeste | To-do (requiere los Web Services; completada en el Sprint 4) |
+| — | Release y despliegue | T010 | Release v0.1.0 | Tag the release, write the CHANGELOG entry and verify the GitHub Pages publication. | 1 | Integrantes retirados del equipo | Done |
 
 #### 5.2.1.4. Development Evidence for Sprint Review.
 
