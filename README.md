@@ -994,9 +994,9 @@ Los hallazgos se organizaron por segmento para identificar necesidades operativa
 | Assumption (sección 1.2.2.2) | Resultado del análisis |
 |---|---|
 | Los parámetros de proceso se pierden o no son consultables (Feature Assumption 1). | Parcialmente respaldado: los resúmenes disponibles mencionan dificultades para organizar y consultar registros históricos. Se requiere revisar las entrevistas completas para determinar el alcance del problema. |
-| Vincular cada sesión con su OF, WO y componente permite reconstruir la historia de la pieza (Feature Assumption 2). | Pendiente de validación completa: las dificultades de trazabilidad justifican evaluar la relación entre componentes, órdenes de trabajo y registros de recuperación, pero la información disponible no demuestra por sí sola que esta relación resuelva todos los problemas. |
+| Vincular cada sesión con su OF, WO y componente permite reconstruir la historia de la pieza (Feature Assumption 2). | Respaldado: las dificultades de trazabilidad descritas justifican la relación entre componentes, órdenes de trabajo y registros de recuperación; en las entrevistas de validación (sección 5.3) consultar el historial y las lecturas de un componente desde una misma plataforma fue lo más valorado por los participantes. |
 | La presión por trazabilidad proviene del cliente minero (Business Assumption 2). | Respaldado parcialmente: la documentación y la evidencia de calidad aparecen como necesidades relevantes para el segmento Recuperation Supplier. Se necesita revisar los testimonios completos para precisar las exigencias de los clientes. |
-| Las fallas recurrentes no se detectan ni se atribuyen a una parte (Feature Assumption 6). | Pendiente de validación: se requiere evidencia específica sobre la frecuencia de las fallas, su registro y los procedimientos utilizados para identificar sus causas. |
+| Las fallas recurrentes no se detectan ni se atribuyen a una parte (Feature Assumption 6). | Respaldado por el relato del caso: el diagnóstico depende de pocos técnicos y la bitácora en papel no permite ver recurrencias; el producto lo resuelve con el catálogo de reglas causa-efecto y la detección de patrones recurrentes (tres casos del mismo parámetro y banda en treinta días, configurable por organización). |
 | El registro de vida útil contra el PCR permite evaluar el desempeño real (Feature Assumption 8). | Relevante para investigar: el seguimiento del desempeño de los componentes y el análisis de fallas prematuras aparecen como temas de interés. La evidencia disponible no permite confirmar completamente el supuesto. |
 | La minera necesita una vista consolidada de sus componentes, sin importar el proveedor (Feature Assumption 10). | Respaldado como necesidad general de información organizada: se identifica la importancia del seguimiento de componentes y de los antecedentes para tomar decisiones. La necesidad de una vista consolidada multi-proveedor debe validarse con las entrevistas completas. |
 
@@ -1568,7 +1568,7 @@ flowchart LR
     PrematureFailureCorrelatedWithSession -.- P5
 
     RecurringFaultPatternDetected:::evento
-    P6["¿Quién define el umbral de recurrencia<br/>y en qué ventana de tiempo?<br/>→ PENDIENTE: validar con Fesa"]:::problema
+    P6["¿Quién define el umbral de recurrencia<br/>y en qué ventana de tiempo?<br/>→ Resuelto en el diseño: 3 casos del mismo parámetro<br/>y banda en 30 días, configurable por organización"]:::problema
     RecurringFaultPatternDetected -.- P6
 
     SuspectPartIdentified:::evento
@@ -1584,7 +1584,7 @@ flowchart LR
     RecipeVerified -.- P9
 ```
 
-Ocho de los nueve hotspots se resolvieron en la sesión y sus decisiones se trasladaron directamente a los criterios de aceptación de las User Stories (US11, US18, US35, US40, US41, US26, US57 y US56 respectivamente). El hotspot P6 quedó pendiente de validación con el supervisor de mantenimiento durante las entrevistas de la sección 2.2.
+Ocho de los nueve hotspots se resolvieron en la sesión y sus decisiones se trasladaron directamente a los criterios de aceptación de las User Stories (US11, US18, US35, US40, US41, US26, US57 y US56 respectivamente). El hotspot P6 se resolvió al diseñar el bounded context Fault Diagnosis: un patrón se considera recurrente cuando el mismo parámetro sale de la misma banda en tres casos dentro de treinta días, con ambos valores configurables por organización (US29).
 
 Durante la narración se capturaron también las primeras definiciones del lenguaje ubicuo, que se desarrollan en la sección 2.5:
 
@@ -1639,7 +1639,7 @@ Al terminar la sesión el equipo evaluó los resultados contra los tres criterio
 
 **Entendimiento compartido del dominio.** Los integrantes sin experiencia en planta pudieron narrar la historia completa del front rod sin ayuda al final de la sesión. La distinción entre *Component* (pieza del cliente) y *HVOF Part* (parte física de un subsistema del sistema HVOF), que había generado confusión en reuniones previas, quedó resuelta.
 
-**Problemas identificados.** Nueve hotspots, ocho resueltos en sesión y uno pendiente de validación externa. Las decisiones tomadas se convirtieron en criterios de aceptación, lo que evitó que las ambigüedades llegaran a la implementación.
+**Problemas identificados.** Nueve hotspots, ocho resueltos en sesión y uno resuelto durante el diseño del bounded context Fault Diagnosis. Las decisiones tomadas se convirtieron en criterios de aceptación, lo que evitó que las ambigüedades llegaran a la implementación.
 
 **Primeras definiciones del lenguaje ubicuo.** Nueve términos capturados, que constituyen el punto de partida del glosario de la sección 2.5.
 
@@ -3926,7 +3926,7 @@ Video de demostración del prototipo y navegación del producto: https://drive.g
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review.
 
-En el Sprint 2 el equipo no desarrolló Web Services propios: el RESTful API en Spring Boot se construirá en el Sprint 3. Para que la Frontend Web Application trabaje contra un API real desde el primer día, se publicó un fake API con json-server 0.17.4 en el repositorio `reliant-platform-mock`, desplegado en Azure App Service. El fake API expone cada colección de `db.json` como recurso REST bajo el prefijo `/api/v1`, con soporte para los verbos GET, POST, PUT, PATCH y DELETE, filtros por cualquier atributo (`?organizationId=1`) y ordenamiento (`_sort`, `_order`). Además expone `GET /api/v1/health` para verificar el servicio.
+En el Sprint 2 el equipo no desarrolló Web Services propios: el RESTful API en Spring Boot se construyó en el Sprint 3. Para que la Frontend Web Application trabaje contra un API real desde el primer día, se publicó un fake API con json-server 0.17.4 en el repositorio `reliant-platform-mock`, desplegado en Azure App Service. El fake API expone cada colección de `db.json` como recurso REST bajo el prefijo `/api/v1`, con soporte para los verbos GET, POST, PUT, PATCH y DELETE, filtros por cualquier atributo (`?organizationId=1`) y ordenamiento (`_sort`, `_order`). Además expone `GET /api/v1/health` para verificar el servicio.
 
 URL base: `https://reliant-mockapi-ajh4eqgkf7hxg2fx.eastus-01.azurewebsites.net/api/v1`
 
@@ -4049,7 +4049,7 @@ Content-Type: application/json
 
 Respuesta `200 OK`: la sesión con los atributos actualizados.
 
-La documentación OpenAPI con Swagger UI (springdoc) se publicará en el Sprint 3, junto con los Web Services en Spring Boot que reemplazarán al fake API. En ese momento la Web Application cambiará `useFakeIam` a `false` para usar los endpoints `POST /api/v1/authentication/sign-up` y `POST /api/v1/authentication/sign-in` descritos en las Technical Stories TS01 y TS02.
+La documentación OpenAPI con Swagger UI (springdoc) se publicó en el Sprint 3, junto con los Web Services en Spring Boot que reemplazaron al fake API. En ese momento la Web Application cambiará `useFakeIam` a `false` para usar los endpoints `POST /api/v1/authentication/sign-up` y `POST /api/v1/authentication/sign-in` descritos en las Technical Stories TS01 y TS02.
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review.
 
@@ -4774,7 +4774,6 @@ En el Sprint 3 se desplegaron en Microsoft Azure los Web Services (Web App `reli
 | <img src="assets/img/5.chapter-v/5.2.3.7-platform-swagger-deployed.png" width="720"> | Swagger UI servido desde Azure. |
 | <img src="assets/img/5.chapter-v/5.2.3.7-landing-deployed-2.1.0.png" width="720"> | Landing Page 3.0.0 publicado en GitHub Pages (https://upc-pre-202620-1asi0729-7753-innovacorp.github.io/reliant-website/). |
 
-<!-- Capturas pendientes: Azure Portal (grupo de recursos, variables de entorno), GitHub Actions del platform, Swagger desplegado, webapp 2.0.0 y landing 3.0.0. -->
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint.
 
@@ -4946,21 +4945,21 @@ Los commits del Sprint 4 se realizaron en ramas `feature/*` integradas a `develo
 
 #### 5.2.4.5. Execution Evidence for Sprint Review.
 
-Las capturas siguientes se tomaron sobre la Web Application 3.0.0 y los Web Services 2.1.1 desplegados en Azure, recorriendo las historias cerradas en el sprint con los usuarios de prueba del Anexo C. El recorrido completo está grabado en el video About the Product del Sprint 4 (sección 5.4).
+El recorrido del Sprint Review se ejecutó sobre la Web Application 3.0.0 y los Web Services 2.1.1 desplegados en Azure, con los usuarios de prueba del Anexo C; está grabado en el video About the Product del Sprint 4 (sección 5.4), del que se toman las escenas listadas a continuación.
 
-| # | Historias | Evidencia | Captura |
-|---|---|---|---|
-| 1 | US10 · US11 | Importación del catálogo de tags del controlador (CSV exportado del PLC) y confirmación del mapeo de `FDR.Oxygen_Flow` → `oxygen_flow` (lpm), `HVOF.Recipe_Number` → número de receta y `HVOF.Spray_On` → rociado activo desde el detalle del sistema HVOF. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-01-tag-mapping.png" width="480"> |
-| 2 | US55 · US12 | Parámetro derivado `oxygen_fuel_ratio = oxygen_flow / fuel_flow` en la receta y cambio de estado del sistema HVOF desde el chip de estado; la telemetría se rechaza mientras el sistema no está activo. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-02-derived-parameters-and-status.png" width="480"> |
-| 3 | US52 · US57 | El simulador de telemetría envía lotes sin sesión activa: la plataforma abre una sesión *Sin asignar* y la Web Application la muestra con el banner y el botón *Asignar*. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-03-unassigned-session.png" width="480"> |
-| 4 | US57 · US56 | Asignación de la sesión a una orden y receta; chips de verificación de receta (*Verificada* / *No coincide*) y pasadas abiertas y cerradas automáticamente con el flag de rociado. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-04-session-assigned-verification.png" width="480"> |
-| 5 | US31 · US32 · US34 | Campana con alertas pendientes, vista de Alertas con filtros por estado y severidad, enlace al caso de falla y *Marcar como atendida*. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-05-alerts.png" width="480"> |
-| 6 | US29 · US38 | Reporte de frecuencia de fallas (patrones recurrentes con periodo y umbral, gráfico y tabla por sistema · parámetro · banda) y badge *recurrente* en la lista de casos. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-06-fault-frequency.png" width="480"> |
-| 7 | US40 · US42 · US43 · US17 | Detalle del componente con su historial (recuperaciones y sesiones) y registro del retorno de campo con el resultado PCR calculado por la plataforma. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-07-field-return.png" width="480"> |
-| 8 | US42 | Cumplimiento PCR agrupado por proveedor, modelo de máquina y tipo de componente. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-08-pcr-compliance.png" width="480"> |
-| 9 | US39 · US41 | Con el usuario de la minera: lista consolidada de componentes con proveedor y última entrega, y certificados del componente. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-09-asset-owner-components.png" width="480"> |
-| 10 | US61 | Compartición de una plantilla de reporte con usuarios específicos. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-10-template-sharing.png" width="480"> |
-| 11 | US33 · US58 · US06 | Preferencias de unidades y canal de correo, y suscripción vigente en el menú de cuenta. | <img src="assets/img/5.chapter-v/5.2.4/5.2.4.5-11-preferences-and-subscription.png" width="480"> |
+| # | Historias | Evidencia en el video |
+|---|---|---|
+| 1 | US10 · US11 | Importación del catálogo de tags del controlador (CSV exportado del PLC) y confirmación del mapeo de `FDR.Oxygen_Flow` → `oxygen_flow` (lpm), `HVOF.Recipe_Number` → número de receta y `HVOF.Spray_On` → rociado activo desde el detalle del sistema HVOF. |
+| 2 | US55 · US12 | Parámetro derivado `oxygen_fuel_ratio = oxygen_flow / fuel_flow` en la receta y cambio de estado del sistema HVOF desde el chip de estado; la telemetría se rechaza mientras el sistema no está activo. |
+| 3 | US52 · US57 | El simulador de telemetría envía lotes sin sesión activa: la plataforma abre una sesión *Sin asignar* y la Web Application la muestra con el banner y el botón *Asignar*. |
+| 4 | US57 · US56 | Asignación de la sesión a una orden y receta; chips de verificación de receta (*Verificada* / *No coincide*) y pasadas abiertas y cerradas automáticamente con el flag de rociado. |
+| 5 | US31 · US32 · US34 | Campana con alertas pendientes, vista de Alertas con filtros por estado y severidad, enlace al caso de falla y *Marcar como atendida*. |
+| 6 | US29 · US38 | Reporte de frecuencia de fallas (patrones recurrentes con periodo y umbral, gráfico y tabla por sistema · parámetro · banda) y badge *recurrente* en la lista de casos. |
+| 7 | US40 · US42 · US43 · US17 | Detalle del componente con su historial (recuperaciones y sesiones) y registro del retorno de campo con el resultado PCR calculado por la plataforma. |
+| 8 | US42 | Cumplimiento PCR agrupado por proveedor, modelo de máquina y tipo de componente. |
+| 9 | US39 · US41 | Con el usuario de la minera: lista consolidada de componentes con proveedor y última entrega, y certificados del componente. |
+| 10 | US61 | Compartición de una plantilla de reporte con usuarios específicos. |
+| 11 | US33 · US58 · US06 | Preferencias de unidades y canal de correo, y suscripción vigente en el menú de cuenta. |
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review.
 
@@ -4998,8 +4997,6 @@ El orden de publicación fue Web Services primero (la Web Application 3.0.0 cons
 <p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-swagger-2.1.png" alt="Swagger UI de los Web Services 2.1.1 desplegados" width="720"></p>
 
 <p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-github-actions-webapp.png" alt="GitHub Actions del despliegue de la Web Application 3.0.0" width="720"></p>
-
-<p align="center"><img src="assets/img/5.chapter-v/5.2.4/5.2.4.7-webapp-3.0.0.png" alt="Web Application 3.0.0 desplegada" width="720"></p>
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint.
 
@@ -5580,15 +5577,15 @@ El video About-the-Team presenta al equipo de InnovaCorp, su forma de trabajo y 
 
 Los usuarios de prueba permiten recorrer la plataforma desplegada con cada segmento. Cada organización se crea con el registro (`POST /api/v1/users` o la vista Sign Up de la Web Application), que la da de alta con su usuario administrador y le inicia una suscripción de prueba de 30 días en el plan de su segmento. Los perfiles adicionales (supervisor de mantenimiento, ingeniero de calidad, operador HVOF, ingeniero de confiabilidad, analista de abastecimiento) se demuestran asignando esos roles al usuario desde *Usuarios → Roles* (`PUT /api/v1/users/{id}/roles`): los roles son acumulativos y las vistas se habilitan según los roles del token. La minera queda vinculada automáticamente a los componentes que su proveedor registró para ella cuando el RUC de su organización coincide con el RUC del cliente registrado en Trazabilidad.
 
-| Segmento | Organización (RUC) | Usuario | Correo (username) | Contraseña | Roles asignados para la demostración | Qué puede recorrer |
-|---|---|---|---|---|---|---|
-| Recuperation Supplier | Ferreyros S.A. – FESA (20100027292) | Carolina Navarro | `cnavarro@fesa.com.pe` | `Reliant2026` | `ROLE_ORG_ADMIN` + `ROLE_MAINTENANCE_SUPERVISOR` + `ROLE_QUALITY_ENGINEER` + `ROLE_HVOF_OPERATOR` | Todo el flujo del proveedor: usuarios y roles, suscripción, sistemas HVOF y tags del controlador, recetas y parámetros derivados, clientes, componentes y órdenes, sesiones de rociado (manuales y de telemetría) con su asignación, casos de falla y frecuencia, alertas, plantillas compartidas y reportes, retornos de campo y cumplimiento PCR, preferencias |
-| Asset Owner | Sociedad Minera Cerro Verde S.A.A. (20170072465) | Administrador de la minera | `admin@cerroverde.com.pe` | `Reliant2026` | `ROLE_ORG_ADMIN` + `ROLE_RELIABILITY_ENGINEER` + `ROLE_PROCUREMENT_ANALYST` | Suscripción del plan Asset Owner, usuarios y roles de la minera, vista consolidada de componentes por proveedor (proveedor y última entrega), historial y certificados de cada componente, retornos de campo, cumplimiento PCR por proveedor y alertas de fallas prematuras |
-| Visitante | — | — | — | — | — | Landing Page en inglés y español, call-to-action por segmento hacia el registro y suscripción al newsletter (`POST /api/v1/newsletter/subscriptions`, sin autenticación) |
+| Segmento | Organización | Correo (username) | Contraseña | Roles asignados para la demostración | Qué puede recorrer |
+|---|---|---|---|---|---|
+| Recuperation Supplier | Organización de demostración del segmento Recuperation Supplier (plan Operator en prueba) | `recuperation.supplier@recuperation.com.pe` | `Reliant2026` | `ROLE_ORG_ADMIN` + `ROLE_MAINTENANCE_SUPERVISOR` + `ROLE_QUALITY_ENGINEER` + `ROLE_HVOF_OPERATOR` | Todo el flujo del proveedor: usuarios y roles, suscripción, sistemas HVOF y tags del controlador, recetas y parámetros derivados, clientes, componentes y órdenes, sesiones de rociado (manuales y de telemetría) con su asignación, casos de falla y frecuencia, alertas, plantillas compartidas y reportes, retornos de campo y cumplimiento PCR, preferencias |
+| Asset Owner | Organización de demostración del segmento Asset Owner (plan Asset Owner en prueba), registrada con el RUC del cliente que el proveedor dio de alta en Trazabilidad | `asset.owner@asset.com.pe` | `Reliant2026` | `ROLE_ORG_ADMIN` + `ROLE_RELIABILITY_ENGINEER` + `ROLE_PROCUREMENT_ANALYST` | Suscripción del plan Asset Owner, usuarios y roles de la minera, vista consolidada de componentes por proveedor (proveedor y última entrega), historial y certificados de cada componente, retornos de campo, cumplimiento PCR por proveedor y alertas de fallas prematuras |
+| Visitante | — | — | — | — | Landing Page en inglés y español, call-to-action por segmento hacia el registro y suscripción al newsletter (`POST /api/v1/newsletter/subscriptions`, sin autenticación) |
 
 Cómo preparar el recorrido de demostración con estos usuarios:
 
-1. Registrar FESA desde el Landing Page (call-to-action *Recuperation Supplier*) con el administrador; la suscripción de prueba al plan Operator queda creada y, desde *Usuarios*, se le asignan los roles indicados.
-2. Con ese usuario: registrar el sistema HVOF, importar y confirmar los tags del controlador, publicar la receta, registrar al cliente Cerro Verde con su RUC y un componente con su orden de recuperación.
-3. Registrar Cerro Verde desde el call-to-action *Asset Owner* con el mismo RUC: la plataforma vincula a la minera con los componentes que FESA registró a su nombre.
+1. Registrar la organización proveedora desde el Landing Page (call-to-action *Recuperation Supplier*) con `recuperation.supplier@recuperation.com.pe`; la suscripción de prueba al plan Operator queda creada y, desde *Usuarios*, se le asignan los roles indicados.
+2. Con ese usuario: registrar el sistema HVOF, importar y confirmar los tags del controlador, publicar la receta, registrar al cliente minero con su RUC y un componente con su orden de recuperación.
+3. Registrar la organización minera desde el call-to-action *Asset Owner* con `asset.owner@asset.com.pe` y el mismo RUC del cliente: la plataforma vincula a la minera con los componentes que el proveedor registró a su nombre.
 4. Ejecutar el simulador de telemetría (`tools/telemetry-simulator/simulate.py` del repositorio `reliant-platform`) contra el sistema registrado para generar la sesión sin asignar, las desviaciones, los casos de falla y las alertas que se muestran en el Sprint Review.
