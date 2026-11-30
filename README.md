@@ -261,6 +261,7 @@ Para la entrega AV2, el informe se trabajó en la rama `feature/av2-report` crea
 - [Anexos](#anexos)
   - [Anexo A: Links importantes](#anexo-a-links-importantes)
   - [Anexo B: Videos de Exposiciones](#anexo-b-videos-de-exposiciones)
+  - [Anexo C: Usuarios de prueba por segmento](#anexo-c-usuarios-de-prueba-por-segmento)
 
 # Student Outcome
 
@@ -5559,3 +5560,20 @@ El video About-the-Team presenta al equipo de InnovaCorp, su forma de trabajo y 
 | TB1 | Navegación del producto, Sprint 2 (`upc-pre-202620-1asi0729-7753-innovacorp-productnavigation-sprint-2`) | https://drive.google.com/file/d/1zf1c5jWL4qMQMxFodapUbAed3S3XQiYO/view?usp=sharing |
 | AV2 | Exposición de AV2 – Sprint Review (Sprint 3) (`upc-pre-202620-1asi0729-7753-innovacorp-expo-av2`) | Enlace privado de Microsoft Stream entregado en el aula virtual junto con el archivo de video |
 | AV2 | Video de demostración del prototipo interactivo en Figma (Landing Page y Web Application) | https://drive.google.com/file/d/1zf1c5jWL4qMQMxFodapUbAed3S3XQiYO/view?usp=sharing |
+
+## Anexo C: Usuarios de prueba por segmento
+
+Los usuarios de prueba permiten recorrer la plataforma desplegada con cada segmento. Cada organización se crea con el registro (`POST /api/v1/users` o la vista Sign Up de la Web Application), que la da de alta con su usuario administrador y le inicia una suscripción de prueba de 30 días en el plan de su segmento. Los perfiles adicionales (supervisor de mantenimiento, ingeniero de calidad, operador HVOF, ingeniero de confiabilidad, analista de abastecimiento) se demuestran asignando esos roles al usuario desde *Usuarios → Roles* (`PUT /api/v1/users/{id}/roles`): los roles son acumulativos y las vistas se habilitan según los roles del token. La minera queda vinculada automáticamente a los componentes que su proveedor registró para ella cuando el RUC de su organización coincide con el RUC del cliente registrado en Trazabilidad.
+
+| Segmento | Organización (RUC) | Usuario | Correo (username) | Contraseña | Roles asignados para la demostración | Qué puede recorrer |
+|---|---|---|---|---|---|---|
+| Recuperation Supplier | Ferreyros S.A. – FESA (20100027292) | Carolina Navarro | `cnavarro@fesa.com.pe` | `Reliant2026` | `ROLE_ORG_ADMIN` + `ROLE_MAINTENANCE_SUPERVISOR` + `ROLE_QUALITY_ENGINEER` + `ROLE_HVOF_OPERATOR` | Todo el flujo del proveedor: usuarios y roles, suscripción, sistemas HVOF y tags del controlador, recetas y parámetros derivados, clientes, componentes y órdenes, sesiones de rociado (manuales y de telemetría) con su asignación, casos de falla y frecuencia, alertas, plantillas compartidas y reportes, retornos de campo y cumplimiento PCR, preferencias |
+| Asset Owner | Sociedad Minera Cerro Verde S.A.A. (20170072465) | Administrador de la minera | `admin@cerroverde.com.pe` | `Reliant2026` | `ROLE_ORG_ADMIN` + `ROLE_RELIABILITY_ENGINEER` + `ROLE_PROCUREMENT_ANALYST` | Suscripción del plan Asset Owner, usuarios y roles de la minera, vista consolidada de componentes por proveedor (proveedor y última entrega), historial y certificados de cada componente, retornos de campo, cumplimiento PCR por proveedor y alertas de fallas prematuras |
+| Visitante | — | — | — | — | — | Landing Page en inglés y español, call-to-action por segmento hacia el registro y suscripción al newsletter (`POST /api/v1/newsletter/subscriptions`, sin autenticación) |
+
+Cómo preparar el recorrido de demostración con estos usuarios:
+
+1. Registrar FESA desde el Landing Page (call-to-action *Recuperation Supplier*) con el administrador; la suscripción de prueba al plan Operator queda creada y, desde *Usuarios*, se le asignan los roles indicados.
+2. Con ese usuario: registrar el sistema HVOF, importar y confirmar los tags del controlador, publicar la receta, registrar al cliente Cerro Verde con su RUC y un componente con su orden de recuperación.
+3. Registrar Cerro Verde desde el call-to-action *Asset Owner* con el mismo RUC: la plataforma vincula a la minera con los componentes que FESA registró a su nombre.
+4. Ejecutar el simulador de telemetría (`tools/telemetry-simulator/simulate.py` del repositorio `reliant-platform`) contra el sistema registrado para generar la sesión sin asignar, las desviaciones, los casos de falla y las alertas que se muestran en el Sprint Review.
