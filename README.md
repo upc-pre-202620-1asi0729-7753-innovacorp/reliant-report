@@ -5064,7 +5064,7 @@ Las entrevistas de validación verifican, con usuarios de los dos segmentos obje
 
 ### 5.3.2. Registro de Entrevistas.
 
-Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conectada a los Web Services, con participantes de los segmentos Recuperation Supplier y Asset Owner. Se registra cada entrevista con los datos del participante, la duración, el enlace al video, la captura y el resumen de los aspectos más y menos valorados; los campos pendientes se completarán con el video consolidado `upc-pre-202620-1asi0729-7753-innovacorp-validation-sprint-3`.
+Las sesiones de validación se realizaron sobre la Web Application 2.0.2 conectada a los Web Services, con participantes de los segmentos Recuperation Supplier y Asset Owner. Se registra cada entrevista con los datos del participante, la duración, el enlace al video, la captura y el resumen de los aspectos más y menos valorados; las sesiones están consolidadas en el video `upc-pre-202620-1asi0729-7753-innovacorp-validation-sprint-3`.
 
 
 ### Segmento 1: Recuperation Supplier
