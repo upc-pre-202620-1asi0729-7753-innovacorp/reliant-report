@@ -1021,7 +1021,7 @@ Las fichas se elaboraron en UXPressia con la información recolectada en el Bloq
 
 #### Ficha de User Persona 1 — Segmento Recuperation Supplier: Rosa Miranda Alegria, Ingeniera de Calidad e Investigación
 
-![Rosa Miranda Alegria](assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Rosa_Miranda_Alegria.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Rosa_Miranda_Alegria.png" alt="Rosa Miranda Alegria"></p>
 
 | Campo | Contenido de la ficha |
 |---|---|
@@ -1038,7 +1038,7 @@ Las fichas se elaboraron en UXPressia con la información recolectada en el Bloq
 
 #### Ficha de User Persona 2 — Segmento Recuperation Supplier: Jorge Salinas Paredes, Supervisor de Mantenimiento de máquina
 
-![Jorge Salinas Paredes](assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Jorge_Salinas_Paredes.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Jorge_Salinas_Paredes.png" alt="Jorge Salinas Paredes"></p>
 
 | Campo | Contenido de la ficha |
 |---|---|
@@ -1055,7 +1055,7 @@ Las fichas se elaboraron en UXPressia con la información recolectada en el Bloq
 
 #### Ficha de User Persona 3 — Segmento Asset Owner: Lucía Torres Quispe, Ingeniera de Confiabilidad
 
-![Lucía Torres Quispe](./assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Lucia_Torres_Quispe.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/User_Persona-Lucia_Torres_Quispe.png" alt="Lucía Torres Quispe"></p>
 
 | Campo | Contenido de la ficha |
 |---|---|
@@ -1103,7 +1103,7 @@ Los Journey Maps describen la experiencia actual (as-is) de cada persona en la t
 
 #### Journey Map 1 — Rosa Miranda: sustentar ante el cliente minero que un lote fue recubierto dentro de tolerancias
 
-![Journey Map Rosa Miranda](./assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Rosa_Miranda_Alegria.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Rosa_Miranda_Alegria.png" alt="Journey Map Rosa Miranda"></p>
 
 | Fase | Acciones | Pensamientos | Emociones | Puntos de dolor |
 |---|---|---|---|---|
@@ -1114,7 +1114,7 @@ Los Journey Maps describen la experiencia actual (as-is) de cada persona en la t
 
 #### Journey Map 2 — Jorge Salinas: diagnosticar una parada no programada del sistema HVOF
 
-![Journey Map Jorge Salinas](./assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Jorge_Salinas_Paredes.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Jorge_Salinas_Paredes.png" alt="Journey Map Jorge Salinas"></p>
 
 | Fase | Acciones | Pensamientos | Emociones | Puntos de dolor |
 |---|---|---|---|---|
@@ -1125,7 +1125,7 @@ Los Journey Maps describen la experiencia actual (as-is) de cada persona en la t
 
 #### Journey Map 3 — Lucía Torres: evaluar un componente recuperado que falló antes de su PCR
 
-![Journey Map Lucía Torres](./assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Lucia_Torres_Quispe.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Journey_Map-Lucia_Torres_Quispe.png" alt="Journey Map Lucía Torres"></p>
 
 | Fase | Acciones | Pensamientos | Emociones | Puntos de dolor |
 |---|---|---|---|---|
@@ -1140,7 +1140,7 @@ Los Empathy Maps sintetizan lo que cada persona dice, piensa, hace y siente en r
 
 #### Empathy Map — Rosa Miranda (Recuperation Supplier)
 
-![Empathy Map Rosa Miranda](assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Rosa_Miranda_Alegria.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Rosa_Miranda_Alegria.png" alt="Empathy Map Rosa Miranda"></p>
 
 | Cuadrante | Contenido |
 |---|---|
@@ -1153,7 +1153,7 @@ Los Empathy Maps sintetizan lo que cada persona dice, piensa, hace y siente en r
 
 #### Empathy Map — Jorge Salinas (Recuperation Supplier)
 
-![Empathy Map Jorge Salinas](assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Jorge_Salinas_Paredes.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Jorge_Salinas_Paredes.png" alt="Empathy Map Jorge Salinas"></p>
 
 | Cuadrante | Contenido |
 |---|---|
@@ -1166,7 +1166,7 @@ Los Empathy Maps sintetizan lo que cada persona dice, piensa, hace y siente en r
 
 #### Empathy Map — Lucía Torres (Asset Owner)
 
-![Empathy Map Lucía Torres](./assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Lucia_Torres_Quispe.png)
+<p align="center"><img src="assets/img/2.chapter-ii/2.3.needfinding/Empathy_Map-Lucia_Torres_Quispe.png" alt="Empathy Map Lucía Torres"></p>
 
 | Cuadrante | Contenido |
 |---|---|
