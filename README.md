@@ -2639,7 +2639,7 @@ Los User Flow Diagrams de Reliant representan los recorridos que sigue el usuari
 **Acceso a la plataforma y navegación inicial**
 Este recorrido presenta las pantallas relacionadas con el acceso a la plataforma, la navegación inicial y la suscripción, de acuerdo con la secuencia representada en los diseños.
 
-<p align="center"><img src="assets/img/chapter-ii/needfinding/userflow1.png"></p>
+<p align="center"><img src="assets/img/chapter-ii/needfinding/userflow1.png"></p> 
 
 **Gestión y configuración de equipos HVOF**
 Este diagrama representa el recorrido relacionado con los equipos HVOF y las pantallas destinadas a su configuración y gestión.
@@ -2673,11 +2673,8 @@ A continuación, se presenta una captura del prototipo interactivo de Reliant en
 
 <p align="center"><img src="assets/img/chapter-ii/needfinding/prototipo-relient.png"></p>
 
-**Enlace al prototipo interactivo:**
 
-[Visualizar el prototipo de Reliant en Figma](https://www.figma.com/proto/eJgrioPA9K4FTQD0pXAUI1/Mockup-Innovacor?node-id=205-460&t=SXgGHtrz1Kx1MBpN-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=205%3A301&show-proto-sidebar=1)
-
-**Video de demostración del prototipo interactivo:**
+**Video de demostración del prototipo :**
 
 [Ver el video de demostración de Reliant](https://drive.google.com/file/d/1zf1c5jWL4qMQMxFodapUbAed3S3XQiYO/view?usp=sharing)
 
